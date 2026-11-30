@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The problem and its effects, then a request for action" }
     ],
     answerId: "d",
-    explanation: "Paragraph 1 gives the problem and its effects; paragraph 2 makes the request. 'A request, then the problem, then a warning' tempts because all three appear, but the request comes after the problem.",
+    explanation: "Paragraph 1 states the problem and its consequences (darkness, safety, accidents). Paragraph 2 makes the request. This is the classic structure of a formal complaint.",
     hints: ["Find where Arjun first mentions the dark road and where he first says \"I request\".", "Is the request in the email made before or after the reasons are explained?"]
   },
   {

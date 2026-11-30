@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "buys tomatoes" }
     ],
     answerId: "c",
-    explanation: "Rohan said sorting plastic from kitchen waste keeps drains cleaner. 'grows mangroves' tempts because mangroves appear in another passage, but Rohan talks about drains.",
+    explanation: "Rohan said sorting plastic keeps drains cleaner.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To the indoor hall" }
     ],
     answerId: "d",
-    explanation: "Practice moves to the indoor hall. 'To the library' tempts because a library appears in another passage, but the coach uses the indoor hall.",
+    explanation: "Practice moves to the indoor hall.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A mangrove fact" }
     ],
     answerId: "a",
-    explanation: "Priya told her friend that idea, so it is her belief. 'Mrs Rao’s library rule' tempts because rules sound like advice, but Mrs Rao is in another passage.",
+    explanation: "Priya told her friend that idea.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

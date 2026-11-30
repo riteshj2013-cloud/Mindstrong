@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The whole school on a notice board" }
     ],
     answerId: "a",
-    explanation: "The To-field and salutation address Ms. Iyer at the library. 'The editor of a newspaper' tempts because the unit has a letter to an editor, but that is Aarav's letter.",
+    explanation: "The To-field and salutation address Ms. Iyer at the library.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

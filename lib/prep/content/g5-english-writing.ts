@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Meera Iyer" }
     ],
     answerId: "c",
-    explanation: "The salutation \"Dear Anvi\" names the reader. 'Mrs. Rao' tempts because other names appear in the unit, but the letter greets only Anvi.",
+    explanation: "The salutation is \"Dear Anvi,\" so Anvi is the reader.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "An old storybook for exchange" }
     ],
     answerId: "a",
-    explanation: "Ms. D'Souza asked Amma to bring Kabir's Maths notebook. 'An old storybook for exchange' tempts because it comes from the Library Week notice, but that is for students.",
+    explanation: "Ms. D'Souza asked Amma to bring Kabir's Maths notebook.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Joined a building clean-up drive" }
     ],
     answerId: "d",
-    explanation: "She writes that the building held a clean-up drive in the afternoon. 'Visited the planetarium alone' tempts because the planetarium is in Dev's letter, not Zara's diary.",
+    explanation: "She writes that the building held a clean-up drive in the afternoon.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "In the city museum" }
     ],
     answerId: "a",
-    explanation: "The notice says events will be held in the school library. 'In the city museum' tempts because Dev's letter is about a museum, but Library Week stays at school.",
+    explanation: "The notice says events will be held in the school library.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Nursery only" }
     ],
     answerId: "b",
-    explanation: "It informs students of Classes 4 and 5. 'Only Class 8' tempts because a class number appears elsewhere in the unit, but the notice names Classes 4 and 5.",
+    explanation: "It informs students of Classes 4 and 5.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Transfer certificate collection" }
     ],
     answerId: "c",
-    explanation: "Story hours, a bookmark-making corner and a book-exchange table are listed. 'PTM at 11:30 a.m.' tempts because it is a school event, but it is in Kabir's message.",
+    explanation: "Story hours, a bookmark-making corner and a book-exchange table are listed.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "8 October" }
     ],
     answerId: "a",
-    explanation: "The date under the address is 5 October. '7 October' tempts because it is the Library Week deadline, but Dev's letter is dated the 5th.",
+    explanation: "The date under the address is 5 October.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "14 October, midnight" }
     ],
     answerId: "b",
-    explanation: "The top shows 6 October, 5:40 p.m. '8 October, morning' tempts because 8 October is Zara's diary date, but Kabir wrote on the 6th.",
+    explanation: "Messages often show date and time at the top \u2014 6 October, 5:40 p.m.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To Fancy Dress rehearsal" }
     ],
     answerId: "c",
-    explanation: "He has gone to football practice and will be home by 7:00 p.m. 'To the planetarium' tempts because it appears in Dev's letter, but Kabir names football.",
+    explanation: "He writes he has gone to football practice and will be home by 7:00 p.m.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

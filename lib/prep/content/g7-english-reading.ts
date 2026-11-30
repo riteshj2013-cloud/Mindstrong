@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Missing libraries" }
     ],
     answerId: "b",
-    explanation: "The passage focuses on upward light that wastes energy and harms wildlife. 'Lack of chai shops' tempts only because chai appears in another passage; it is not a problem here.",
+    explanation: "The passage focuses on light pollution and its effects.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "At dawn" }
     ],
     answerId: "d",
-    explanation: "The old ferry still crossed the river at dawn. 'Only at midnight' tempts because the other passage is about night skies, but the ferry runs at dawn.",
+    explanation: "The old ferry still crossed the river at dawn.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Submarine" }
     ],
     answerId: "b",
-    explanation: "She wheeled her bicycle to the garden. 'Ferry' tempts because a ferry is in another passage, but Ananya arrives by bicycle.",
+    explanation: "She wheeled her bicycle to the garden.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Reclaiming the Night Sky" }
     ],
     answerId: "d",
-    explanation: "The focus is cutting light pollution so stars can be seen again. 'How to Build a Bridge' tempts because bridges appear in another passage, but this one is about lights.",
+    explanation: "The focus is reducing light pollution to see stars again.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Rain vs chai" }
     ],
     answerId: "c",
-    explanation: "The passage turns on two ways of crossing the river. 'Stars vs sparrows' tempts because both appear in this unit, but they belong to the other passages.",
+    explanation: "The passage turns on two ways of crossing the river.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ananya and a neighbour tend a city garden and value patient green spaces" }
     ],
     answerId: "d",
-    explanation: "A summary must cover the garden work and the protective feeling. 'Volunteers map streetlights' tempts because it is a true event in the unit, but it belongs to the light-pollution passage.",
+    explanation: "Summary must cover garden work and the protective feeling.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

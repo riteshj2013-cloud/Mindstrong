@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "passenger" }
     ],
     answerId: "b",
-    explanation: "A vendor sells goods, like Uncle Raju. 'coach' tempts because it also names a person with a job, but a coach trains players.",
+    explanation: "A vendor sells goods.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {

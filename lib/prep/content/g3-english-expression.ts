@@ -133,7 +133,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Mr. Bose wants a water bottle from the library." }
     ],
     answerId: "b",
-    explanation: "Practice moved to 8 a.m., and Rhea needs a water bottle. 'Rhea, go to the library at 8 a.m. on Saturday.' has the time but the wrong place.",
+    explanation: "Practice moved to 8 a.m., and Rhea needs a water bottle. 'Mr. Bose called. Saturday practice starts at 7 a.m.' gives the old time, not the new one.",
     hints: ["A good phone note keeps who called, the new time and what to bring. Check each detail against Mr. Bose's words."]
   },
   {
@@ -241,7 +241,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Ma'am, please give no homework today." }
     ],
     answerId: "c",
-    explanation: "This note is truthful and promises the notebook tomorrow. 'Ma'am, please give no homework today.' tempts because it avoids trouble, but it dodges the mistake.",
+    explanation: "This note tells the truth and promises to bring the notebook. 'Ma'am, my friend hid my notebook' blames someone else for Esha's own mistake.",
     hints: ["A note to a teacher should be honest and polite, and say what Esha will do about the notebook."]
   },
   {

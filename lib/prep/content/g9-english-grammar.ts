@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "English are spoken here." }
     ],
     answerId: "b",
-    explanation: "The present simple passive is is/are with a past participle, and English is singular: is spoken. 'English are spoken here.' tempts because people speak it, but the subject English is singular.",
+    explanation: "Present simple passive: is/are + past participle; English is singular mass → is spoken.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The road is being repaired." }
     ],
     answerId: "d",
-    explanation: "The present continuous passive is is/are being with a past participle. 'The road was being repair.' tempts because it has being, but it changes the tense and drops -ed.",
+    explanation: "Present continuous passive: is/are being + past participle.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

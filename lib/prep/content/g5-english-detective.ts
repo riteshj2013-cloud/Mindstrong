@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "or" }
     ],
     answerId: "b",
-    explanation: "\"But\" joins two ideas that clash: he wanted to play, yet it poured. 'so' tempts because the rain caused a result, but 'so' would make the rain his wish's result.",
+    explanation: "\"But\" joins two ideas that go against each other. He wanted to play, but the rain stopped him.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ms. Fernandes" }
     ],
     answerId: "c",
-    explanation: "The name and role at the end are Anita Rao, Club Secretary. 'Ms. Fernandes' tempts because she is a teacher in another passage, but she did not sign this notice.",
+    explanation: "The writer's name and role usually appear at the end of a notice. Here it is Anita Rao, Club Secretary.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
