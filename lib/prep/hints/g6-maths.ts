@@ -52,7 +52,7 @@ export const G6_MATHS_HINTS: Record<string, HintOverlay> = {
   "g6-maths-int-b-q23": ["Same signs → positive quotient."],
   "g6-maths-int-b-q24": ["Which identity always holds?"],
   // Fractions & Decimals
-  "g6-maths-frac-a-q01": ["Each fraction here has 4 at the bottom, and they are added. A choice found by multiplying them instead is wrong, so cross it out."],
+  "g6-maths-frac-a-q01": ["Times is not plus. Multiplying 3/4 by the other quarter gives a choice that is wrong, so cross it out."],
   "g6-maths-frac-a-q02": ["Taking 1/6 away cannot give the same as adding it. Cross out the choice you get by adding the tops."],
   "g6-maths-frac-a-q03": ["Multiply or divide top and bottom by the same number."],
   "g6-maths-frac-a-q04": ["2/5 means 2 out of every 5 equal parts. Share 40 into 5 equal groups. How many of those groups does 2/5 ask you to take?"],

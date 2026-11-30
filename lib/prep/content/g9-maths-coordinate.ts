@@ -28,7 +28,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "c",
     explanation: "Abscissa means the x-coordinate, which is 3. 5 is tempting if you set x = 0 (the y-axis) instead of y = 0.",
-    hints: ["The abscissa is read straight off the pair, not worked out. Cross out the choice you get by subtracting one number from the other."]
+    hints: ["Subtracting the two numbers gives the gap between them, not the abscissa. Cross out the choice made by subtracting."]
   },
   {
     id: "g9-maths-coord-a-q03",
@@ -223,7 +223,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "b",
     explanation: "y-axis reflection flips the sign of x. (5, 2) is tempting if you set y = 0 (the x-axis) instead of x = 0.",
-    hints: ["Only one number of the point flips when it bounces off the y-axis mirror. Cross out the choice where both numbers flipped."]
+    hints: ["Turning the point halfway round the origin is a different move from a mirror in the y-axis. Cross out the point that turn gives."]
   },
   {
     id: "g9-maths-coord-a-q18",
@@ -525,7 +525,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "d",
     explanation: "√[(2−(−1))² + (3−(−1))²] = √(9+16) = 5. 7 is tempting if you square only one difference in the distance formula.",
-    hints: ["For this distance, the across gap and the up gap are not equal. So a choice worked out as if both gaps matched is wrong."]
+    hints: ["Going across and going up from (−1, −1) to (2, 3) take different gaps. A choice worked out as if both gaps matched is wrong."]
   },
   {
     id: "g9-maths-coord-b-q17",

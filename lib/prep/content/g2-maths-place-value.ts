@@ -170,7 +170,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "3 packs of 10 is 3 tens = 30, and 4 loose stickers make 34. 43 is tempting, but that swaps the tens and the ones.",
-    hints: ["Just one of Riya's packs has 10 stickers. A total smaller than that cannot be right."]
+    hints: ["Each pack has 10 stickers, so one pack alone is 10. Cross out the total that is less than one pack."]
   },
   {
     id: "g2-maths-place-a-q14",
@@ -264,7 +264,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "d",
     explanation: "4 tens is 40, and 0 ones adds nothing, so the number is 40. 4 is tempting, but that is 4 ones, not 4 tens.",
-    hints: ["Tens and ones together give a number with two digits. Strike the choice that is too long."]
+    hints: ["This number uses only the digits 4 and 0. Cross out the choice that has a 1."]
   },
   {
     id: "g2-maths-place-b-q05",

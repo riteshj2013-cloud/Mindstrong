@@ -15,7 +15,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "Like denominators: 3/4 + 1/4 = 4/4 = 1. 4/8 is tempting if you add the tops and the bottoms instead of matching denominators first; with a common denominator the sum is 1.",
-    hints: ["Each fraction here has 4 at the bottom, and they are added. A choice found by multiplying them instead is wrong, so cross it out."]
+    hints: ["Times is not plus. Multiplying 3/4 by the other quarter gives a choice that is wrong, so cross it out."]
   },
   {
     id: "g6-maths-frac-a-q02",

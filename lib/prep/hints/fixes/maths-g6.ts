@@ -42,7 +42,7 @@ export const G6_MATHS_HINT_FIXES: Record<string, HintOverlay> = {
   "g6-maths-int-b-q23": ["Negative divided by negative is positive. Which number times 8 gives 72?"],
   "g6-maths-int-b-q24": ["Test each statement with n = 3. Which one stays true, and would it work for every n?"],
   // g6-maths fractions-decimals — Fractions & Decimals
-  "g6-maths-frac-a-q01": ["Each fraction here has 4 at the bottom, and they are added. A choice found by multiplying them instead is wrong, so cross it out."],
+  "g6-maths-frac-a-q01": ["Times is not plus. Multiplying 3/4 by the other quarter gives a choice that is wrong, so cross it out."],
   "g6-maths-frac-a-q02": ["Taking 1/6 away cannot give the same as adding it. Cross out the choice you get by adding the tops."],
   "g6-maths-frac-a-q03": ["Multiply the top and bottom of 2/3 by the same number, such as 2."],
   "g6-maths-frac-a-q05": ["Dropping the point from 0.7 gives a whole number, which is much more than 0.7. Cross out that choice."],

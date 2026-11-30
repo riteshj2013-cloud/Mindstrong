@@ -515,7 +515,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "7/8 − 3/8 = 4/8, and dividing the top and bottom by 4 gives 1/2. 4/16 is tempting if you add the bottoms, 8 + 8 = 16, as well as subtracting the tops.",
-    hints: ["Eighths taken from eighths still leave a fraction in simplest form, not a whole number. Cross out the whole number."]
+    hints: ["Both fractions are over 8 and this is a take-away, not a sum. The choice built from adding the tops is out."]
   },
   {
     id: "g5-maths-frac-b-q15",
@@ -634,7 +634,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "She gave away 3/10 + 5/10 = 8/10, so 10/10 − 8/10 = 2/10 is left, which simplifies to 1/5. 4/5 is tempting if you give the part she gave away, 8/10 = 4/5, instead of the part left.",
-    hints: ["What Amma handed out and what she kept are different parts. Drop the choice that equals the part she handed out."]
+    hints: ["The sister got only one of the two pieces given away. Cross out the choice that equals the sister's piece by itself."]
   },
   {
     id: "g5-maths-frac-b-q24",

@@ -80,7 +80,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "c",
     explanation: "√(16/25) = √16 / √25 = 4/5. 16/25 is tempting if you forget to take the square root and copy the fraction under the root sign.",
-    hints: ["This \u221a works on a proper fraction, and the root of a proper fraction is proper too. Cross out the improper one."]
+    hints: ["A √ of a proper fraction is a proper fraction too. Cross out the improper choice."]
   },
   {
     id: "g9-maths-numbers-a-q07",
@@ -119,7 +119,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "Let x = 0.666…; then 10x − x = 6, so 9x = 6 and x = 6/9 = 2/3. 6/10 is tempting if you read 0.666… as 0.6 and stop after one decimal place.",
-    hints: ["A choice over 100 is a decimal that stops after two places, while 0.666\u2026 goes on for ever. Strike it."]
+    hints: ["0.666… is bigger than one tenth, so any choice below one tenth is far too small. Cross it out."]
   },
   {
     id: "g9-maths-numbers-a-q10",

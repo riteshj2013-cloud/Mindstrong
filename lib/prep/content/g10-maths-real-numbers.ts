@@ -40,7 +40,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "HCF × LCM = a × b, so LCM = 2250 ÷ 15 = 150 (for example, a = 30 and b = 75). 120 is tempting, but 15 × 120 = 1800, not 2250, and 120 is not a multiple of 75.",
-    hints: ["Since a \u00d7 b is 2250, the LCM has to be a factor of 2250. So strike the choice that is a multiple of 16."]
+    hints: ["a and b both carry the HCF's 3, and 2250 has only two 3s. So 9 cannot divide the LCM; cross out that choice."]
   },
   {
     id: "g10-maths-real-a-q04",
@@ -183,7 +183,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "√5 ≈ 2.236 lies between 2 and 3, and 5 is not a perfect square, so √5 is irrational. 2.5 is tempting because it lies between 2 and 3, but it is a terminating decimal, so it is rational. √10 ≈ 3.16 is irrational but greater than 3.",
-    hints: ["A decimal that stops after one place can be written as a fraction, so it is not irrational. Cross out that choice."]
+    hints: ["An irrational number never stops or repeats as a decimal. The choice written as a decimal that stops fails this, so cross it out."]
   },
   {
     id: "g10-maths-real-a-q15",
@@ -342,7 +342,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "The least number divisible by all three is their LCM: 12 = 2² × 3, 16 = 2⁴ and 20 = 2² × 5, so LCM = 2⁴ × 3 × 5 = 240. 120 is tempting, but 120 ÷ 16 = 7.5, so it is not divisible by 16.",
-    hints: ["20, like the other two, has no factor 9, so the least number they all go into doesn't either. Drop the choice 9 divides."]
+    hints: ["No 9 hides inside any of the three numbers, so 9 cannot divide the least number they all go into. Drop the choice 9 divides."]
   },
   {
     id: "g10-maths-real-b-q03",
