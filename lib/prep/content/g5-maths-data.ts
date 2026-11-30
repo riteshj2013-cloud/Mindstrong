@@ -118,7 +118,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "12" }
     ],
     answerId: "a",
-    explanation: "Total 12 divided by 3 numbers gives 4. 3 is tempting if you double-count a bar or pictograph symbol when totalling; the careful total is 4.",
+    explanation: "Add the three numbers: 2 + 4 + 6 = 12. Sharing 12 equally among the three numbers gives 4 each, so the average is 4. 12 is tempting if you stop at the total and never share it out.",
     hints: ["For the average, add the three numbers and divide the total by how many there are."]
   },
   {
@@ -131,7 +131,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "4" }
     ],
     answerId: "b",
-    explanation: "5 appears most often, so the mode is 5. 4 is tempting if you read the scale mark just above or below the true height; the chart reading is 5.",
+    explanation: "Count each value: 3 appears once, 5 appears twice and 7 appears once, so the mode, the value seen most often, is 5. 4 is tempting if you work out the range instead: 7 − 3 = 4.",
     hints: ["Count how many times each value in the list appears. The mode is the value seen most often."]
   },
   {
@@ -157,7 +157,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "15" }
     ],
     answerId: "d",
-    explanation: "3 × 5 = 15 books. 8 is tempting if you count symbols without using the key; with the key the total is 15.",
+    explanation: "Each of the 3 icons stands for 5 books. So Monday has 5 + 5 + 5 = 15 books. 8 is tempting if you add the icon count and the key, 3 + 5 = 8, instead of taking 5 books for every icon.",
     hints: ["Each icon stands for 5 books. Add 5 for each of the 3 icons."]
   },
   {
@@ -170,7 +170,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "15" }
     ],
     answerId: "a",
-    explanation: "12 + 8 + 5 = 25 children. 20 is tempting if you combine two neighbouring categories instead of the asked one; the asked reading is 25.",
+    explanation: "Every child chose exactly one way. So add all three groups: 12 + 8 + 5 = 25 children. 20 is tempting if you add only Bus and Walk, 12 + 8 = 20, and leave out the 5 children who cycle.",
     hints: ["Every child chose one way, so add the Bus, Walk and Cycle numbers."]
   },
   {
@@ -183,7 +183,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "12" }
     ],
     answerId: "b",
-    explanation: "The correct answer is 7. 8 is tempting if you forget the key (how many each symbol stands for) halfway through; applying the key throughout gives 7.",
+    explanation: "How many more means find the difference. 12 − 5 = 7, so 7 more children chose bus. 8 is tempting if you count on from 5 to 12 and include the 5 itself: 5, 6, …, 12 is 8 numbers.",
     hints: ["How many more means subtract: take the Cycle number from the Bus number."]
   },
   {
@@ -196,7 +196,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "30" }
     ],
     answerId: "c",
-    explanation: "2 × 10 = 20 and half an icon = 5, total 25. 20 is tempting if you include a half-symbol as a whole (or ignore it); counting halves correctly gives 25.",
+    explanation: "Each whole icon is 10 cars and the half icon is half of 10, which is 5 cars. So there are 10 + 10 + 5 = 25 cars. 30 is tempting if you count the half icon as a whole one: 3 × 10 = 30.",
     hints: ["Two whole icons are 2 × 10 cars. Half an icon is half of 10 cars."]
   },
   {
@@ -209,7 +209,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "35" }
     ],
     answerId: "d",
-    explanation: "35 is the greatest value. 30 is tempting if you read the wrong row or column, or skip a category when totalling; the correct reading is 35.",
+    explanation: "Compare the four scores one by one: 35 is bigger than every other score, so the highest score is 35. 30 is tempting if you just take the last bar's score instead of comparing all four.",
     hints: ["Compare the bar scores one by one and keep the biggest; the tallest bar shows it."]
   },
   {
@@ -222,7 +222,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "100" }
     ],
     answerId: "a",
-    explanation: "Sum 100 ÷ 4 = 25. 20 is tempting if you divide the total by the number of categories when the question only asks for a total or a single bar; the answer is 25.",
+    explanation: "Add the four numbers and share the total among 4: (10 + 20 + 30 + 40) ÷ 4 = 25. 20 is tempting if you divide the total by 5 instead of 4, as if there were five numbers.",
     hints: ["Add 10, 20, 30 and 40, then divide the total by 4."]
   },
   {
@@ -235,7 +235,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "b",
-    explanation: "4 appears three times, more than any other value. 3 is tempting if you rank the bars and pick the runner-up instead of the asked value; the asked reading is 4.",
+    explanation: "Tally the list: 2 appears twice, 4 appears three times, and the others appear once, so the mode is 4. 2 is tempting if you pick the first number that repeats before checking how often 4 appears.",
     hints: ["Tally how many times each value appears in the list. The mode is the most frequent value."]
   },
   {
@@ -288,7 +288,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "8" }
     ],
     answerId: "b",
-    explanation: "1 icon = 4 and ¾ icon = 3, total 7. 6 is tempting if you start the vertical scale from the first labelled tick instead of zero; reading from zero gives 7.",
+    explanation: "One whole icon is 4 children, and ¾ of 4 is 3. So Friday has 4 + 3 = 7 children. 8 is tempting if you round the part icon up to a whole one and count 2 × 4 = 8 children.",
     hints: ["One whole icon is 4 children. Three quarters of an icon is ¾ of 4 children."]
   },
   {
@@ -473,7 +473,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "15" }
     ],
     answerId: "d",
-    explanation: "5 × 3 = 15 balls. 8 is tempting if you count symbols without using the key; with the key the total is 15.",
+    explanation: "Each icon stands for 3 balls, and there are 5 icons, so 5 × 3 = 15 balls. 5 is tempting if you count the icons and forget that every icon stands for 3 balls.",
     hints: ["Each icon stands for 3 balls. Multiply the 5 icons by 3."]
   },
   {
@@ -486,7 +486,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "30" }
     ],
     answerId: "a",
-    explanation: "14 + 9 = 23. 16 is tempting if you double-count a bar or pictograph symbol when totalling; the careful total is 23.",
+    explanation: "Chocolate or vanilla means add just those two flavours: 14 + 9 = 23 children. 30 is tempting if you add all three flavours, 14 + 9 + 7 = 30, and count the strawberry children too.",
     hints: ["'Or' means add: add the Chocolate and Vanilla numbers."]
   },
   {
@@ -499,7 +499,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "14" }
     ],
     answerId: "b",
-    explanation: "The correct answer is 7. 5 is tempting if you read the scale mark just above or below the true height; the chart reading is 7.",
+    explanation: "Fewer means subtract: Chocolate 14 − Strawberry 7 = 7, so 7 fewer chose strawberry. 5 is tempting if you take away the Vanilla number instead: 14 − 9 = 5.",
     hints: ["How many fewer means subtract: take the Strawberry number from the Chocolate number."]
   },
   {
@@ -512,7 +512,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "16" }
     ],
     answerId: "c",
-    explanation: "3 × 4 = 12 and ¼ icon = 1, total 13. 12 is tempting if you combine two neighbouring categories instead of the asked one; the asked reading is 13.",
+    explanation: "Three whole icons are 3 × 4 = 12 trees, and a quarter icon is ¼ of 4 trees, which is 1 tree. So there are 12 + 1 = 13 trees. 12 is tempting if you count the 3 whole icons and leave out the quarter icon.",
     hints: ["Three whole icons are 3 × 4 trees. A quarter of an icon is ¼ of 4 trees."]
   },
   {
@@ -525,7 +525,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "35" }
     ],
     answerId: "d",
-    explanation: "35 is the smallest value. 40 is tempting if you read the wrong row or column, or skip a category when totalling; the correct reading is 35.",
+    explanation: "Compare the four visitor numbers: 35 is smaller than every other number, so the least number of visitors is 35. 60 is tempting if you mix up least with most and pick the tallest bar.",
     hints: ["Compare the visitor numbers one by one and keep the smallest; the shortest bar shows it."]
   },
   {
@@ -538,7 +538,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "36" }
     ],
     answerId: "a",
-    explanation: "Sum 36 ÷ 3 = 12. 11 is tempting if you forget the key (how many each symbol stands for) halfway through; applying the key throughout gives 12.",
+    explanation: "The total is 8 + 12 + 16 = 36. Sharing it among the three numbers gives 36 ÷ 3 = 12, so the average is 12. 36 is tempting if you add up the numbers but leave out the sharing step.",
     hints: ["The average is the total shared equally. Add the three numbers, then divide by 3."]
   },
   {
@@ -551,7 +551,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "9" }
     ],
     answerId: "b",
-    explanation: "7 appears three times. 6 is tempting if you include a half-symbol as a whole (or ignore it); counting halves correctly gives 7.",
+    explanation: "Tally the list: 7 appears three times, which is more than any other number, so the mode is 7. 9 is tempting if you pick the biggest number in the list instead of the one that appears most often.",
     hints: ["Make a tally of how many times each value appears. The mode is the value with the biggest tally."]
   },
   {
@@ -591,7 +591,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "25" }
     ],
     answerId: "a",
-    explanation: "Sum 25 ÷ 5 = 5. 6 is tempting if you divide the total by the number of categories when the question only asks for a total or a single bar; the answer is 5.",
+    explanation: "There are five weeks, so share the total among 5. (4 + 6 + 5 + 7 + 3) ÷ 5 = 5 thousand steps. 25 is tempting if you give the total, 25 thousand, without dividing by 5.",
     hints: ["Add all the step counts, then divide the total by the number of weeks listed."]
   },
   {
@@ -604,7 +604,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "24" }
     ],
     answerId: "b",
-    explanation: "2 × 8 = 16 and ¾ × 8 = 6, total 22. 20 is tempting if you rank the bars and pick the runner-up instead of the asked value; the asked reading is 22.",
+    explanation: "Each icon stands for 8 fish, and ¾ of 8 is 6. So 2¾ icons stand for 8 + 8 + 6 = 22 fish. 24 is tempting if you count the ¾ icon as a full icon, so you take 3 × 8 = 24.",
     hints: ["Two whole icons are 2 × 8 fish. Three quarters of an icon is ¾ of 8 fish."]
   },
   {
@@ -617,7 +617,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "13" }
     ],
     answerId: "c",
-    explanation: "14 appears three times; 11 appears twice. 13 is tempting if you start the vertical scale from the first labelled tick instead of zero; reading from zero gives 14.",
+    explanation: "Tally all six scores: 14 appears three times and 11 twice, so the mode is 14. 11 is tempting if you stop after the first four scores, where 11 already appears twice; the last two scores are both 14.",
     hints: ["Count how often each score appears. The mode is the score that comes up most."]
   },
   {

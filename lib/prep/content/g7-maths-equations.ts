@@ -131,7 +131,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "1" }
     ],
     answerId: "b",
-    explanation: "Multiply both sides by −1: x = −8. 0 is tempting if you solve for the wrong letter in a two-letter equation.",
+    explanation: "The equation −x = 8 says the opposite of x is 8, so multiply both sides by −1: x = −8. Check: −(−8) = 8. 8 is tempting if you drop the minus sign in front of x and read the equation as x = 8.",
     hints: ["Multiply both sides by −1 so that x is on its own."]
   },
   {
@@ -368,7 +368,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "12" }
     ],
     answerId: "d",
-    explanation: "Multiply by 12: 3x = 2x + 12 → x = 12. 6 is tempting if you treat a product as a sum when collecting terms.",
+    explanation: "Multiply every term by 12, the LCM of 4 and 6: 3x = 2x + 12, so x = 12. Check: 12 ÷ 4 = 3 and 12 ÷ 6 + 1 = 3. 24 is tempting if you write x/4 − x/6 over 4 × 6 = 24 but keep the top as a single x. Then x/24 = 1.",
     hints: ["Multiply every term by the LCM of 4 and 6 to clear the fractions, then solve."]
   },
   {
@@ -524,7 +524,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\u22124" }
     ],
     answerId: "d",
-    explanation: "4x = −9 − 7 = −16, so x = −16 ÷ 4 = −4. 4 may look right if the minus sign is dropped, and −1/2 comes from adding 7 to −9 instead of subtracting it. −1/2 is tempting if you solve for the wrong letter in a two-letter equation.",
+    explanation: "Take 7 from both sides: 4x = −9 − 7 = −16, so x = −16 ÷ 4 = −4. Check: 4 × (−4) + 7 = −9. −1/2 is tempting if you carry the 7 across without changing its sign: 4x = −9 + 7 = −2, so x = −2 ÷ 4 = −1/2.",
     hints: ["Subtract 7 from both sides of 4x + 7 = −9, then divide by the coefficient of x. Keep the negative sign."]
   },
   {
@@ -558,13 +558,13 @@ const SET_B: PrepQuestion[] = [
     prompt: "Check: Is x = \u22122 a solution of 3x + 8 = 2?",
     options: [
       { id: "a", text: "No" },
-      { id: "b", text: "Only if x > 0" },
+      { id: "b", text: "No, because 3x + 8 = 14" },
       { id: "c", text: "Yes" },
       { id: "d", text: "Cannot tell" }
     ],
     answerId: "c",
-    explanation: "3(−2) + 8 = −6 + 8 = 2. Yes. No is tempting if you treat a product as a sum when collecting terms.",
-    hints: ["Put x = −2 into 3x + 8. Does it equal 2?"]
+    explanation: "Put x = −2 into the left side: 3 × (−2) + 8 = −6 + 8 = 2. That matches the right side, so the answer is Yes. \"No, because 3x + 8 = 14\" is tempting if you drop the minus sign and take 3 × (−2) as 6. Then 6 + 8 = 14.",
+    hints: ["Three lots of −2 is still a minus amount. Carry that sign when you work out the left side for x = −2."]
   },
   {
     id: "g7-maths-equations-b-q20",

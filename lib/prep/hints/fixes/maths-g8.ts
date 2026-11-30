@@ -19,7 +19,7 @@ export const G8_MATHS_HINT_FIXES: Record<string, HintOverlay> = {
   "g8-maths-rational-a-q06": ["The additive identity is the number you can add to any rational number without changing it."],
   "g8-maths-rational-a-q07": ["Can an integer like −4 be written as p/q? Test each statement about integers with a simple example."],
   "g8-maths-rational-a-q08": ["Multiply tops and bottoms: (−4 × 3)/(9 × 2), then simplify and keep the negative sign."],
-  "g8-maths-rational-a-q09": ["−3/4 is negative, so it sits to the left of the origin. Is it more or less than a whole step left?"],
+  "g8-maths-rational-a-q09": ["A fraction's top and bottom numbers do not mark where it sits on the number line. Cross out the choice copying the digits of −3/4."],
   "g8-maths-rational-a-q10": ["Multiply the top and bottom of −2/3 by the same number. Look for the fraction that keeps both the ratio and the sign."],
   "g8-maths-rational-a-q11": ["Write both fractions over 18. For negative numbers, the one closer to zero is greater."],
   "g8-maths-rational-a-q12": ["Subtracting a negative is adding. Change 2/3 to sixths, then add 5/6 and simplify."],

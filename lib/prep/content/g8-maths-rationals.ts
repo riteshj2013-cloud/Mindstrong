@@ -119,7 +119,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "b",
     explanation: "Three quarters is less than one whole, so -3/4 = -0.75 is less than one step left of 0. So -1 < -0.75 < 0, and it lies between -1 and 0. 0 and 1 is tempting if you drop the minus sign: 3/4 = 0.75 lies between 0 and 1, but -3/4 is left of 0.",
-    hints: ["−3/4 is negative, so it sits to the left of the origin. Is it more or less than a whole step left?"]
+    hints: ["A fraction's top and bottom numbers do not mark where it sits on the number line. Cross out the choice copying the digits of −3/4."]
   },
   {
     id: "g8-maths-rational-a-q10",

@@ -178,7 +178,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "12" }
     ],
     answerId: "d",
-    explanation: "1/5 of 30 is 6, so 2/5 of 30 is 2 × 6 = 12. 6 may look right, but that is only 1/5 of 30. 15 is tempting if you divide only the numerator by the common factor and leave the denominator; dividing both gives 12.",
+    explanation: "One fifth of 30 is 30 ÷ 5 = 6 students. So 2/5 of the class is 2 × 6 = 12 students. 6 is tempting if you stop after dividing by 5 and forget to multiply by 2; that is only 1/5 of the class.",
     hints: ["Find 1/5 of the 30 students by dividing by 5, then multiply by 2."]
   },
   {
@@ -620,7 +620,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "1/3" }
     ],
     answerId: "b",
-    explanation: "20 − 15 = 5 overs are left, which is 5/20 = 1/4 of the innings, while 3/4 is the part already played. 3/4 is tempting if you divide only the numerator by the common factor and leave the denominator; dividing both gives 1/4.",
+    explanation: "Overs left = 20 − 15 = 5, so the part left is 5/20. Dividing the top and bottom by 5 gives 1/4. 3/4 is tempting if you use the 15 overs already batted instead: 15/20 = 3/4.",
     hints: ["Overs left = 20 − 15. Write overs left over 20, then simplify."]
   },
   {

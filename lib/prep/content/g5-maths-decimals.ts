@@ -27,7 +27,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "0.007" }
     ],
     answerId: "b",
-    explanation: "7 hundredths is 7/100, written as 0.07 with the 7 in the hundredths place. 0.007 is tempting if you place the digit one column too far left or right; hundredths are 0.07.",
+    explanation: "Seven hundredths is 7/100 = 0.07, with the 7 in the second place after the point. 0.7 is tempting if you put the 7 straight after the point, which makes it 7 tenths, 7/10.",
     hints: ["Hundredths is the second place after the decimal point. Which decimal has 7 there and no tenths?"]
   },
   {
@@ -92,7 +92,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "1.2" }
     ],
     answerId: "c",
-    explanation: "Subtract tenths then ones: 3.6 − 1.4 = 2.2. 2.0 is tempting if you line the decimals up wrongly when subtracting; the difference is 2.2.",
+    explanation: "Subtract the tenths first, 6 − 4 = 2, then the ones, 3 − 1 = 2, so 3.6 − 1.4 = 2.2. Check: 2.2 + 1.4 = 3.6. 5.0 is tempting if you add instead of subtracting: 3.6 + 1.4 = 5.0.",
     hints: ["Line up the decimal points of 3.6 and 1.4, then subtract the tenths first, then the ones."]
   },
   {
@@ -157,7 +157,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "1.25" }
     ],
     answerId: "d",
-    explanation: "1 whole and 25 hundredths is 1.25. 1.025 is tempting if you line the decimals up wrongly when subtracting; the difference is 1.25.",
+    explanation: "Twenty-five hundredths is 25/100 = 0.25, and one whole more makes 1 + 0.25 = 1.25. 1.025 is tempting if you put an extra 0 in front of the 25, which pushes it to thousandths: 25/1000 = 0.025.",
     hints: ["Write the whole number before the point, then twenty-five hundredths as two digits after it."]
   },
   {
@@ -342,7 +342,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "0.004" }
     ],
     answerId: "b",
-    explanation: "4 hundredths is 4/100 = 0.04. 0.004 is tempting if you place the digit one column too far left or right; hundredths are 0.04.",
+    explanation: "Four hundredths is 4/100 = 0.04, so the 4 goes two places after the point. 0.004 is tempting if you go one place too far and put the 4 third after the point, which is 4 thousandths, 4/1000.",
     hints: ["Hundredths is the second place after the decimal point. Which decimal has 4 there and no tenths?"]
   },
   {
@@ -355,7 +355,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "7" }
     ],
     answerId: "c",
-    explanation: "Tenths is 2, hundredths is 5, thousandths is 3. 3 is tempting if you ignore a trailing zero that still marks a place value.",
+    explanation: "After the decimal point the places go tenths, then hundredths. In 7.253 the first digit after the point, 2, is tenths, and the second digit, 5, is hundredths. 2 is tempting if you stop at the first place after the point, which is the tenths place.",
     hints: ["In 7.253, count two places after the decimal point to reach the hundredths digit."]
   },
   {
@@ -563,7 +563,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "50" }
     ],
     answerId: "c",
-    explanation: "5% of 200 = (5/100)×200 = 10. 5 is tempting if you ignore a trailing zero that still marks a place value.",
+    explanation: "Per cent means out of every 100, so 5% is 5 out of every 100. 200 has 2 hundreds, so 5% of 200 is 2 × 5 = 10. 5 is tempting if you take 5 for just one hundred and forget that 200 holds two hundreds.",
     hints: ["5% means 5 in every 100. How many hundreds are in 200?"]
   },
   {
