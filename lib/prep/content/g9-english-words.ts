@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "optimist" }
     ],
     answerId: "a",
-    explanation: "Bibliophile = book lover.",
+    explanation: "A bibliophile is a book lover. 'philanthropist' tempts because it shares phil-, love, but it means a lover of people.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "noisy" }
     ],
     answerId: "c",
-    explanation: "Diligent means careful and hardworking.",
+    explanation: "Diligent means careful and hardworking. 'lazy' tempts because it is about effort, but it is the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "pessimistic" }
     ],
     answerId: "d",
-    explanation: "Optimistic ↔ pessimistic.",
+    explanation: "Pessimistic is the opposite of optimistic. 'hopeful' tempts because it is linked to optimism, but it means nearly the same.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "visit briefly" }
     ],
     answerId: "a",
-    explanation: "Call off = cancel.",
+    explanation: "\"Call off\" means cancel. 'phone someone' tempts because call can mean phone, but call off is a phrasal verb.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "sup" }
     ],
     answerId: "b",
-    explanation: "School notices use a clear formal heading such as NOTICE.",
+    explanation: "School notices use a clear formal heading such as NOTICE. 'hey guys picnic!!!' tempts because it names the event, but it is far too casual.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "legible" }
     ],
     answerId: "c",
-    explanation: "Audible = can be heard.",
+    explanation: "Audible means able to be heard. 'legible' tempts because it also describes taking something in, but it means able to be read.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "tedious" }
     ],
     answerId: "d",
-    explanation: "Tedious = long and boring.",
+    explanation: "Tedious means long and boring, which explains the bored audience. 'concise' tempts because it describes speeches, but concise speeches are short.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "memorise" }
     ],
     answerId: "b",
-    explanation: "Look into = investigate.",
+    explanation: "\"Look into\" means investigate. 'stare at a mirror only' tempts if read literally, but nothing is looked into physically.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "What’s up," }
     ],
     answerId: "c",
-    explanation: "Unknown recipient → Dear Sir or Madam.",
+    explanation: "An unknown recipient is greeted \"Dear Sir or Madam\". 'Hey!' tempts because it is a greeting, but it is too casual for a formal email.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "clever" }
     ],
     answerId: "a",
-    explanation: "Courageous ≈ brave.",
+    explanation: "Courageous means brave. 'timid' tempts because it is about courage too, but it means the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "peel" }
     ],
     answerId: "c",
-    explanation: "Peak = top of a mountain.",
+    explanation: "A peak is the top of a mountain. 'peek' tempts because it sounds the same, but it means a quick look.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "commuter" }
     ],
     answerId: "d",
-    explanation: "Commuter travels regularly to work.",
+    explanation: "A commuter travels regularly to work. 'tourist' tempts because tourists travel too, but they travel for pleasure.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "publish" }
     ],
     answerId: "a",
-    explanation: "Put off = postpone/delay.",
+    explanation: "\"Put off\" means postpone or delay. 'extinguish' tempts because we put out a fire, but that is put out, not off.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "decade" }
     ],
     answerId: "d",
-    explanation: "Decade = 10 years.",
+    explanation: "A decade is ten years. 'century' tempts because it is also a period of years, but it means a hundred.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "start again" }
     ],
     answerId: "a",
-    explanation: "Give up = quit.",
+    explanation: "\"Give up\" means quit. 'donate upward' tempts if give and up are read separately, but the phrasal verb means stop.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "lazy" }
     ],
     answerId: "c",
-    explanation: "Vivid = clear and detailed.",
+    explanation: "Vivid means clear and detailed. 'blurry' tempts because it describes clarity too, but it means the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "manuscript" }
     ],
     answerId: "a",
-    explanation: "Pseudonym = pen name / fictitious name.",
+    explanation: "A pseudonym is a pen name. 'autograph' tempts because it is a writer's name too, but it is a signature.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "slang greetings" }
     ],
     answerId: "b",
-    explanation: "Notices need clear purpose and logistics.",
+    explanation: "Notices need a clear purpose and logistics: date, time, place and contact. 'slang greetings' tempts because notices address readers, but formal notices avoid slang.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "very happy" }
     ],
     answerId: "d",
-    explanation: "On cloud nine = extremely happy.",
+    explanation: "\"On cloud nine\" means extremely happy. 'lost in fog' tempts because clouds are foggy, but the idiom is about joy.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "complicate" }
     ],
     answerId: "a",
-    explanation: "Complement means go well together.",
+    explanation: "Complement means go well together. 'compliment' tempts because it sounds the same, but it means praise.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "wake up" }
     ],
     answerId: "b",
-    explanation: "Turn down = reject (also lower volume, but reject fits options).",
+    explanation: "\"Turn down\" means reject an offer here. 'increase volume only' tempts because turn down relates to volume, but it lowers volume, not raises it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "neutral" }
     ],
     answerId: "c",
-    explanation: "Annual = yearly.",
+    explanation: "Annual means yearly. 'manual' tempts because it rhymes, but it means done by hand.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Request for leave — [dates] — [name]" }
     ],
     answerId: "d",
-    explanation: "Clear, formal, informative subject lines help readers.",
+    explanation: "Clear, formal, informative subject lines help readers. 'see attached meme' tempts because it describes the attachment, but it is casual and says nothing about leave.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

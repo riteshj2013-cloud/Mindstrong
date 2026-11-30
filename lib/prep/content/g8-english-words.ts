@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The students of Class 9" }
     ],
     answerId: "a",
-    explanation: "In a notice, the issuer's name and designation appear at the bottom. Students reply to House Captains, but the Secretary issues the notice.",
+    explanation: "The issuer's name and designation appear at the bottom of a notice: the Secretary. 'The House Captains' tempts because students reply to them, but they only collect names.",
     hints: ["The issuer of a notice signs at the bottom with a name and designation.", "Look below \"Exciting prizes await the winners\" in the notice."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a descriptive poem" }
     ],
     answerId: "c",
-    explanation: "\"Hereby\" (\"by means of this\") and passive phrases like \"are informed\" give notices an official, impersonal tone.",
+    explanation: "\"Hereby\" and passive phrases like \"are informed\" give notices an official, impersonal tone. 'a personal diary entry' tempts because diaries also inform, but they are never this impersonal.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Exciting prizes await the winners.\"" }
     ],
     answerId: "d",
-    explanation: "Essential details answer what, when, where, who can join and how. The prizes line adds appeal but no information a participant needs to act.",
+    explanation: "Essential details say what, when, where, who and how; the prizes line adds appeal only. '\"Participants are requested to report to the auditorium by 9:30 a.m.\"' tempts as wordy, but participants need the time and place.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It addresses the official by name." }
     ],
     answerId: "c",
-    explanation: "A good subject line is short and specific. It tells the reader what is wanted (repair) and where (Lake View Road, Sector 12) before they open the email.",
+    explanation: "A good subject line is short and specific: the repair needed and the exact location. 'It tells the whole story in detail.' tempts because it is informative, but detail belongs in the body.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Yours sincerely\" is never used in emails." }
     ],
     answerId: "a",
-    explanation: "In formal letters, an unnamed salutation (\"Dear Sir/Madam\") pairs with \"Yours faithfully.\" A named salutation (\"Dear Mr. Rao\") pairs with \"Yours sincerely.\"",
+    explanation: "An unnamed salutation like \"Dear Sir/Madam\" pairs with \"Yours faithfully\". '\"Yours sincerely\" is never used in emails.' tempts because emails differ from letters, but sincerely suits a named reader.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "as soon as possible" }
     ],
     answerId: "d",
-    explanation: "This fixed formal phrase asks for prompt action. It is a polite alternative to the informal \"ASAP.\"",
+    explanation: "This fixed formal phrase asks for prompt action, a polite \"as soon as possible\". 'early in the morning' tempts because of the word early, but the phrase does not name a time of day.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Desperate and emotional" }
     ],
     answerId: "b",
-    explanation: "Arjun gives facts (three weeks, 7 p.m., two accidents) and makes a clear request. He stays courteous throughout, which is ideal for a complaint.",
+    explanation: "Arjun gives facts (three weeks, 7 p.m., two accidents), makes a clear request and stays courteous. 'Angry and threatening' tempts because he complains about accidents, but he never threatens.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "cancel" }
     ],
     answerId: "b",
-    explanation: "To \"hand in\" work is to give it to the person who collects or marks it. Its opposite is \"hand out,\" meaning to distribute.",
+    explanation: "To hand in work is to give it to the person who collects or marks it. 'hold hands' tempts because of the word hand, but the phrasal verb has nothing to do with hands.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "assemble and organise" }
     ],
     answerId: "d",
-    explanation: "\"Put together\" means combining parts into an organised whole. Here it means arranging the photos for the report.",
+    explanation: "\"Put together\" means combining parts into an organised whole, here the photos for the report. 'throw away' tempts because put can mean place aside, but together shows assembling.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The rule's affect was positive." }
     ],
     answerId: "a",
-    explanation: "\"Affect\" is the verb (to influence), so \"will affect\" is right. In \"a big ___ on attendance\" and \"The rule's ___ was positive\" a noun is needed, so those sentences would need \"effect.\"",
+    explanation: "Affect is the verb meaning to influence, so \"will affect\" is right. 'The rule had a big affect on attendance.' tempts because affect feels familiar, but after \"a big\" a noun is needed: effect.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "gave her medicine" }
     ],
     answerId: "c",
-    explanation: "Used informally, \"lifesaver\" praises someone who rescues you from a problem. Here the problem is her confusion over affect and effect.",
+    explanation: "Used informally, lifesaver praises someone who rescues you from a problem, here affect and effect. 'once rescued her from drowning' tempts because that is the literal meaning, but nobody was in water.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To state the fact neutrally, without sounding accusing, as a formal report should" }
     ],
     answerId: "d",
-    explanation: "The time is still recorded, so readers can see the delay. But the wording is objective rather than blaming, which is the register a report needs.",
+    explanation: "The time is still recorded, but the wording is objective rather than blaming, as a report needs. 'To hide the fact completely from the teacher' tempts because it is softened, but 11 a.m. still shows the delay.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "let's give up" }
     ],
     answerId: "b",
-    explanation: "\"Get cracking\" is an informal idiom meaning to begin a task energetically and without delay.",
+    explanation: "\"Get cracking\" is an informal idiom meaning to begin a task energetically. 'let's break something' tempts because cracking sounds like breaking, but no object is cracked.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "invincible" }
     ],
     answerId: "c",
-    explanation: "\"Incorrigible\" means impossible to reform (in- \"not\" + corrigible \"correctable\"). The other options all start with in-/il- but mean something else.",
+    explanation: "\"Incorrigible\" means impossible to reform: in- means not, and corrigible means correctable. 'invincible' tempts because it also means something cannot be done to you, but it means unbeatable.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The bank closes at four on Saturdays." }
     ],
     answerId: "a",
-    explanation: "Homonyms share a spelling but have different meanings. Fishing boats point to a riverside, while the savings sentence and the Saturday-closing sentence mean a financial institution, and \"bank on me\" means \"rely on.\"",
+    explanation: "Fishing boats point to a riverside, so this bank is land along a river. 'You can bank on me to help.' tempts because it is a less common meaning, but there bank means rely.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "shifted to another venue" }
     ],
     answerId: "b",
-    explanation: "\"Call off\" means cancel completely. \"Put off\" means postpone, and confusing the two is a common error.",
+    explanation: "\"Call off\" means cancel completely. 'postponed to a later date' tempts because cyclones often delay events, but postponing is \"put off\".",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To invite parents to the auditorium" }
     ],
     answerId: "b",
-    explanation: "The heading and body focus on the quiz details and registration steps. A notice's purpose is usually clear from its heading.",
+    explanation: "The heading and body focus on the quiz details and registration steps. 'To congratulate last year's quiz winners' tempts because prizes are mentioned, but the notice looks ahead, not back.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "he should ask the Science Club Secretary for a prize" }
     ],
     answerId: "a",
-    explanation: "Eligibility comes first. The notice addresses \"students of Classes 6 to 9,\" so deadlines and reporting times don't apply to Rohan.",
+    explanation: "The notice addresses \"students of Classes 6 to 9\", so Rohan in Class 10 is not eligible. 'he is eligible if he submits his name by 21 October' tempts because the deadline is real, but eligibility comes first.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "to reward with a prize" }
     ],
     answerId: "c",
-    explanation: "To nominate is to propose someone officially. Here, each House chooses and puts forward its team.",
+    explanation: "To nominate is to put someone forward officially; each House chooses its team. 'to reward with a prize' tempts because nominations happen at award shows, but nominating comes before any prize.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Since 7 p.m." }
     ],
     answerId: "a",
-    explanation: "\"For the past three weeks.\" The time 7 p.m. is when the road becomes dark, a separate detail that is easy to confuse.",
+    explanation: "The email says \"for the past three weeks\". 'Since 7 p.m.' tempts because the time appears, but 7 p.m. is when the road becomes dark each day.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Kindly look into this issue.\"" }
     ],
     answerId: "b",
-    explanation: "Formal emails stay courteous even when urgent. Abbreviations like \"ASAP\" and threats like \"or else\" break the formal register.",
+    explanation: "Formal emails stay courteous; \"ASAP\" and \"or else\" break the register. '\"The matter requires urgent attention.\"' tempts because it sounds pushy, but it is polite and formal.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "argue with you" }
     ],
     answerId: "c",
-    explanation: "This formal phrase means to point something out so that the reader notices it. It is a standard opening for complaint letters.",
+    explanation: "This formal phrase means to point something out so the reader notices it. 'sketch something for you' tempts because draw can mean sketch, but here it means pull your attention.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "divide it into smaller, manageable parts" }
     ],
     answerId: "d",
-    explanation: "The phrasal verb \"break down\" has several meanings. Here it is followed by a plan to share tasks, so it means splitting the work up.",
+    explanation: "A plan to share tasks follows, so break it down means split the work up. 'stop working, like a machine' tempts because machines break down, but Dev is planning work.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "to start a fight" }
     ],
     answerId: "a",
-    explanation: "The idiom describes talking indirectly to avoid a point. Kiara teases Dev for not saying \"late\" outright.",
+    explanation: "The idiom describes talking indirectly to avoid a point; Kiara teases Dev for not saying late. 'to search a garden carefully' tempts if read literally, but no bush is involved.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The outcome" }
     ],
     answerId: "b",
-    explanation: "Dev lists heading, writer's name, date, place, events and outcome. Personal feelings belong in a diary, which is exactly what Kiara warns against.",
+    explanation: "Dev lists heading, name, date, place, events and outcome; feelings belong in a diary. 'The outcome' tempts because it sounds like an opinion, but Dev names it as a report part.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "rude but truthful" }
     ],
     answerId: "a",
-    explanation: "\"Diplomatic\" can relate to diplomats, but here it describes Dev's careful, polite wording, which states the truth without causing offence.",
+    explanation: "Here diplomatic describes Dev's careful, polite wording that avoids offence. 'related only to embassies and ambassadors' tempts as the dictionary meaning, but no embassy is involved.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "folded something upwards" }
     ],
     answerId: "c",
-    explanation: "\"Turn up\" has several meanings. With a team and the word \"late,\" it means arrived. \"Turn down\" would mean refuse.",
+    explanation: "With a team and \"late\", turn up means arrived. 'increased the volume' tempts because we turn up music, but a team cannot be turned up that way.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "organiser" }
     ],
     answerId: "b",
-    explanation: "\"Spectator\" comes from the Latin for \"to watch.\" Participants and competitors take part, and organisers arrange the event.",
+    explanation: "\"Spectator\" comes from the Latin for \"to watch\". 'participant' tempts because both are at the event, but participants take part.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "irresponsible" }
     ],
     answerId: "d",
-    explanation: "Words beginning with \"r\" often take the prefix \"ir-,\" as in irregular and irrelevant. Likewise \"il-\" goes before \"l\" (illegal) and \"im-\" before \"p\" (impossible).",
+    explanation: "Words beginning with r usually take ir-, as in irregular and irrelevant. 'unresponsible' tempts because un- is the most common negative prefix, but it is not used here.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The weather will be fair and dry tomorrow." }
     ],
     answerId: "c",
-    explanation: "An umpire's decision treating both sides equally is \"fair\" in the sense of just. The others mean a festival or market, light-coloured, and pleasant weather.",
+    explanation: "An umpire treating both sides equally is fair in the sense of just. 'The weather will be fair and dry tomorrow.' tempts because fair weather is pleasant, but it has nothing to do with justice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "accidentally started a fire" }
     ],
     answerId: "b",
-    explanation: "The idiom comes from studying by lamplight. Today it means working late with great effort, which fits the exam context.",
+    explanation: "The idiom comes from studying by lamplight and means working late with great effort, which fits exams. 'wasted fuel at night' tempts if oil is read literally, but no fuel is burnt.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

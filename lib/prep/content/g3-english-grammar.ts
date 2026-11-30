@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "brushed" }
     ],
     answerId: "c",
-    explanation: "Kabir is one person (he), so we say brushes in the present.",
+    explanation: "Kabir is one person, so the present-tense verb takes -es: brushes. 'brush' tempts because it is the base word, but one person needs the -es ending.",
     hints: ["Kabir = he (one person).", "With he/she/it in the present, many verbs add -es or -s."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The loud drum woke us." }
     ],
     answerId: "d",
-    explanation: "\"Loud\" describes the drum. The other choices have no describing word for a noun.",
+    explanation: "'Loud' describes the drum, so that sentence has an adjective. 'Ravi runs.' tempts because it is a full sentence, but it has only a name and an action word.",
     hints: ["Look for a word that describes a noun.", "Loud tells what kind of drum."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Them" }
     ],
     answerId: "b",
-    explanation: "Use \"a\" before words that begin with a consonant sound. Book begins with \"b\".",
+    explanation: "Book begins with a consonant sound, so we use 'a'. 'An' tempts because it is also an article, but 'an' goes before vowel sounds, like 'an egg'.",
     hints: ["Book begins with a consonant sound.", "Use a before consonant sounds; an before vowel sounds."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a special or known thing" }
     ],
     answerId: "d",
-    explanation: "\"The\" points to a special or already-known thing (the sun, the bag on the table).",
+    explanation: "'The' points to a special or known thing, like the sun. 'any one thing' tempts because 'the' comes before one thing, but any one thing takes 'a' or 'an'.",
     hints: ["The often means that one we both know.", "A/an mean any one; the means a known one."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "rising" }
     ],
     answerId: "b",
-    explanation: "Every day shows a habit in the present. With the sun (it), we say rises.",
+    explanation: "'Every day' shows a habit, and the sun is one thing, so we say rises. 'rose' tempts because sunrise sounds like a story, but rose is past, not every day.",
     hints: ["Every day = present habit.", "Rose is past; rising needs a helping verb."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "I will play cricket." }
     ],
     answerId: "c",
-    explanation: "\"Played\" shows the action already happened. Play/am playing are present; will play is future.",
+    explanation: "'Played' shows the action already happened. 'I am playing cricket.' tempts because it has a verb with -ing, but it is happening now, so it is present.",
     hints: ["Past tense means the action already happened.", "Look for the -ed form or a past word like played."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "is sleeping" }
     ],
     answerId: "d",
-    explanation: "Right now needs present continuous: is sleeping.",
+    explanation: "'Right now' needs an action going on at this moment: is sleeping. 'sleeps' tempts because it is present, but it shows a habit, not this moment.",
     hints: ["Right now = happening at this moment.", "Is + verb-ing shows an action in progress."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Where is my pencil" }
     ],
     answerId: "a",
-    explanation: "A question starts with a capital letter and ends with a question mark.",
+    explanation: "A question starts with a capital letter and ends with a question mark. 'where is my pencil?' tempts with its question mark, but starts with a small letter.",
     hints: ["Questions need a capital and a ?", "Where should start with a capital W."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "," }
     ],
     answerId: "b",
-    explanation: "This shows strong feeling, so we use an exclamation mark (!).",
+    explanation: "'What a lovely day' shows strong feeling, so it ends with an exclamation mark. A question mark tempts because the sentence starts with 'What', but it asks nothing.",
     hints: ["Does the sentence show strong feeling?", "What a\u2026 often ends with !"]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "she ran home." }
     ],
     answerId: "c",
-    explanation: "Names of people are proper nouns and need capital letters: Kabir.",
+    explanation: "Kabir is a person's name, so it needs a capital letter. 'the bird sang.' tempts because its first word is small too, but it has no name in it.",
     hints: ["People's names need capitals.", "Kabir is a name."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Ravi likes mangoes." }
     ],
     answerId: "d",
-    explanation: "Start with a capital letter (Ravi) and end with a full stop.",
+    explanation: "Start with a capital (Ravi) and end with a full stop. 'Ravi likes mangoes' tempts because the capital is right, but it has no full stop at the end.",
     hints: ["Sentences start with a capital and usually end with a full stop.", "Ravi is a name, so it needs a capital."]
   }
 ];
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "pencil" }
     ],
     answerId: "c",
-    explanation: "\"Monday\" is the special name of a day, so it is a proper noun.",
+    explanation: "'Monday' is the special name of one day, so it is a proper noun. 'school' tempts because it is a place, but it names no special school.",
     hints: ["Proper nouns are special names.", "Teacher and school are common nouns."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "boxes" }
     ],
     answerId: "d",
-    explanation: "Words ending in x add -es: box \u2192 boxes.",
+    explanation: "Words ending in x add -es, so box becomes boxes. 'boxs' tempts because most words just add -s, but after x we add -es.",
     hints: ["Words ending in x, s, sh, or ch often add -es.", "Box + es = boxes."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "under" }
     ],
     answerId: "c",
-    explanation: "\"Tiny\" describes the puppy's size.",
+    explanation: "'Tiny' tells us the puppy's size, so it is the adjective. 'quickly' tempts because it is a describing word too, but it describes how something is done, not the puppy.",
     hints: ["Pick a word that describes the puppy.", "Ran is a verb; quickly tells how."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Them" }
     ],
     answerId: "b",
-    explanation: "Dog begins with a consonant sound, so we use a.",
+    explanation: "Dog begins with a consonant sound, so we use 'a'. 'An' tempts because it is also an article, but 'an' goes before vowel sounds, like 'an owl'.",
     hints: ["Dog begins with d \u2014 a consonant.", "Use a before consonant sounds."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The" }
     ],
     answerId: "d",
-    explanation: "There is only one moon we all know, so we say the moon.",
+    explanation: "There is only one moon we all know, so we say 'the moon'. 'A' tempts because there is one moon, but 'a' means any one, not the only one.",
     hints: ["The is used for something unique or already known.", "We say the sun and the moon."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "watching" }
     ],
     answerId: "a",
-    explanation: "Last week means the past. The past form is watched.",
+    explanation: "'Last week' means the past, so we use watched. 'watch' tempts because it is the base word, but it does not show the past.",
     hints: ["Last week = past time.", "Watch/watches are present forms."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "making" }
     ],
     answerId: "b",
-    explanation: "Every morning shows a present habit. Appa = he, so makes.",
+    explanation: "'Every morning' shows a habit, and Appa is one person, so we say makes. 'made' tempts because Appa's tea sounds like a story, but made is past, not every morning.",
     hints: ["Every morning = present habit.", "Made is past."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "She was baking." }
     ],
     answerId: "c",
-    explanation: "\"Bakes\" shows a present habit. Baked/was baking are past; will bake is future.",
+    explanation: "'Bakes' shows a present habit. 'She was baking.' tempts because the -ing form feels like now, but 'was' puts it in the past.",
     hints: ["Present tense is happening now or as a habit.", "Baked already happened."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "is raining" }
     ],
     answerId: "d",
-    explanation: "Look! means right now, so we use is raining.",
+    explanation: "'Look!' means it is happening right now, so we use is raining. 'rains' tempts because it is present, but it shows a habit, not this moment.",
     hints: ["Look! points to something happening now.", "Is + verb-ing = action in progress."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "How old are you" }
     ],
     answerId: "a",
-    explanation: "A question needs a capital letter at the start and a question mark at the end.",
+    explanation: "A question needs a capital at the start and a question mark at the end. 'How old are you' tempts with its capital, but the question mark is missing.",
     hints: ["A question begins with a capital letter and ends with a question mark.", "Check both the first letter and the last mark."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "I live in mumbai." }
     ],
     answerId: "c",
-    explanation: "I and Mumbai both need capitals. Mumbai is a place name.",
+    explanation: "'I' and 'Mumbai' both need capitals. 'I live in mumbai.' tempts because it starts correctly, but Mumbai is a place name and needs a capital too.",
     hints: ["The word I and place names need capitals.", "Mumbai is a proper noun."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "When is the test?" }
     ],
     answerId: "d",
-    explanation: "It is a question, so start with When (capital) and end with ?",
+    explanation: "A question starts with a capital and ends with a question mark. 'When is the test.' tempts with its capital, but a question cannot end with a full stop.",
     hints: ["This asks something \u2014 use a question mark.", "Start with a capital letter."]
   }
 ];

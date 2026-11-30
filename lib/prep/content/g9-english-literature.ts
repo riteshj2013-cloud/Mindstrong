@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She forgot her keys" }
     ],
     answerId: "a",
-    explanation: "Her fingers tighten on the cover even though she promised to return it — hesitation and conflict.",
+    explanation: "Her fingers tighten on the cover even though she promised to return it, showing conflict. 'She is lost' tempts because she stops at the door, but she knows where she is.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "anger" }
     ],
     answerId: "b",
-    explanation: "Sensory detail sets a quiet, reflective atmosphere rather than advancing plot alone.",
+    explanation: "Dust motes in the light set a quiet, reflective atmosphere rather than advancing the plot. 'danger' tempts because dust can suggest neglect, but nothing threatens Riya.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Riya should throw the letter away" }
     ],
     answerId: "c",
-    explanation: "The quote implies timing and readiness matter for a story’s impact.",
+    explanation: "The line implies that timing and readiness shape a story's impact. 'books expire quickly' tempts because of the word wait, but stories wait rather than expire.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A never-sent letter" }
     ],
     answerId: "d",
-    explanation: "The passage explicitly mentions a letter never sent.",
+    explanation: "The passage explicitly mentions a letter that was never sent. 'A train ticket' tempts because old journals often hold keepsakes, but only the letter is named.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "leaves the library forever" }
     ],
     answerId: "a",
-    explanation: "She decides she might be the right reader — engagement, not rejection.",
+    explanation: "She decides she might be the right reader herself. 'returns the journal immediately without thought' tempts because she promised to return it, but she thinks again.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "empty" }
     ],
     answerId: "b",
-    explanation: "“Worn” signals long use and age.",
+    explanation: "\"Worn\" signals long use and age. 'empty' tempts because an old book can feel bare, but the journal holds recipes and a letter.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Promises never matter" }
     ],
     answerId: "c",
-    explanation: "The delayed letter and “right reader” point to readiness with family stories.",
+    explanation: "The delayed letter and \"right reader\" point to readiness to face family stories. 'Cooking is difficult' tempts because the journal holds recipes, but they are not the point.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He dropped his bottle" }
     ],
     answerId: "a",
-    explanation: "The path “narrowed until Arjun had to turn sideways.”",
+    explanation: "The path \"narrowed until Arjun had to turn sideways\". 'He dropped his bottle' tempts because a water bottle is mentioned, but it stays with him.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "hyperbole" }
     ],
     answerId: "b",
-    explanation: "“Like” signals a simile comparing valley to a map.",
+    explanation: "\"Like\" signals a simile comparing the valley to a map. 'metaphor' tempts because it is a comparison, but a metaphor would not use like.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a recipe" }
     ],
     answerId: "c",
-    explanation: "The noon deadline gives purpose to the climb.",
+    explanation: "The noon deadline gives the climb a purpose. 'a villain' tempts because the sister sets a challenge, but she is not an enemy.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "humorous confidence / quiet mastery of the place" }
     ],
     answerId: "d",
-    explanation: "The playful personification makes the goat seem serenely in charge.",
+    explanation: "The playful personification makes the goat seem serenely in charge. 'the goat is dangerous' tempts because it blocks a cliff path, but its eyes are calm.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "he finished the climb" }
     ],
     answerId: "a",
-    explanation: "Surprise at his own laugh implies it is unusual for him in that moment.",
+    explanation: "Surprise at his own laugh implies laughing is unusual for him under pressure. 'he always laughs on cliffs' tempts because he laughs here, but surprise shows it is not a habit.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Noon dare alone" }
     ],
     answerId: "b",
-    explanation: "Narrow cliff path and wind imply peril through setting.",
+    explanation: "A narrow cliff path and wind imply peril through the setting. 'Noon dare alone' tempts because a dare suggests risk, but it sets the goal, not the danger.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "sleepy" }
     ],
     answerId: "c",
-    explanation: "Wind, narrow path, and dare create tension; the laugh and next step show resolve.",
+    explanation: "Wind, a narrow path and a dare create tension; the laugh and next step show resolve. 'purely comic' tempts because of the goat and the laugh, but the danger is real.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "continuing despite difficulty" }
     ],
     answerId: "d",
-    explanation: "After laughing, he takes the next step — persistence.",
+    explanation: "After laughing, he takes the next step, showing persistence. 'giving up' tempts because the path is hard, but he moves forward.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "judges dislike flowers" }
     ],
     answerId: "a",
-    explanation: "“Stubborn” personifies difficulty in the plant’s survival/growth.",
+    explanation: "\"Stubborn\" personifies the plant's hard struggle to survive and grow. 'it grows easily' tempts because stubborn things persist, but the word shows effort, not ease.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "pun" }
     ],
     answerId: "b",
-    explanation: "“Like” compares cheers to balloons — simile.",
+    explanation: "\"Like\" compares cheers to balloons, so it is a simile. 'metaphor' tempts because a comparison is made, but a metaphor would not use like.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "They are unrelated decoration" }
     ],
     answerId: "c",
-    explanation: "Curling edges are a small imperfect detail that humanises her stress.",
+    explanation: "Curling edges are a small imperfect detail that humanises her stress. 'They are unrelated decoration' tempts because the detail is tiny, but writers choose such details for a reason.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "figurative encouragement from the plant’s progress" }
     ],
     answerId: "d",
-    explanation: "The plant cannot vote; the image figuratively reassures Mira.",
+    explanation: "The plant cannot vote; the image figuratively reassures Mira. 'a judge’s scorecard' tempts because judging is coming, but the petal is not a score.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "the courtyard is empty" }
     ],
     answerId: "a",
-    explanation: "They rush to football; she tends a plant and a project — different energies.",
+    explanation: "Classmates rush to football while she tends her plant and project: different energies. 'she hates sports' tempts because she stays behind, but the text shows preference, not hatred.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "afraid of judges" }
     ],
     answerId: "b",
-    explanation: "Long, careful measurement signals persistence.",
+    explanation: "Six weeks of careful measurement signal persistence. 'afraid of judges' tempts because she is nervous, but the measuring shows method, not fear.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Judges are always unfair" }
     ],
     answerId: "c",
-    explanation: "Her steady care and the petal’s “vote” support quiet courage.",
+    explanation: "Her steady care and the petal's \"vote\" support quiet courage. 'Football is better than science' tempts because of the contrast, but the passage honours Mira's choice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "portray a character’s quiet resolve before judgment" }
     ],
     answerId: "d",
-    explanation: "Narrative focus is Mira’s feelings and resolve, not a rulebook.",
+    explanation: "The narrative centres on Mira's feelings and resolve, not rules. 'teach photosynthesis formulas' tempts because it is a plant project, but no science is explained.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Falling snow" }
     ],
     answerId: "a",
-    explanation: "Riya “breathed in the smell of paper.”",
+    explanation: "Riya \"breathed in the smell of paper\". 'Falling snow' tempts because dust motes float like flakes, but no snow is described.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a sports trophy" }
     ],
     answerId: "b",
-    explanation: "Recipes plus an unsent letter point to family memory and unfinished words.",
+    explanation: "Recipes plus an unsent letter point to family memory and unfinished words. 'a school textbook' tempts because the scene is a library, but the journal is personal.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "comic relief" }
     ],
     answerId: "c",
-    explanation: "Body language shows conflict without naming it.",
+    explanation: "Tightened fingers show conflict through body language without naming it. 'direct definition of fear' tempts because the gesture suggests feeling, but nothing is defined.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "end of day / fading afternoon" }
     ],
     answerId: "d",
-    explanation: "Late light implies late day.",
+    explanation: "Late light implies the end of the day. 'early morning' tempts because soft light comes at dawn too, but late points to evening.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "only dialogue" }
     ],
     answerId: "a",
-    explanation: "Narration follows Riya’s actions and thoughts from outside using “she.”",
+    explanation: "The narration follows Riya's actions and thoughts from outside using \"she\". 'first person (“I”)' tempts because we share her thoughts, but she never narrates.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The library is closing forever" }
     ],
     answerId: "b",
-    explanation: "An unsent letter kept with recipes implies emotional weight.",
+    explanation: "An unsent letter kept with recipes implies emotional weight for the family. 'Riya has never met her grandmother' tempts because the letter is old, but nothing says they never met.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "count goats" }
     ],
     answerId: "c",
-    explanation: "The simile makes the view vivid from the height of the path.",
+    explanation: "The simile makes the textured valley vivid from the height of the path. 'learn cartography' tempts because of the word map, but the image is descriptive.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "quietly marks limited resources on the climb" }
     ],
     answerId: "d",
-    explanation: "It notes constraint without melodrama.",
+    explanation: "Half-full water quietly notes a limit on resources without melodrama. 'proves he will fail' tempts because it hints at strain, but it proves nothing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "the noon signal" }
     ],
     answerId: "a",
-    explanation: "Laughing on a hard path suggests tension easing into courage.",
+    explanation: "Laughing on a hard path suggests tension easing into courage. 'anger at the goat' tempts because the goat blocks him, but the laugh is light, not angry.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "alliteration" }
     ],
     answerId: "b",
-    explanation: "A time-bound challenge from someone else drives action.",
+    explanation: "A time-bound challenge from someone else drives Arjun to act. 'flashback' tempts because the dare was set earlier, but it is not replayed as a past scene.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "mapmaker" }
     ],
     answerId: "c",
-    explanation: "The calm, “owning” goat adds a wry beat, not a true villain arc.",
+    explanation: "The calm, \"owning\" goat adds a wry moment, not a villain arc. 'antagonist villain' tempts because it is in Arjun's way, but it does nothing against him.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "giving it a human-like action (tugging)" }
     ],
     answerId: "d",
-    explanation: "Wind cannot literally tug as a person does; the verb personifies it.",
+    explanation: "Wind cannot literally tug as a person does; the verb personifies it. 'using a simile with “like”' tempts because it is figurative, but no like appears.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a football rulebook" }
     ],
     answerId: "a",
-    explanation: "Long patience vs. quick rush sharpens character contrast.",
+    explanation: "Six weeks of patience contrast with the classmates' quick rush. 'the marigold’s colour only' tempts because the flower is central, but colour is not about time.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "finished years ago" }
     ],
     answerId: "b",
-    explanation: "Imperfection under pressure invites empathy.",
+    explanation: "Imperfection under pressure makes Mira human and invites empathy. 'dishonest' tempts because flaws can suggest corner-cutting, but nothing hints at cheating.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "smell" }
     ],
     answerId: "c",
-    explanation: "The cheers are something we hear, but the writer shows them as bright balloons we can see rising. A sound is turned into a picture for the eyes.",
+    explanation: "We hear cheers, but the writer shows them as bright balloons we can see. 'touch of rubber only' tempts because balloons are rubber, but the image is about sight.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "incremental progress worth noticing" }
     ],
     answerId: "d",
-    explanation: "One new petal is small growth — progress.",
+    explanation: "One new petal is small growth, progress worth noticing. 'failure of the experiment' tempts because one petal seems little, but it shows growth.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "indifferent" }
     ],
     answerId: "a",
-    explanation: "Careful work plus reading the petal as confidence shows quiet hope.",
+    explanation: "Careful work plus reading the petal as confidence shows quiet hope. 'indifferent' tempts because she is calm, but she cares deeply.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "How to Build a Board Overnight" }
     ],
     answerId: "b",
-    explanation: "It centres the soft plant image and the coming judgment.",
+    explanation: "It centres the soft plant image and the coming judgment. 'The Loudest Cheer' tempts because cheers are described, but they belong to others.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "windows" }
     ],
     answerId: "c",
-    explanation: "Dust motes are tiny floating particles.",
+    explanation: "Dust motes are tiny floating particles. 'large stones' tempts because motes sounds solid, but they float in light.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "folded, uneven green expanse from above" }
     ],
     answerId: "d",
-    explanation: "Crumpled suggests uneven folds; green paints vegetation.",
+    explanation: "Crumpled suggests uneven folds, and green paints the vegetation. 'smooth flatness' tempts because maps are flat, but crumpled means folded.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "hiding the board forever" }
     ],
     answerId: "a",
-    explanation: "It waits with her — not yet in front of judges.",
+    explanation: "The board waits with her; she is not yet in front of judges. 'already gone home' tempts because the board is left leaning, but Mira is still there.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Riya notices the smell of paper" }
     ],
     answerId: "b",
-    explanation: "No email is mentioned; the letter is unsent and in the journal.",
+    explanation: "No email is mentioned; the letter is unsent and inside the journal. 'A librarian once spoke about stories and readers' tempts because it sounds invented, but the passage does include it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "hyperbole" }
     ],
     answerId: "c",
-    explanation: "It is a literal, grounding detail (not certain doom).",
+    explanation: "It is a literal detail that grounds the scene. 'foreshadowing certain death' tempts because limited water hints at risk, but nothing so dark is signalled.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "patience and careful observation" }
     ],
     answerId: "d",
-    explanation: "Six weeks of data and noticing one petal celebrate patience.",
+    explanation: "Six weeks of data and noticing one petal celebrate patience. 'only winning trophies' tempts because judging is ahead, but the passage values the work.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
