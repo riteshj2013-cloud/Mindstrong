@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The rain does not pass; it arrives fully" }
     ],
     answerId: "d",
-    explanation: "The narrator answers: \"It did not pass,\" then the sky opens.",
+    explanation: "The narrator answers, \"It did not pass,\" and the sky opens. 'The cloud vanishes' tempts readers who trust the speaker's hopeful words, but the passage shows the rain arriving in full instead.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "metaphor only without as/like" }
     ],
     answerId: "a",
-    explanation: "\"As if\" introduces a simile comparing the sky opening to a ripped seam.",
+    explanation: "\"As if\" introduces a comparison of the opening sky to a ripped seam, so it is a simile. 'metaphor only without as/like' tempts because sky and seam are compared, but the 'as if' marker makes it a simile.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a quiet past message amid a noisy present outside" }
     ],
     answerId: "d",
-    explanation: "The note urges company while the modern street is frantic and isolating in pace.",
+    explanation: "The old note urges company while the street outside rushes noisily past; a quiet past message amid noise is ironic. 'Arun finishing the journey alone in the text' tempts because the note mentions a journey, but Arun never finishes one.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "occur in outer space" }
     ],
     answerId: "c",
-    explanation: "Storm verandah and library both tie setting to inner response.",
+    explanation: "The storm verandah and the library both use vivid images to tie a setting to an inner feeling. 'reject the past' tempts because both contrast old and new, but each passage values the past rather than rejecting it.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   }
 ];

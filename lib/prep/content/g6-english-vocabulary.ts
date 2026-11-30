@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "quick" }
     ],
     answerId: "a",
-    explanation: "Ancient means very old.",
+    explanation: "Ancient means very old. 'modern' tempts because it is also about time, but it means the opposite: new.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "delay" }
     ],
     answerId: "c",
-    explanation: "Assist means help.",
+    explanation: "Assist means help. 'hinder' tempts because it is another action you do to someone, but it means getting in the way.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "plentiful" }
     ],
     answerId: "d",
-    explanation: "Scarce means not enough; plentiful is the opposite.",
+    explanation: "Scarce means not enough, so plentiful is the opposite. 'rare' tempts because it is linked to scarce, but it means nearly the same, not the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "colourful" }
     ],
     answerId: "a",
-    explanation: "Fierce here means violent or intense.",
+    explanation: "Fierce here means violent or intense. 'colourful' tempts if you picture a dramatic storm, but fierce describes strength, not colour.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "full of" }
     ],
     answerId: "d",
-    explanation: "Useful means full of use / having use.",
+    explanation: "Useful means full of use. 'without' tempts because suffixes often change meaning, but 'without' is the meaning of -less.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "run" }
     ],
     answerId: "a",
-    explanation: "A glance is a quick look.",
+    explanation: "A glance is a quick look. 'stare for hours' tempts because it is also about looking, but a glance is brief.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Always wet" }
     ],
     answerId: "c",
-    explanation: "Transparent materials let light through so you can see through them.",
+    explanation: "Transparent materials let light through so you can see through them. 'Cannot be seen through' tempts because it uses the same words, but it means opaque.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "cancel" }
     ],
     answerId: "a",
-    explanation: "Commence means begin.",
+    explanation: "Commence means begin. 'end' tempts because it is linked to events too, but it is the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "spread" }
     ],
     answerId: "b",
-    explanation: "Contract means shrink — opposite of expand.",
+    explanation: "Contract means shrink, the opposite of expand. 'spread' tempts because it is about size, but it means nearly the same as expand.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "new" }
     ],
     answerId: "c",
-    explanation: "Honest means truthful and fair.",
+    explanation: "Honest means truthful and fair. 'rich' tempts because traders handle money, but honesty is about truth, not wealth.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "miserable" }
     ],
     answerId: "d",
-    explanation: "Miserable means unhappy — the odd one.",
+    explanation: "Miserable means unhappy, so it is the odd one out. 'cheerful' tempts because it is the longest word, but it means happy, like the others.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Invisible" }
     ],
     answerId: "a",
-    explanation: "Durable means lasting / not easily worn out.",
+    explanation: "Durable means lasting a long time. 'Easily broken' tempts because it is about how things wear, but it means the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "visit" }
     ],
     answerId: "b",
-    explanation: "Departure is the opposite of arrival.",
+    explanation: "Departure is the opposite of arrival. 'welcome' tempts because it goes with arrivals, but it is not the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "swift always" }
     ],
     answerId: "c",
-    explanation: "Cautious means careful.",
+    explanation: "Cautious means careful. 'careless' tempts because it looks like careful, but -less makes it the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "start a friendly conversation" }
     ],
     answerId: "d",
-    explanation: "Break the ice means to start conversation and ease tension.",
+    explanation: "\"Break the ice\" means to start a friendly conversation. 'smash frozen water only' tempts if you read it literally, but it is an idiom.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "mortal" }
     ],
     answerId: "a",
-    explanation: "Moral means the lesson of a story.",
+    explanation: "A moral is the lesson of a story. 'morale' tempts because it looks and sounds similar, but it means team spirit or confidence.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "copied" }
     ],
     answerId: "b",
-    explanation: "Natural is opposite of artificial.",
+    explanation: "Natural is the opposite of artificial. 'plastic' tempts because plastic things are artificial, but that makes it a similar word, not the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "rough" }
     ],
     answerId: "c",
-    explanation: "Fragrant means sweet-smelling.",
+    explanation: "Fragrant means sweet-smelling. 'smelly in a bad way' tempts because it is about smell, but fragrant smells are pleasant.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "unwanted discarded material" }
     ],
     answerId: "d",
-    explanation: "Waste here means discarded unwanted material.",
+    explanation: "Waste here means unwanted, discarded material. 'a footrace' tempts if you confuse waste with a race, but the phrase is about kitchen rubbish.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "quiet" }
     ],
     answerId: "a",
-    explanation: "Rapid means quick.",
+    explanation: "Rapid means quick. 'slow' tempts because it is about speed too, but it is the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "defeat" }
     ],
     answerId: "d",
-    explanation: "Defeat is the opposite of victory.",
+    explanation: "Defeat is the opposite of victory. 'prize' tempts because it goes with winning, but it is something won, not the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "scatter" }
     ],
     answerId: "b",
-    explanation: "Shield means protect.",
+    explanation: "Shield means protect from harm. 'endanger' tempts because it is about harm too, but it means putting someone at risk.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "without" }
     ],
     answerId: "d",
-    explanation: "Careless means without care.",
+    explanation: "Careless means without care. 'full of' tempts because suffixes add meaning, but 'full of' is the meaning of -ful.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "lose" }
     ],
     answerId: "a",
-    explanation: "Purchase means buy.",
+    explanation: "Purchase means buy. 'sell' tempts because it is part of the same deal, but it is the opposite side.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "list" }
     ],
     answerId: "b",
-    explanation: "Exclude is the opposite of include.",
+    explanation: "Exclude is the opposite of include. 'contain' tempts because it sounds formal and related, but it means nearly the same as include.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "made of plastic" }
     ],
     answerId: "c",
-    explanation: "Fertile soil is good for growing plants.",
+    explanation: "Fertile soil is good for growing plants. 'barren' tempts because it is about soil too, but barren soil grows nothing.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "grow" }
     ],
     answerId: "a",
-    explanation: "Vanish means disappear.",
+    explanation: "Vanish means disappear. 'appear' tempts because it shares the same root as disappear, but it means the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "never" }
     ],
     answerId: "c",
-    explanation: "Annual means once a year.",
+    explanation: "Annual means happening once a year. 'weekly' tempts because it also tells how often, but annual comes from the Latin word for year.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "tiny" }
     ],
     answerId: "d",
-    explanation: "Tiny means small — the odd one.",
+    explanation: "Tiny means small, so it is the odd one out. 'enormous' tempts because it is the strongest word, but it still means big.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "made of stone only" }
     ],
     answerId: "a",
-    explanation: "Flexible means able to bend without breaking.",
+    explanation: "Flexible means able to bend without breaking. 'unable to bend' tempts because it is about bending, but it means rigid, the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "passing" }
     ],
     answerId: "b",
-    explanation: "Permanent is opposite of temporary.",
+    explanation: "Permanent is the opposite of temporary. 'brief' tempts because it is about time too, but it means nearly the same as temporary.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "clear" }
     ],
     answerId: "c",
-    explanation: "Difficult means hard.",
+    explanation: "Difficult means hard. 'easy' tempts because it is linked to difficulty, but it is the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "shared" }
     ],
     answerId: "b",
-    explanation: "Private is opposite of public.",
+    explanation: "Private is the opposite of public. 'shared' tempts because sharing is about people, but it means nearly the same as public.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "loud" }
     ],
     answerId: "c",
-    explanation: "Weary means tired.",
+    explanation: "Weary means tired. 'fresh' tempts because it is about energy too, but it means the opposite.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "evening twilight" }
     ],
     answerId: "d",
-    explanation: "Dusk is the dim light at the end of the day.",
+    explanation: "Dusk is the dim light at the end of the day. 'dawn' tempts because it is also twilight, but dawn comes at the start of the day.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   }
 ];

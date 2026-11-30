@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "clever" }
     ],
     answerId: "d",
-    explanation: "\"Clever\" and \"smart\" both mean quick to learn or think. The other words do not mean that.",
+    explanation: "'Clever' and 'smart' both mean quick to learn. 'sleepy' tempts if you picture a tired student in class, but sleepy is about needing rest, not about thinking.",
     hints: ["Make up a line about your smart cousin, then swap smart for each choice and listen.", "Sleepy is not about thinking well."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "corner" }
     ],
     answerId: "a",
-    explanation: "A \"present\" is another word for a \"gift\" — something you give to someone.",
+    explanation: "A present is something you give, just like a gift. 'problem' tempts only by its look; a problem is hard to solve, not something you wrap.",
     hints: ["Amma packed a gift for Ananya's birthday. Tell the story again using each choice in its place.", "A problem is not a gift."]
   },
   {
@@ -706,7 +706,7 @@ const lesson: ChapterDef["lesson"] = [
         { id: "d", text: "full — empty" },
       ],
       answerId: "b",
-      explanation: "Big and large mean nearly the same. The other pairs are opposites (antonyms).",
+      explanation: "Big and large mean nearly the same. 'full — empty' tempts because the two words often go together, but they are opposites, not synonyms.",
       hints: ["Synonyms are meaning twins.", "Hot and cold are opposites, so that pair is not the twins you need."],
     },
   },

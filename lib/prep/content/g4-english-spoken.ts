@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"I will.\"" }
     ],
     answerId: "a",
-    explanation: "\"May I\" and \"please\" make a request polite and respectful.",
+    explanation: "\"May I\" and \"please\" make a request polite. 'Yes. Please return it by next Friday.' tempts with its please, but it is an instruction, not a request.",
     hints: ["Look for May I or Could I with please.", "A polite request asks, not orders."],
   },
 {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He does not greet her." }
     ],
     answerId: "b",
-    explanation: "Aarav says \"Good afternoon, ma'am,\" which is a polite greeting for an older person.",
+    explanation: "Aarav says \"Good afternoon, ma'am,\" a polite greeting. 'He shouts Hello!' tempts because hello is a greeting, but Aarav does not shout it.",
     hints: ["Match the greeting to the time of day and the person.", "Ma'am shows respect for a grown-up."],
   },
 {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Write a poem." }
     ],
     answerId: "c",
-    explanation: "The librarian says to return the book by next Friday.",
+    explanation: "The librarian asks for the book back by next Friday. 'Buy a new book.' tempts because books are the topic, but nobody mentions buying one.",
     hints: ["Find the librarian's instruction.", "Return means bring the book back."],
   },
 {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Could I … please" }
     ],
     answerId: "d",
-    explanation: "\"Could I\" and \"please\" soften a request. Orders like \"Give me\" sound rude.",
+    explanation: "\"Could I\" and \"please\" soften a request. 'I want that' tempts because it says clearly what Meera needs, but it sounds like a demand, not a request.",
     hints: ["Polite asks often use Could I or May I.", "Cross out bossy orders."],
   },
 {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She does not know his name so she is rude." }
     ],
     answerId: "a",
-    explanation: "Calling an older shopkeeper \"uncle\" is a common respectful habit in Indian homes and markets.",
+    explanation: "In India, children often call an older man \"uncle\" out of respect. 'He is her real uncle from her family.' tempts because of the word, but he is the shopkeeper.",
     hints: ["Think about respectful ways children speak to elders.", "It is not always a family uncle."],
   },
 {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Whatever.\"" }
     ],
     answerId: "b",
-    explanation: "\"Come again!\" welcomes the customer kindly. The other lines sound unfriendly.",
+    explanation: "\"Come again!\" welcomes the customer back. '\"Pay faster next time.\"' tempts because it also mentions next time, but it scolds the customer.",
     hints: ["Kind closings invite the person back.", "Cross out rude or cold lines."],
   },
 {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Riya wants to keep the phone for herself." }
     ],
     answerId: "c",
-    explanation: "When someone is unavailable, a polite helper offers to take a message.",
+    explanation: "Her mother is busy, so Riya offers to write down the caller's words. 'Riya wants to end the call rudely.' tempts as the call ends, but she offers help.",
     hints: ["Mother is in a meeting — she cannot talk now.", "Taking a message is helpful and polite."],
   },
 {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Hello, this is Riya speaking.\"" }
     ],
     answerId: "d",
-    explanation: "A clear phone greeting names who is speaking: \"This is Riya speaking.\"",
+    explanation: "A clear phone greeting names the speaker: \"This is Riya speaking.\" '\"Mum is not here. Bye.\"' tempts because it gives news, but it never says who is speaking.",
     hints: ["Good phone manners start with a clear name.", "Cross out abrupt or rude openings."],
   },
 {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "School is closed tomorrow." }
     ],
     answerId: "a",
-    explanation: "The caller asks Riya to tell her mother that Mrs. Khan called about the PTA meeting.",
+    explanation: "The caller wants Amma told that Mrs. Khan called about the PTA meeting. 'School is closed tomorrow.' tempts because it is about school, but it is about a meeting.",
     hints: ["Copy the caller's exact reason for calling.", "Ignore details that were never said."],
   },
 {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He is answering a maths sum." }
     ],
     answerId: "b",
-    explanation: "\"Excuse me\" is a polite way to interrupt or get someone's attention.",
+    explanation: "\"Excuse me\" politely gets the teacher's attention before speaking. 'He is answering a maths sum.' tempts because it happens in class, but Kabir is asking, not answering.",
     hints: ["Excuse me softens an interruption.", "He asks before sharpening his pencil."],
   },
 {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"I don't care.\"" }
     ],
     answerId: "c",
-    explanation: "Saying sorry and promising to do better shows responsibility and respect.",
+    explanation: "Saying sorry and promising to remember shows respect. '\"So what? It's only an eraser.\"' tempts because an eraser is small, but it brushes off the teacher.",
     hints: ["Own the mistake gently.", "Cross out rude or careless replies."],
   },
 {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Good morning, Aunty!" }
     ],
     answerId: "d",
-    explanation: "\"Good morning\" matches the time of day and \"Aunty\" shows respect.",
+    explanation: "\"Good morning\" fits the time, and \"Aunty\" shows respect. 'What do you want?' tempts because it asks why she came, but it sounds rude.",
     hints: ["Match greeting to morning/afternoon/evening.", "Use a respectful name for elders."],
   },
 {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Nothing — walk away." }
     ],
     answerId: "a",
-    explanation: "Saying sorry and checking if they are fine is kind and responsible.",
+    explanation: "Saying sorry and checking on your classmate is kind. 'Haha, that was funny.' tempts because the bump was an accident, but laughing ignores whether they are hurt.",
     hints: ["Accidents need a quick sorry.", "Ask if the other person is okay."],
   },
 {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "I'm taking this." }
     ],
     answerId: "b",
-    explanation: "\"Could I… please?\" asks permission. The other lines sound like orders.",
+    explanation: "\"Could I… please?\" asks permission politely. 'Hand it over.' tempts because it is short and clear, but it is an order.",
     hints: ["Polite requests ask; they do not grab.", "Please softens the ask."],
   },
 {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Whatever." }
     ],
     answerId: "c",
-    explanation: "\"You're welcome\" (or \"My pleasure\") is the kind reply to thank you.",
+    explanation: "\"You're welcome\" is the kind reply to thanks. 'Finally!' tempts because you waited holding the door, but it makes the person feel bad.",
     hints: ["Thank you pairs with You're welcome.", "Cross out cold or boastful replies."],
   },
 {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Good evening, uncle." }
     ],
     answerId: "d",
-    explanation: "Return the same time-of-day greeting and add a respectful address.",
+    explanation: "Return the same greeting and add respect: Good evening, uncle. 'Good morning!' tempts because it is polite, but it is the wrong time after sunset.",
     hints: ["Evening greeting matches after sunset.", "Uncle is respectful for an older guard."],
   },
 {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Throw it away." }
     ],
     answerId: "a",
-    explanation: "You can say no politely and still be kind about the offer.",
+    explanation: "You can say no politely and still be kind about the ladoo. 'Throw it away.' tempts because you do not want it, but it is rude to your friend.",
     hints: ["Decline with thank you.", "Never insult the food or the giver."],
   },
 {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Tell me now or else." }
     ],
     answerId: "b",
-    explanation: "\"Excuse me\" plus \"could you please\" is the safe, polite way to ask a stranger.",
+    explanation: "\"Excuse me\" plus \"could you please\" is the polite way to ask a stranger. 'Hey you! Where's the park?' tempts because it asks directly, but it is rude.",
     hints: ["Start with Excuse me for strangers.", "Add please to the question."],
   },
 {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "I'm hanging up. Bye forever." }
     ],
     answerId: "c",
-    explanation: "Explain the problem calmly and check if she can hear you — patient and kind.",
+    explanation: "Explain the pause calmly and check she can hear you. 'This is so boring.' tempts because frozen screens are annoying, but it hurts Dadi.",
     hints: ["Tech glitches need a calm explanation.", "Check that the other person can hear you."],
   },
 {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Congratulations! Your drawing looked wonderful." }
     ],
     answerId: "d",
-    explanation: "Congratulating and praising the work is kind. Jealous comments hurt friends.",
+    explanation: "Congratulating and praising the drawing is kind. 'Lucky you — teachers are unfair.' tempts because it mentions the win, but it sounds jealous.",
     hints: ["Celebrate others' wins.", "Cross out jealous or mean lines."],
   },
 {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "You always scold me." }
     ],
     answerId: "a",
-    explanation: "Apologise, give a brief honest reason, and show how you will improve.",
+    explanation: "Apologise, give a brief honest reason and show how you will improve. 'Not my fault. Blame the auto.' tempts because traffic is real, but it gives no apology.",
     hints: ["Sorry first, then a short reason.", "Offer a plan to do better."],
   },
 {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Ignore them." }
     ],
     answerId: "b",
-    explanation: "Returning Namaste and welcoming the guest is warm and respectful.",
+    explanation: "Returning Namaste and welcoming the guest is warm. 'Ignore them.' tempts if you feel shy, but ignoring a guest is rude.",
     hints: ["Return the greeting you receive.", "Invite guests in kindly."],
   },
 {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "I'm telling everyone you are silly." }
     ],
     answerId: "c",
-    explanation: "A soft reminder with a reason is kind. Insults make noise worse.",
+    explanation: "A soft reminder with a reason is kind. 'Shut up right now!' tempts because it asks for quiet, but shouting it makes more noise.",
     hints: ["Remind gently and give a reason.", "Libraries need quiet voices."],
   },
 {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Of course! Let's take half each." }
     ],
     answerId: "d",
-    explanation: "Offering help cheerfully is a kind reply when a friend asks.",
+    explanation: "Offering help cheerfully is a kind reply. 'Ask someone else. I'm busy forever.' tempts because people can be busy, but it refuses unkindly.",
     hints: ["Friends help each other when they can.", "Cross out selfish refusals."],
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"You're welcome.\"" }
     ],
     answerId: "a",
-    explanation: "Amma uses \"please\" when asking Diya to pass the salt — that is a polite request.",
+    explanation: "Amma uses \"please\" when asking Diya to pass the salt. '\"Thank you.\"' tempts because it is polite too, but it thanks; it asks for nothing.",
     hints: ["Please marks a polite ask.", "Thank you is a reply, not the request."],
   },
 {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Yo, teacher!" }
     ],
     answerId: "b",
-    explanation: "After midday, \"Good afternoon\" is the fitting greeting.",
+    explanation: "After midday, \"Good afternoon\" fits. 'Good morning, ma'am.' tempts because it is polite, but 2 p.m. is after lunch, not morning.",
     hints: ["Afternoon fits after lunch / after 12.", "Keep ma'am for teachers."],
   },
 {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "You better give me more." }
     ],
     answerId: "c",
-    explanation: "\"May I… please?\" asks politely without sounding greedy.",
+    explanation: "\"May I… please?\" asks politely without sounding greedy. 'Give me the biggest piece.' tempts because it says what you want, but it is greedy and rude.",
     hints: ["Ask permission for more food.", "Small / please keeps it polite."],
   },
 {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "He says please and thank you, and states his stop clearly." }
     ],
     answerId: "d",
-    explanation: "Clear words plus please and thank you make public travel polite.",
+    explanation: "Vikram says please and thank you and states his stop clearly. 'He shouts the stop name.' tempts because buses are noisy, but shouting is not polite.",
     hints: ["Please and thank you matter on the bus too.", "State your stop clearly."],
   },
 {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Mum will punish you forever." }
     ],
     answerId: "a",
-    explanation: "Staying calm and helping clean shows kindness after an accident.",
+    explanation: "Staying calm and cleaning up together is kind. 'Mum will punish you forever.' tempts because the notebook is spoiled, but it scares your cousin.",
     hints: ["Accidents need calm, not blame.", "Offer to clean together."],
   },
 {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Silent — never answer." }
     ],
     answerId: "b",
-    explanation: "\"Just a moment, please\" is polite when you need a short wait.",
+    explanation: "\"Just a moment, please\" politely asks for a short wait. 'What now?!' tempts because you were studying, but it sounds annoyed.",
     hints: ["Ask for a brief wait politely.", "Avoid snapping at the door."],
   },
 {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"I'm busy. Deal with it.\"" }
     ],
     answerId: "c",
-    explanation: "Thanking the caller and saying bye closes a call politely.",
+    explanation: "Thanking the caller and saying bye closes a call politely. '\"Stop calling us.\"' tempts because it ends the call, but it is rude to the caller.",
     hints: ["End calls with thanks and a clear bye.", "Cross out rude hang-ups."],
   },
 {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Excuse me, please — this is my floor." }
     ],
     answerId: "d",
-    explanation: "\"Excuse me, please\" lets people make space without shoving.",
+    explanation: "\"Excuse me, please\" lets people make space. 'Move it!' tempts because you need to get out, but it is rude.",
     hints: ["Excuse me works in crowds.", "Name why you need space (your floor)."],
   },
 {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Don't look at it." }
     ],
     answerId: "a",
-    explanation: "Accept praise with a simple thank you — warm, not boastful.",
+    explanation: "Accept praise with a simple thank you. 'Obviously. I'm the best.' tempts because it agrees with the guest, but it boasts.",
     hints: ["Thank you accepts praise kindly.", "Avoid boasting or putting yourself down harshly."],
   },
 {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "I'll force it open myself without asking." }
     ],
     answerId: "b",
-    explanation: "Ask the person nearest the window with Could you… please.",
+    explanation: "Ask the classmate near the window with Could you… please. 'Open it. Now.' tempts because it is clear, but it is an order.",
     hints: ["Ask the classmate who can reach it.", "Please keeps the ask soft."],
   },
 {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The others were useless." }
     ],
     answerId: "c",
-    explanation: "A short thank you to the coach is respectful and cheerful.",
+    explanation: "A short thank you to the coach is respectful. 'I know.' tempts because the catch was great, but it sounds proud.",
     hints: ["Thank coaches for praise.", "Don't put teammates down."],
   },
 {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Papa is busy right now. May I take a message, please?" }
     ],
     answerId: "d",
-    explanation: "Explain briefly and offer to take a message — clear and polite.",
+    explanation: "Explain briefly and offer to take a message. 'Who is this? Speak fast.' tempts because you need the caller's name, but it is rude and takes no message.",
     hints: ["Don't share private details loudly; say busy.", "Offer to take a message."],
   },
 {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Angry silence and shove." }
     ],
     answerId: "a",
-    explanation: "A calm Excuse me plus a clear fact fixes the line without a fight.",
+    explanation: "A calm \"Excuse me\" and a clear fact fix the line. 'Hey! Cheater!' tempts because the person stepped ahead, but it was a mistake.",
     hints: ["Stay calm in queues.", "State the fact politely."],
   },
 {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "No sweets for you." }
     ],
     answerId: "b",
-    explanation: "Festival greetings welcome guests warmly: Happy Diwali!",
+    explanation: "Festival greetings welcome guests warmly: Happy Diwali! 'Why are you here so late?' tempts because Diwali guests come at night, but it sounds unwelcoming.",
     hints: ["Festival + welcome fits guests at night.", "Don't send guests away rudely."],
   },
 {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "I might keep one." }
     ],
     answerId: "c",
-    explanation: "Thank the lender when you return what you borrowed.",
+    explanation: "Thank the lender when you return the pens. 'I took them. Done.' tempts because you returned them, but it gives no thanks.",
     hints: ["Return + thank you completes borrowing.", "Never insult their things."],
   },
 {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Go straight past the chai stall, then turn left. You'll see it." }
     ],
     answerId: "d",
-    explanation: "Clear, simple directions help a visitor — kind and useful.",
+    explanation: "Clear, simple directions help the tourist. 'Ask someone else — I'm busy playing.' tempts if you are busy, but you know the way.",
     hints: ["Give short clear steps.", "Helping visitors is good manners."],
   },
 {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Don't talk to me when you lose." }
     ],
     answerId: "a",
-    explanation: "Encourage effort and offer to help next time — that is kindness.",
+    explanation: "Encouraging effort and offering practice is kind. 'Racing is for winners only.' tempts because races have winners, but it hurts your sad friend.",
     hints: ["Praise effort, not only winning.", "Offer to practise together."],
   },
 {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "I'm leaving the group forever." }
     ],
     answerId: "b",
-    explanation: "Acknowledge their idea, then gently offer yours — respectful teamwork.",
+    explanation: "Acknowledge their idea, then gently add yours. 'My idea only. Sit down.' tempts because you disagree, but it shuts the group out.",
     hints: ["Start by noticing their point.", "Offer your idea with Could we…"],
   },
 {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Gross, right?" }
     ],
     answerId: "c",
-    explanation: "\"Excuse me\" after a sneeze is simple good manners.",
+    explanation: "\"Excuse me\" after a sneeze is good manners. 'Nothing.' tempts because sneezes cannot be helped, but a short excuse me is polite.",
     hints: ["Sneezes get a quick Excuse me.", "Cover your mouth too (habit)."],
   },
 {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Yes, please! I'd love to join." }
     ],
     answerId: "d",
-    explanation: "An eager yes with please/love to join sounds warm and clear.",
+    explanation: "An eager yes with \"please\" sounds warm. 'Maybe. Stop asking.' tempts because it does not refuse, but you are interested, and it is rude.",
     hints: ["Say yes clearly when you want to join.", "Don't set rude conditions."],
   },
 {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "I'll step on yours too." }
     ],
     answerId: "a",
-    explanation: "Accept a sincere sorry with That's all right or No worries.",
+    explanation: "Accept a sincere sorry with \"That's all right.\" 'You did it on purpose!' tempts because your foot hurts, but it was an accident.",
     hints: ["Accept apologies graciously.", "Don't threaten back."],
   },
 {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "I demand my bag!" }
     ],
     answerId: "b",
-    explanation: "Excuse me + Could you please + clear need is the right office tone.",
+    explanation: "Excuse me, could you please and a clear need is the right office tone. 'I demand my bag!' tempts because you need it, but demanding is rude.",
     hints: ["Office talk stays polite and clear.", "Name what you need."],
   },
 {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Blame the app forever." }
     ],
     answerId: "c",
-    explanation: "A quick sorry and muting shows you care about the class.",
+    explanation: "A quick sorry and muting shows you care. 'Blame the app forever.' tempts because it was an accident, but it skips the apology.",
     hints: ["Apologise briefly for the noise.", "Mute right away."],
   },
 {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Yes, Aunty. I'd be happy to help." }
     ],
     answerId: "d",
-    explanation: "Helping an elderly neighbour kindly is respectful community manners.",
+    explanation: "Helping an elderly neighbour kindly is good manners. 'Only if you buy me chips.' tempts because it says yes, but asking for a reward is rude.",
     hints: ["Elders' small asks deserve a warm yes when you can.", "Tulsi care is a kind favour."],
   }
 ];
@@ -707,7 +707,7 @@ const lesson: ChapterDef["lesson"] = [
         { id: "d", text: "Whatever." },
       ],
       answerId: "a",
-      explanation: "You're welcome is the warm, usual reply to thank you.",
+      explanation: "\"You're welcome\" is the warm reply to thanks. 'Whatever.' tempts because it is short and casual, but it sounds uncaring.",
       hints: ["Thank you pairs with You're welcome.", "Cross out cold replies."],
     },
   },

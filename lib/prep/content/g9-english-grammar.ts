@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She not like tea." }
     ],
     answerId: "a",
-    explanation: "Third-person singular needs doesn’t + base verb.",
+    explanation: "Third-person singular needs doesn’t with the base verb. 'She doesn’t likes tea.' tempts because she usually takes -s, but after doesn’t the verb stays plain.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "are living" }
     ],
     answerId: "b",
-    explanation: "Future perfect marks duration completed by a future point.",
+    explanation: "The future perfect marks a duration completed by a future point. 'will live' tempts because it is future, but it does not show ten years already finished by June.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The chef was cooked the meal." }
     ],
     answerId: "c",
-    explanation: "Object becomes subject; past simple → was/were + past participle.",
+    explanation: "The object becomes the subject, and past simple becomes was with a past participle. 'The chef was cooked the meal.' tempts because it has was cooked, but the chef is not cooked.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Let’s go its late." }
     ],
     answerId: "b",
-    explanation: "Let’s = let us; it’s = it is; semicolon joins related clauses.",
+    explanation: "Let’s means let us, it’s means it is, and a semicolon joins related clauses. 'Lets go, its late.' tempts because it reads smoothly, but both apostrophes are missing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "interrogative" }
     ],
     answerId: "c",
-    explanation: "Was sung + by-phrase marks passive.",
+    explanation: "\"Was sung\" plus a by-phrase marks the passive. 'active voice' tempts because the choir is doing the singing, but the song is the subject.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "am living yesterday" }
     ],
     answerId: "a",
-    explanation: "Wh-question becomes statement order with backshift: lived.",
+    explanation: "A wh-question becomes statement order with backshift: lived. 'live' tempts because it matches the original, but asked needs the past.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "most easy" }
     ],
     answerId: "b",
-    explanation: "Easier is the correct comparative; avoid double comparative.",
+    explanation: "\"Easier\" is the correct comparative. 'more easier' tempts because more also compares, but using both doubles the comparative.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "meets" }
     ],
     answerId: "a",
-    explanation: "Look forward to + gerund.",
+    explanation: "\"Look forward to\" takes a gerund. 'meet' tempts because to usually comes before a base verb, but here to is a preposition.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "suggested going" }
     ],
     answerId: "d",
-    explanation: "Suggest + gerund (or that-clause), not to-infinitive.",
+    explanation: "Suggest takes a gerund or a that-clause, not a to-infinitive. 'suggested to go' tempts because it copies the sentence, but that is the error being corrected.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "having" }
     ],
     answerId: "a",
-    explanation: "Past perfect for earlier past before another past.",
+    explanation: "The past perfect marks the earlier of two past actions. 'has' tempts because has finished is common, but it cannot sit before a past event like started.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "My brother which lives in Pune is a doctor." }
     ],
     answerId: "b",
-    explanation: "Non-defining clauses take commas; that is not used in non-defining clauses; who for people.",
+    explanation: "Non-defining clauses take commas and use who for people. 'My brother, that lives in Pune, is a doctor.' tempts because it has the commas, but that is not used in non-defining clauses.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "going" }
     ],
     answerId: "c",
-    explanation: "It’s time + past tense form (unreal present).",
+    explanation: "\"It’s time\" takes a past form for an unreal present: went. 'go' tempts because the action is now, but this pattern needs the past.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "be" }
     ],
     answerId: "a",
-    explanation: "Team as a single unit often takes singular was (especially in Indian exam English).",
+    explanation: "A team acting as one unit usually takes the singular was. 'were' tempts because a team has many players, but here it acts as one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The storm broken window." }
     ],
     answerId: "b",
-    explanation: "Restore the agent as subject; past simple active: broke.",
+    explanation: "Restore the agent as subject in past simple: The storm broke the window. 'The window broke the storm.' tempts because it uses broke, but it swaps doer and receiver.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "future perfect" }
     ],
     answerId: "b",
-    explanation: "Had been + -ing marks past perfect continuous.",
+    explanation: "\"Had been\" with an -ing verb marks the past perfect continuous. 'present perfect' tempts because been appears, but had makes it past.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a new black leather bag" }
     ],
     answerId: "d",
-    explanation: "Typical order: opinion/age → colour → material.",
+    explanation: "The usual order is age, then colour, then material. 'a black new leather bag' tempts because leather is rightly last, but age comes before colour.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "over than" }
     ],
     answerId: "a",
-    explanation: "Prefer A to B.",
+    explanation: "The pattern is prefer one thing to another: prefer tea to coffee. 'than' tempts because preferring compares, but than goes with rather.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "are receiving" }
     ],
     answerId: "c",
-    explanation: "Each is singular → receives.",
+    explanation: "\"Each\" is singular, so receives. 'are receiving' tempts because players is plural, but the subject is each.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "at" }
     ],
     answerId: "b",
-    explanation: "Insist on + gerund/noun.",
+    explanation: "\"Insist on\" takes a gerund or noun. 'to' tempts because to often follows verbs, but insist pairs with on.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "closed" }
     ],
     answerId: "c",
-    explanation: "Told + object + to-infinitive.",
+    explanation: "A reported command uses told, an object and a to-infinitive. 'close' tempts because it copies the command, but reported commands need to.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "She writes a letter." }
     ],
     answerId: "a",
-    explanation: "Has/have + past participle = present perfect.",
+    explanation: "Has/have with a past participle makes the present perfect. 'She had written a letter.' tempts because it has a participle, but had makes it past perfect.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "One my friends is a pilot." }
     ],
     answerId: "b",
-    explanation: "One of + plural noun + singular verb.",
+    explanation: "\"One of\" takes a plural noun and a singular verb. 'One of my friends are a pilot.' tempts because it fixes friends, but the verb must agree with one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "but" }
     ],
     answerId: "c",
-    explanation: "No sooner…than.",
+    explanation: "The fixed pair is no sooner… than. 'when' tempts because hardly… when is a similar pattern, but no sooner takes than.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "whose" }
     ],
     answerId: "d",
-    explanation: "Whose shows possession (man’s house).",
+    explanation: "Whose shows possession: the man's house. 'whom' tempts because it refers to a person, but it cannot show ownership.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "thar" }
     ],
     answerId: "b",
-    explanation: "There indicates place.",
+    explanation: "There indicates place: over there. 'their' tempts because it sounds the same, but it shows ownership.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "have we seen" }
     ],
     answerId: "d",
-    explanation: "Negative adverb fronting triggers inversion: have we seen.",
+    explanation: "A fronted negative adverb triggers inversion: have we seen. 'we have seen' tempts because it is normal order, but seldom at the start needs inversion.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

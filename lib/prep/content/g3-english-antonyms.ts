@@ -706,7 +706,7 @@ const lesson: ChapterDef["lesson"] = [
         { id: "d", text: "start — begin" },
       ],
       answerId: "c",
-      explanation: "Hot and cold are opposites. The other pairs are synonyms (nearly the same meaning).",
+      explanation: "Hot and cold are opposites. 'big — large' tempts because the two words look like a size pair, but they mean nearly the same, so they are synonyms.",
       hints: ["Antonyms are meaning opposites.", "Big and large are twins, not opposites."],
     },
   },
