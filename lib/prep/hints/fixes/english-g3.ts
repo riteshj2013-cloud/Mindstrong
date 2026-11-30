@@ -117,7 +117,7 @@ export const G3_ENGLISH_HINT_FIXES: Record<string, HintOverlay> = {
   "g3-eng-synonyms-b-q01": ["Make up a line about an angry auto driver in traffic, then swap angry for each choice.", "Calm is closer to the opposite."],
   "g3-eng-synonyms-b-q04": ["The clue is 'after she cleaned it'. Test each choice against Nisha's room.", "Messy is the opposite of neat."],
   "g3-eng-synonyms-b-q05": ["Say 'The strong wind shook the tree', then swap strong for each choice.", "Weak is the opposite of strong."],
-  "g3-eng-synonyms-b-q06": ["Say 'Please ___ softly in the class' with each word in the gap. Keep the one matching talk.", "Run is a different action."],
+  "g3-eng-synonyms-b-q06": ["Ma'am can hear you talk softly in class. For each choice, think: could she hear you doing it?", "Softly tells how you talk in class. Each choice must still make sense with softly."],
   "g3-eng-synonyms-b-q08": ["Look up at the night sky. Paint the moon with each choice, one at a time.", "Dark is closer to the opposite."],
   "g3-eng-synonyms-b-q10": ["Diya has ₹50 and wants the pencil box. Think what happens to the box with each choice.", "Sell means you give it away for money."],
   "g3-eng-synonyms-b-q11": ["Picture the old school building. Say 'The building is ___' with each choice.", "New is the opposite of old."],
