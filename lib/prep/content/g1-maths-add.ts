@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "3" }
     ],
     answerId: "a",
-    explanation: "2 + 3 = 5: start at 2 and count on 3. 4 is tempting if you count one object too few.",
+    explanation: "Hold up 2 fingers, then 3 more. Count them all: 5 fingers. So 2 + 3 = 5. 6 is tempting if you count one finger twice.",
     hints: ["Count on from 2.", "Start at 2 and say three more numbers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "8" }
     ],
     answerId: "c",
-    explanation: "4 + 2 = 6: start at 4 and count on 2. 5 is tempting if you add when the question asks you to take away.",
+    explanation: "4 laddoos and 2 more laddoos make 6 laddoos. So 4 + 2 = 6. 5 is tempting if you say 4 again as your first count, so you stop one short.",
     hints: ["Count on 2 from 4.", "Start at 4 and say two more numbers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "9" }
     ],
     answerId: "a",
-    explanation: "3 + 3 = 6: start at 3 and count on 3. 5 is tempting if you take away when the question asks you to add.",
+    explanation: "3 + 3 is double 3. 3 kites and 3 more kites make 6 kites. 5 is tempting if you say 3 again when you start to count on.",
     hints: ["3 + 3 is a double.", "Hold up 3 fingers on each hand and count them all."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "8" }
     ],
     answerId: "c",
-    explanation: "Riya had 2 sweets and got 4 more, so 2 + 4 = 6 sweets. 5 is tempting if you start the count from the wrong end of the row.",
+    explanation: "Riya has 2 sweets and gets 4 more. 2 + 4 = 6, so she has 6 sweets. 5 is tempting if you count on from 2 and say '2' for the first new sweet.",
     hints: ["Riya has 2 sweets and gets 4 more.", "Start at 4 and count on 2 more."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "7" }
     ],
     answerId: "a",
-    explanation: "7 + 2 = 9: start at 7 and count on 2. 8 is tempting if you double-count one of the groups.",
+    explanation: "Start at 7 and count on 2. You reach 9, so 7 + 2 = 9. 8 is tempting if you stop after one jump on the number line.",
     hints: ["Count on 2 from 7.", "Start at 7 and say two more numbers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "9" }
     ],
     answerId: "b",
-    explanation: "4 + 4 = 8: start at 4 and count on 4. 7 is tempting if you count one object too many.",
+    explanation: "4 + 4 is double 4. Two hands with 4 fingers up show 8 fingers, so 4 + 4 = 8. 7 is tempting if you count on from 4 and call the 4 'one'.",
     hints: ["4 + 4 is a double.", "Hold up 4 fingers on each hand and count them all."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "6" }
     ],
     answerId: "a",
-    explanation: "5 + 3 = 8: start at 5 and count on 3. 7 is tempting if you count one object too few.",
+    explanation: "Start at 5 and count on 3 more to reach 8. So 5 + 3 = 8. 7 is tempting if the 5 you start on is counted as one of the 3 steps.",
     hints: ["Count on 3 from 5.", "Start at 5 and say three more numbers."]
   },
   {
@@ -224,7 +224,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "a",
-    explanation: "3 + 4 = 7: start at 4 and count on 3. 6 is tempting if you add when the question asks you to take away.",
+    explanation: "Put 3 marbles with 4 marbles. Now there are 7 marbles, so 3 + 4 = 7. 6 is tempting if you start counting on at 4 itself, not at the number after it.",
     hints: ["Count on from 4, the bigger number.", "Start at 4 and say three more numbers."]
   },
   {
@@ -237,7 +237,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "8" }
     ],
     answerId: "b",
-    explanation: "5 + 5 = 10: start at 5 and count on 5. 9 is tempting if you take away when the question asks you to add.",
+    explanation: "5 fingers on one hand and 5 on the other make 10 fingers. So 5 + 5 = 10. 9 is tempting if your first count lands on 5 again.",
     hints: ["5 + 5 is a double.", "Hold up all fingers on both hands. 5 on each. Count them."]
   },
   {
@@ -250,7 +250,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "c",
-    explanation: "2 + 5 = 7: start at 5 and count on 2. 6 is tempting if you start the count from the wrong end of the row.",
+    explanation: "Start with the bigger number, 5, and count on 2. You reach 7, so 2 + 5 = 7. 6 is tempting if you count on only 1 of the 2.",
     hints: ["Start at 5, the bigger number, and add 2.", "Say 5, then count on 2 more."]
   },
   {
@@ -289,7 +289,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "7" }
     ],
     answerId: "b",
-    explanation: "6 + 3 = 9: start at 6 and count on 3. 8 is tempting if you double-count one of the groups.",
+    explanation: "6 rotis and 3 more rotis on the plate make 9 rotis. So 6 + 3 = 9. 10 is tempting if you count on 4 steps from 6 instead of 3.",
     hints: ["Count on 3 from 6.", "Start at 6 and say three more numbers."]
   },
   {
@@ -302,7 +302,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "c",
-    explanation: "Neha had 4 crayons and found 3 more, so 4 + 3 = 7 crayons. 6 is tempting if you count one object too many.",
+    explanation: "Neha has 4 crayons and finds 3 more. 4 + 3 = 7, so she has 7 crayons. 8 is tempting if you count on 4 steps instead of 3, one step too many.",
     hints: ["Neha has 4 crayons and finds 3 more.", "Start at 4 and count on 3 more."]
   },
   {
@@ -315,7 +315,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "10" }
     ],
     answerId: "d",
-    explanation: "7 + 3 = 10: start at 7 and count on 3. 9 is tempting if you count one object too few.",
+    explanation: "7 and 3 make a full ten, so 7 + 3 = 10. 11 is tempting if you count on one step too far, past the ten.",
     hints: ["Count on 3 from 7.", "Start at 7 and say three more numbers."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "7" }
     ],
     answerId: "a",
-    explanation: "2 + 7 = 9: start at 7 and count on 2. 8 is tempting if you add when the question asks you to take away.",
+    explanation: "Start at the bigger number, 7, and count on 2 more. You reach 9, so 2 + 7 = 9. 7 is tempting if you write the bigger number and forget to add the 2.",
     hints: ["Start at 7, the bigger number.", "Say 7, then count on 2 more."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "6" }
     ],
     answerId: "a",
-    explanation: "3 + 5 = 8: start at 5 and count on 3. 7 is tempting if you take away when the question asks you to add.",
+    explanation: "Start at the bigger number, 5, and count on 3. You reach 8, so 3 + 5 = 8. 7 is tempting if you miss one of the 3 jumps.",
     hints: ["Start at 5, the bigger number, and add 3.", "Say 5, then count on 3 more."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "8" }
     ],
     answerId: "c",
-    explanation: "6 + 4 = 10: start at 6 and count on 4. 9 is tempting if you start the count from the wrong end of the row.",
+    explanation: "6 and 4 are number partners that make 10. So 6 + 4 = 10. 9 is tempting if you begin the count on at 6 itself.",
     hints: ["Count on 4 from 6.", "Start at 6 and say four more numbers."]
   },
   {

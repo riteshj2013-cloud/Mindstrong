@@ -40,7 +40,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "x\u00b2" }
     ],
     answerId: "c",
-    explanation: "The coefficient is the numerical factor multiplying x², which is 4. 1 is tempting if you quote the constant term or the power instead of the numerical factor of the named variable; that factor is 4.",
+    explanation: "In the term 4x², the number multiplying x² is 4, so the coefficient of x² is 4. x² is tempting if you give the letter part of the term instead of the number in front of it.",
     hints: ["The coefficient is the number multiplying x². Find the x² term and read its number."]
   },
   {
@@ -53,7 +53,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "7x + 2" }
     ],
     answerId: "d",
-    explanation: "Like terms: 2x + 5x = 7x and 3 + (−1) = 2, so the sum is 7x + 2. 7x + 4 is tempting if you add the constants without applying their signs (or add a constant into the x-term); combining like terms carefully gives 7x + 2.",
+    explanation: "Add the x terms: 2x + 5x = 7x. Add the numbers: 3 + (−1) = 2. So the sum is 7x + 2. 7x + 4 is tempting if you drop the minus on the 1 and work out 3 + 1 = 4.",
     hints: ["Add like terms: 2x with 5x, and 3 with −1."]
   },
   {
@@ -66,7 +66,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "2x \u2212 2" }
     ],
     answerId: "a",
-    explanation: "Distribute the minus: 5x − 2 − 3x − 4 = 2x − 6. 2x + 2 is tempting if you forget to change the sign of every term in the subtracted expression; distributing the minus gives 2x − 6.",
+    explanation: "Subtracting a bracket subtracts each term in it: 5x − 2 − 3x − 4 = 2x − 6. 2x + 2 is tempting if you subtract 3x but add the 4, so −2 + 4 = 2.",
     hints: ["The minus before the bracket changes both signs in (3x + 4). Then combine like terms."]
   },
   {
@@ -105,7 +105,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "2x \u2212 8" }
     ],
     answerId: "d",
-    explanation: "Distribute: 2 × x − 2 × 4 = 2x − 8. 2x − 4 is tempting if you distribute onto only one term inside the brackets; multiplying every term inside gives 2x − 8.",
+    explanation: "Multiply both terms inside by 2: 2 × x = 2x and 2 × 4 = 8. So 2(x − 4) = 2x − 8. 2x − 4 is tempting if you multiply the x by 2 but leave the 4 as it is.",
     hints: ["Multiply 2 by both x and −4 inside the bracket."]
   },
   {
@@ -118,7 +118,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a\u00b2 \u2212 b\u00b2" }
     ],
     answerId: "a",
-    explanation: "The square of a sum is a² + 2ab + b². a² + b² is tempting if you confuse a near-identity expansion (forgetting a middle term or sign); the correct identity result is a² + 2ab + b².",
+    explanation: "Write (a + b)² as (a + b)(a + b). That gives a² + ab + ab + b², which is a² + 2ab + b². a² + b² is tempting if you square each letter but leave out the two ab cross terms.",
     hints: ["Write (a + b)² as (a + b)(a + b) and multiply every term by every term."]
   },
   {
@@ -157,7 +157,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "25" }
     ],
     answerId: "d",
-    explanation: "(2 + 3)² = 5² = 25. 13 is tempting if you substitute into only some of the terms; evaluating every term with the given value gives 25.",
+    explanation: "Put x = 2 inside the bracket first: 2 + 3 = 5. Then 5² = 25. 13 is tempting if you square each part on its own: 2² + 3² = 4 + 9 = 13. That misses the middle part.",
     hints: ["Put x = 2 into the bracket first, then square the result."]
   },
   {
@@ -209,7 +209,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "9x\u00b2 + 12x + 4" }
     ],
     answerId: "d",
-    explanation: "(3x)² + 2·3x·2 + 2² = 9x² + 12x + 4. 9x² + 4 is tempting if you confuse a near-identity expansion (forgetting a middle term or sign); the correct identity result is 9x² + 12x + 4.",
+    explanation: "Use (a + b)² = a² + 2ab + b² with a = 3x and b = 2. The parts are (3x)² = 9x², 2 × 3x × 2 = 12x and 2² = 4. So the answer is 9x² + 12x + 4. 9x² + 6x + 4 is tempting if you write the middle term as 3x × 2 = 6x and forget to double it.",
     hints: ["Use (a + b)² = a² + 2ab + b² with a = 3x and b = 2."]
   },
   {
@@ -300,7 +300,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "10204" }
     ],
     answerId: "c",
-    explanation: "102² = (100 + 2)² = 10000 + 400 + 4 = 10404. 10400 is tempting if you substitute into only some of the terms; evaluating every term with the given value gives 10404.",
+    explanation: "Write 102 as 100 + 2. Then (100 + 2)² = 100² + 2 × 100 × 2 + 2² = 10,404. 10400 is tempting if you add 100² and 2 × 100 × 2 but leave out the last term, 2² = 4.",
     hints: ["Write 102 as 100 + 2 and use (a + b)² = a² + 2ab + b²."]
   },
   {
@@ -329,7 +329,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "x\u00b2 + 2x + 1" }
     ],
     answerId: "b",
-    explanation: "A binomial has exactly two terms; x + 5 has two. 7 is tempting if you move a term across the equals sign without changing its sign; solving carefully gives x + 5.",
+    explanation: "A binomial has exactly two terms. x + 5 has two terms, x and 5, joined by a plus sign. 3x is tempting if you count 3 and x as two terms, but 3 × x is one single term.",
     hints: ["A binomial has exactly two terms. Count the terms in each expression."]
   },
   {
@@ -355,7 +355,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\u22125" }
     ],
     answerId: "d",
-    explanation: "The term −5y has coefficient −5. 2 is tempting if you quote the constant term or the power instead of the numerical factor of the named variable; that factor is −5.",
+    explanation: "The y term is −5y, so the number multiplying y is −5, sign included. 5 is tempting if you read the number in front of y but drop the minus sign that belongs to it.",
     hints: ["The coefficient of y is the number in front of y, including its sign."]
   },
   {
@@ -368,7 +368,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "3x\u00b2 \u2212 2x" }
     ],
     answerId: "a",
-    explanation: "x² + 2x² = 3x², 3x − 5x = −2x, and +1 remains. 3x² + 8x + 1 is tempting if you add the constants without applying their signs (or add a constant into the x-term); combining like terms carefully gives 3x² − 2x + 1.",
+    explanation: "Group like terms: x² + 2x² = 3x², and 3x − 5x = −2x. The 1 has no partner, but it still stays in the answer. So the sum is 3x² − 2x + 1. 3x² − 2x is tempting if you leave out the 1 because nothing pairs with it.",
     hints: ["Group like terms: x² with 2x², and 3x with −5x. Keep the constant +1."]
   },
   {
@@ -381,7 +381,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5a \u2212 2" }
     ],
     answerId: "b",
-    explanation: "7a − 3 − 2a + 5 = 5a + 2. 5a − 8 is tempting if you forget to change the sign of every term in the subtracted expression; distributing the minus gives 5a + 2.",
+    explanation: "Taking away −5 is the same as adding 5. So 7a − 3 − 2a + 5 = 5a + 2. 5a − 8 is tempting if you keep −5 after opening the bracket: −3 − 5 = −8.",
     hints: ["The minus before (2a − 5) changes both signs inside. Then combine like terms."]
   },
   {
@@ -420,7 +420,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "2x + 5" }
     ],
     answerId: "a",
-    explanation: "The minus flips both signs: −2x + 5. −2x − 5 is tempting if you distribute onto only one term inside the brackets; multiplying every term inside gives −2x + 5.",
+    explanation: "A minus in front of a bracket changes the sign of each term inside: 2x becomes −2x and −5 becomes +5. So −(2x − 5) = −2x + 5. −2x − 5 is tempting if you change the sign of 2x only and copy the −5 unchanged.",
     hints: ["The minus sign outside multiplies every term inside (2x − 5) by −1."]
   },
   {

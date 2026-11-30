@@ -368,7 +368,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "12" }
     ],
     answerId: "d",
-    explanation: "Multiply every term by 12, the LCM of 4 and 6: 3x = 2x + 12, so x = 12. Check: 12 ÷ 4 = 3 and 12 ÷ 6 + 1 = 3. 24 is tempting if you write x/4 − x/6 over 4 × 6 = 24 but keep the top as a single x. Then x/24 = 1.",
+    explanation: "Multiply every term by 12, the LCM of 4 and 6: 3x = 2x + 12, so x = 12. Check: 12 ÷ 4 = 3 and 12 ÷ 6 + 1 = 3. 24 is tempting if you move x/6 across first, so x/4 − x/6 = 1. Then you put both over 4 × 6 = 24 but keep a single x on top: x/24 = 1.",
     hints: ["Multiply every term by the LCM of 4 and 6 to clear the fractions, then solve."]
   },
   {
@@ -558,12 +558,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "Check: Is x = \u22122 a solution of 3x + 8 = 2?",
     options: [
       { id: "a", text: "No" },
-      { id: "b", text: "No, because 3x + 8 = 14" },
+      { id: "b", text: "No, because 3(−2) + 8 = 14" },
       { id: "c", text: "Yes" },
       { id: "d", text: "Cannot tell" }
     ],
     answerId: "c",
-    explanation: "Put x = −2 into the left side: 3 × (−2) + 8 = −6 + 8 = 2. That matches the right side, so the answer is Yes. \"No, because 3x + 8 = 14\" is tempting if you drop the minus sign and take 3 × (−2) as 6. Then 6 + 8 = 14.",
+    explanation: "Put x = −2 into the left side: 3 × (−2) + 8 = −6 + 8 = 2. That matches the right side, so the answer is Yes. \"No, because 3(−2) + 8 = 14\" is tempting if you drop the minus sign and take 3 × (−2) as 6. Then 6 + 8 = 14.",
     hints: ["Three lots of −2 is still a minus amount. Carry that sign when you work out the left side for x = −2."]
   },
   {

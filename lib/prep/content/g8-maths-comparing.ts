@@ -66,7 +66,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Loss of \u20b920" }
     ],
     answerId: "a",
-    explanation: "SP is more than CP, so there is a profit of ₹300 − ₹250 = ₹50. Loss of ₹50 is tempting if you swap selling price and cost price; because SP > CP here the result is Profit of ₹50.",
+    explanation: "The bag sold for more than it cost: ₹300 − ₹250 = ₹50, so the result is a profit of ₹50. Loss of ₹50 is tempting if you take ₹300 from ₹250, so the minus sign looks like a loss.",
     hints: ["Compare the selling price ₹300 with the cost price ₹250. Which is bigger, and by how much?"]
   },
   {
@@ -79,7 +79,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\u20b9680" }
     ],
     answerId: "d",
-    explanation: "SP = MP − discount = ₹800 − ₹120 = ₹680. ₹800 is tempting if you quote the marked price itself or subtract the wrong amount; SP = MP − discount gives ₹680.",
+    explanation: "A discount is taken off the marked price: ₹800 − ₹120 = ₹680. ₹920 is tempting if you add the discount on instead: ₹800 + ₹120 = ₹920.",
     hints: ["Selling price = marked price − discount. Subtract ₹120 from ₹800."]
   },
   {
@@ -183,7 +183,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\u20b99,720" }
     ],
     answerId: "a",
-    explanation: "P = (540 × 100)/(6 × 3) = 54,000/18 = ₹3,000. ₹1,800 is tempting if you round an intermediate decimal before multiplying by the base; keeping precision gives ₹3,000.",
+    explanation: "Turn SI = P × R × T ÷ 100 around. P = 540 × 100 ÷ (6 × 3) = 54,000 ÷ 18 = ₹3,000. ₹9,720 is tempting if you multiply where you should divide: 540 × 6 × 3 = 9,720.",
     hints: ["Use P = (SI × 100) ÷ (R × T) with SI = ₹540, R = 6 and T = 3."]
   },
   {
@@ -222,7 +222,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "27,000" }
     ],
     answerId: "a",
-    explanation: "8% of 25,000 is 2,000, so the new population is 25,000 − 2,000 = 23,000. 24,800 is tempting if you apply the rate to a nearby round number instead of the given base; the exact calculation is 23,000.",
+    explanation: "The fall is 8% of 25,000, which is 8 × 25,000 ÷ 100 = 2,000. The new population is 25,000 − 2,000 = 23,000. 2,000 is tempting if you stop at the decrease and never take it away from 25,000.",
     hints: ["Find 8% of 25,000, then subtract it from the population."]
   },
   {
@@ -261,7 +261,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "2% decrease" }
     ],
     answerId: "a",
-    explanation: "1.2 × 0.8 = 0.96, so the final price is 4% less than the original, because the second 20% is taken on a bigger amount. 4% increase is tempting if you add the rate to the base instead of taking that percent of it; 4% decrease is the percentage amount.",
+    explanation: "Start from ₹100. A 20% rise makes it ₹120. A 20% fall then takes off 20% of ₹120, which is ₹24, leaving ₹96. So the price ends 4% lower: a 4% decrease. No change is tempting if you think +20% and −20% cancel, but the second 20% is taken from a bigger amount.",
     hints: ["Start with a price of ₹100. Increase it by 20%, then decrease the new price by 20%."]
   },
   {
@@ -368,7 +368,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\u20b9540" }
     ],
     answerId: "a",
-    explanation: "12/100 × 450 = ₹54. ₹45 is tempting if you round an intermediate decimal before multiplying by the base; keeping precision gives ₹54.",
+    explanation: "Work out 12% of ₹450: 12 × 450 ÷ 100 = 5,400 ÷ 100 = ₹54. ₹540 is tempting if you divide by 10 instead of 100: 5,400 ÷ 10 = 540.",
     hints: ["Find 10% of ₹450 and 2% of ₹450, then add them."]
   },
   {
@@ -381,7 +381,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Profit of \u20b9600" }
     ],
     answerId: "c",
-    explanation: "SP is less than CP, so there is a loss of ₹640 − ₹600 = ₹40. Profit of ₹40 is tempting if you swap selling price and cost price; because CP > SP here the result is Loss of ₹40.",
+    explanation: "The fan sold for less than it cost: ₹640 − ₹600 = ₹40, so the result is a loss of ₹40. Profit of ₹40 is tempting if you find the ₹40 gap but never check which price is bigger.",
     hints: ["Compare the selling price ₹600 with the cost price ₹640. Which is bigger, and by how much?"]
   },
   {
@@ -394,7 +394,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\u20b9150" }
     ],
     answerId: "d",
-    explanation: "Discount = MP − SP = ₹1,250 − ₹1,100 = ₹150. ₹50 is tempting if you quote the marked price itself or subtract the wrong amount; SP = MP − discount gives ₹150.",
+    explanation: "The discount is the amount taken off the marked price: ₹1,250 − ₹1,100 = ₹150. ₹1,100 is tempting if you give the price paid, which is the selling price, instead of the amount taken off.",
     hints: ["Discount = marked price − selling price. Subtract ₹1,100 from ₹1,250."]
   },
   {
@@ -407,7 +407,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\u20b92,400" }
     ],
     answerId: "a",
-    explanation: "I = (1500 × 8 × 2)/100 = ₹240, while ₹120 is the interest for just 1 year. ₹120 is tempting if you apply the rate to a nearby round number instead of the given base; the exact calculation is ₹240.",
+    explanation: "Use SI = P × R × T ÷ 100. Here SI is 1,500 × 8 × 2 ÷ 100 = ₹240. ₹1,740 is tempting if you add the interest to ₹1,500: that gives the amount, not the interest.",
     hints: ["Use SI = P × R × T ÷ 100 with P = ₹1,500, R = 8 and T = 2."]
   },
   {
@@ -511,7 +511,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\u20b91,340" }
     ],
     answerId: "b",
-    explanation: "10% of ₹1,350 is ₹135, so SP = ₹1,350 − ₹135 = ₹1,215, while ₹1,485 adds the loss instead. ₹1,485 is tempting if you add the rate to the base instead of taking that percent of it; ₹1,215 is the percentage amount.",
+    explanation: "A 10% loss means selling at 90% of the cost: 1,350 × 90 ÷ 100 = ₹1,215. ₹1,485 is tempting if you add the 10% on, as for a profit: 1,350 × 110 ÷ 100 = 1,485.",
     hints: ["Find 10% of ₹1,350, then subtract it from the cost price because it is a loss."]
   },
   {
