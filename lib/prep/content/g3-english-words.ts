@@ -405,7 +405,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Jaya bought, bangles ribbons and a mirror, at the mela." }
     ],
     answerId: "c",
-    explanation: "The comma separates the first two things in the list: bangles, ribbons and a mirror. 'Jaya, bought bangles ribbons' wrongly splits Jaya from what she did.",
+    explanation: "Commas separate the listed things: bangles, ribbons and a mirror. 'Jaya, bought bangles ribbons and a mirror at the mela.' wrongly cuts Jaya off from her action.",
     hints: ["Find the list of things Jaya bought, then read each sentence aloud and pause at every comma."]
   },
   {
