@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Black" }
     ],
     answerId: "c",
-    explanation: "Blue litmus turns red in acid.",
+    explanation: "Blue litmus turns red in an acid. “Blue” is tempting because blue litmus is often the paper that gets dipped, but blue is its colour before dipping, and red litmus turns blue only in a base.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -179,11 +179,11 @@ const SET_A: PrepQuestion[] = [
     options: [
       { id: "a", text: "Only oxygen" },
       { id: "b", text: "Salt and water" },
-      { id: "c", text: "Only hydrogen always without salt" },
+      { id: "c", text: "Only hydrogen" },
       { id: "d", text: "Only nitrogen" }
     ],
     answerId: "b",
-    explanation: "Acid plus base is a neutralisation and gives a salt plus water. “Only hydrogen always without salt” is tempting because acids give off hydrogen with many metals, but a base is not a metal, so no hydrogen is made and a salt does form.",
+    explanation: "Acid plus base is a neutralisation and gives a salt plus water. “Only hydrogen” is tempting because acids give off hydrogen with many metals, but a base is not a metal, so no hydrogen is made and a salt does form.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."],
     figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"Two beakers of different solutions are poured into a third beaker holding a colourless liquid.\">\n  <rect x=\"0\" y=\"0\" width=\"320\" height=\"220\" fill=\"#ffffff\"/>\n<text x=\"160\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#111\">Two solutions mixed</text>\n  <rect x=\"30\" y=\"70\" width=\"50\" height=\"70\" fill=\"#fde68a\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text x=\"55\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">1</text>\n  <rect x=\"110\" y=\"70\" width=\"50\" height=\"70\" fill=\"#ddd6fe\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text x=\"135\" y=\"155\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">2</text>\n  <line x1=\"185\" y1=\"105\" x2=\"215\" y2=\"105\" stroke=\"#333\" stroke-width=\"1.5\" fill=\"none\"/>  <polyline points=\"209.0,108.0 215,105 209.0,102.0\" stroke=\"#333\" stroke-width=\"1.5\" fill=\"none\"/>\n  <rect x=\"225\" y=\"60\" width=\"70\" height=\"90\" fill=\"#e0f2fe\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text x=\"260\" y=\"168\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">3</text>\n  <text x=\"160\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">Solutions 1 and 2 are poured into beaker 3</text>\n</svg>", "alt": "Two beakers of different solutions are poured into a third beaker holding a colourless liquid."}
   },
@@ -476,7 +476,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Strongly acidic solution" }
     ],
     answerId: "d",
-    explanation: "Far below 7 means strongly acidic.",
+    explanation: "A pH of 2 is far below 7, so the solution is strongly acidic. “Strongly basic solution” is tempting if the scale is read the wrong way round, but strongly basic solutions have pH values near 14, not near 0. A neutral solution and a salt with pH 7 both read 7, and 2 is far from 7.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {

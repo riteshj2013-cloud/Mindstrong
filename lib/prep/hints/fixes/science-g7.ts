@@ -46,7 +46,7 @@ export const G7_SCIENCE_HINT_FIXES: Record<string, HintOverlay> = {
   "g7-sci-acids-b-q07": ["Methyl orange is red in acid. Which other listed colour does it change to in a basic solution?"],
   "g7-sci-acids-b-q08": ["Curd and lemons taste sour. Which group of substances gives food a sour taste?"],
   "g7-sci-acids-b-q09": ["Soap solution feels slippery and turns red litmus blue. What does that tell you about it?"],
-  "g7-sci-acids-b-q12": ["On the pH scale, values below 7 are acidic and above 7 are basic. Where is 2, and how far from 7?"],
+  "g7-sci-acids-b-q12": ["Each whole step on the pH scale indicates a tenfold change in the level of hydrogen ions."],
   "g7-sci-acids-b-q13": ["Pure sugar dissolves in water without changing its pH, so a reading of 13 on this scale cannot come from it."],
   "g7-sci-acids-b-q15": ["Plaster of Paris sets hard for fractures and statues. It is made from gypsum. Which compound family is gypsum in?"],
   "g7-sci-acids-b-q16": ["Bleaching powder is used to whiten cloth and disinfect water. Which greenish gas element does it release?"],
@@ -103,4 +103,7 @@ export const G7_SCIENCE_HINT_FIXES: Record<string, HintOverlay> = {
   "g7-sci-nutrition-b-q08": ["Starch digestion does not begin in the liver, so drop the liver."],
   "g7-sci-nutrition-b-q09": ["Air sacs of the lungs are for gas exchange, so they are not these projections."],
   "g7-sci-nutrition-b-q21": ["Nerves carry messages, not water from the roots, so drop nerves."],
+  "g7-sci-acids-a-q03": ["Litmus paper never shows black at any stage, so drop black."],
+  "g7-sci-nutrition-b-q19": ["A vitamin chart lists the nutrients found in a food, so drop that choice."],
+  "g7-sci-nutrition-b-q24": ["Rocks in the soil come from weathered stone, not from green plants, so drop rocks."],
 };

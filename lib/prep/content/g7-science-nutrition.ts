@@ -145,7 +145,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Hearing sound" }
     ],
     answerId: "c",
-    explanation: "The pores between the guard cells allow gases to enter and leave the leaf. Hearing sound is unrelated to these pores.",
+    explanation: "The pores between the guard cells let gases such as carbon dioxide and oxygen enter and leave the leaf. “Pumping blood” is tempting because a leaf’s veins can look like blood vessels, but plants have no blood or heart; the veins carry water and food, and the pores let gases through.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."],
     figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"The underside of a leaf showing several pores, each sitting between a pair of sausage-shaped cells.\">\n  <rect x=\"0\" y=\"0\" width=\"320\" height=\"220\" fill=\"#ffffff\"/>\n<text x=\"160\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#111\">The underside of a leaf</text>\n  <rect x=\"40\" y=\"50\" width=\"240\" height=\"120\" fill=\"#86efac\" stroke=\"#166534\" stroke-width=\"2\" rx=\"8\"/>\n  <ellipse cx=\"80\" cy=\"90\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"100\" cy=\"90\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"90\" cy=\"90\" rx=\"4\" ry=\"8\" fill=\"#f0fdf4\" stroke=\"#14532d\" stroke-width=\"1\"/>\n  <ellipse cx=\"150\" cy=\"110\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"170\" cy=\"110\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"160\" cy=\"110\" rx=\"4\" ry=\"8\" fill=\"#f0fdf4\" stroke=\"#14532d\" stroke-width=\"1\"/>\n  <ellipse cx=\"220\" cy=\"90\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"240\" cy=\"90\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"230\" cy=\"90\" rx=\"4\" ry=\"8\" fill=\"#f0fdf4\" stroke=\"#14532d\" stroke-width=\"1\"/>\n  <ellipse cx=\"110\" cy=\"140\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"130\" cy=\"140\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"120\" cy=\"140\" rx=\"4\" ry=\"8\" fill=\"#f0fdf4\" stroke=\"#14532d\" stroke-width=\"1\"/>\n  <ellipse cx=\"190\" cy=\"140\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"210\" cy=\"140\" rx=\"8\" ry=\"12\" fill=\"#166534\" stroke=\"#14532d\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"200\" cy=\"140\" rx=\"4\" ry=\"8\" fill=\"#f0fdf4\" stroke=\"#14532d\" stroke-width=\"1\"/>\n  <text x=\"160\" y=\"200\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">Pores sit between pairs of cells</text>\n</svg>", "alt": "The underside of a leaf showing several pores, each sitting between a pair of sausage-shaped cells."}
   },
@@ -225,7 +225,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Leaf area" }
     ],
     answerId: "a",
-    explanation: "The finger-like folds give a much larger surface for absorbing digested food. Bone length is unrelated to the gut wall.",
+    explanation: "The finger-like folds give a much larger surface for absorbing digested food. “Leaf area” is tempting because it is also about a large surface, but leaves belong to plants, while villi line the inside of the human small intestine.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."],
     figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A section of the small intestine wall lined with many closely packed finger-like folds.\">\n  <rect x=\"0\" y=\"0\" width=\"320\" height=\"220\" fill=\"#ffffff\"/>\n<text x=\"160\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#111\">The inner wall of the small intestine</text>\n  <rect x=\"30\" y=\"50\" width=\"260\" height=\"130\" fill=\"#fecaca\" stroke=\"#7f1d1d\" stroke-width=\"2\"/>\n  <ellipse cx=\"50\" cy=\"110\" rx=\"14\" ry=\"50\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n  <line x1=\"50\" y1=\"70\" x2=\"50\" y2=\"150\" stroke=\"#be123c\" stroke-width=\"1\" fill=\"none\"/>\n  <ellipse cx=\"90\" cy=\"110\" rx=\"14\" ry=\"50\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n  <line x1=\"90\" y1=\"70\" x2=\"90\" y2=\"150\" stroke=\"#be123c\" stroke-width=\"1\" fill=\"none\"/>\n  <ellipse cx=\"130\" cy=\"110\" rx=\"14\" ry=\"50\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n  <line x1=\"130\" y1=\"70\" x2=\"130\" y2=\"150\" stroke=\"#be123c\" stroke-width=\"1\" fill=\"none\"/>\n  <ellipse cx=\"170\" cy=\"110\" rx=\"14\" ry=\"50\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n  <line x1=\"170\" y1=\"70\" x2=\"170\" y2=\"150\" stroke=\"#be123c\" stroke-width=\"1\" fill=\"none\"/>\n  <ellipse cx=\"210\" cy=\"110\" rx=\"14\" ry=\"50\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n  <line x1=\"210\" y1=\"70\" x2=\"210\" y2=\"150\" stroke=\"#be123c\" stroke-width=\"1\" fill=\"none\"/>\n  <ellipse cx=\"250\" cy=\"110\" rx=\"14\" ry=\"50\" fill=\"#fda4af\" stroke=\"#9f1239\" stroke-width=\"1.5\"/>\n  <line x1=\"250\" y1=\"70\" x2=\"250\" y2=\"150\" stroke=\"#be123c\" stroke-width=\"1\" fill=\"none\"/>\n  <text x=\"160\" y=\"204\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">Many finger-like folds line the wall</text>\n</svg>", "alt": "A section of the small intestine wall lined with many closely packed finger-like folds."}
   },
@@ -397,7 +397,7 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "Limewater only" },
       { id: "b", text: "Iodine solution" },
       { id: "c", text: "Phenolphthalein only" },
-      { id: "d", text: "Copper sulphate only for starch" }
+      { id: "d", text: "Copper sulphate solution" }
     ],
     answerId: "b",
     explanation: "Iodine solution is used to test for starch and turns blue-black if starch is present. “Limewater only” is tempting because it is a common test reagent, but it is used for carbon dioxide, not for starch.",
@@ -572,7 +572,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A vitamin chart" }
     ],
     answerId: "c",
-    explanation: "Real ecosystems have interconnected chains forming webs.",
+    explanation: "A food web is made of many food chains joined together, because most animals eat, and are eaten by, more than one kind of living thing. “A single straight chain only” is tempting because a web is built from chains, but one chain on its own is just a food chain.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -594,7 +594,7 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "Xylem" },
       { id: "b", text: "Phloem only" },
-      { id: "c", text: "Stomata tubes of blood" },
+      { id: "c", text: "Stomata" },
       { id: "d", text: "Nerves" }
     ],
     answerId: "a",
