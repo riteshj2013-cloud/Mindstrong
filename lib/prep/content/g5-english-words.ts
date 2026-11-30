@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "paintful" }
     ],
     answerId: "c",
-    explanation: "-er can mean a person who does something: painter. 'painting' tempts because it is about painting, but it names the activity or the picture.",
+    explanation: "The ending -er can name a person who does something, as in painter. 'painting' tempts because it is built from the same word, but it names the activity or the picture.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Thank you, uncle! Have a nice day.\"" }
     ],
     answerId: "d",
-    explanation: "When someone wishes you well, thank them and return the wish. '\"Okay.\"' tempts because it is not rude, but it gives no thanks.",
+    explanation: "When someone wishes you well, thank them and return the wish. '\"Okay.\"' tempts because it is polite enough, but it thanks no one and wishes nothing back.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "return" }
     ],
     answerId: "b",
-    explanation: "To arrive is to come; to depart is to leave. 'return' tempts because it is about travel, but returning is arriving back, not leaving.",
+    explanation: "To arrive is to come; to depart is to leave. 'return' tempts because trains depart and return, but returning means coming back, which is closer to arrive.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

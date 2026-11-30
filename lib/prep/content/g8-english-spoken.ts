@@ -218,10 +218,10 @@ const SET_A: PrepQuestion[] = [
       { id: "a", text: "Clearer guidelines and better-designed tasks" },
       { id: "b", text: "Four hours of homework nightly" },
       { id: "c", text: "No sport until exams end" },
-      { id: "d", text: "Ban all homework forever" }
+      { id: "d", text: "A two-hour cap instead of one" }
     ],
     answerId: "a",
-    explanation: "The speaker proposes clearer guidelines and better-designed tasks, not a fixed clock. 'Ban all homework forever' tempts because the speaker attacks the cap, but the opposition still wants homework.",
+    explanation: "The speaker proposes clearer guidelines and better-designed tasks. 'A two-hour cap instead of one' tempts because it sounds like a compromise, but the speaker rejects any blanket limit.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -244,10 +244,10 @@ const SET_A: PrepQuestion[] = [
       { id: "a", text: "Parents only" },
       { id: "b", text: "Only teachers" },
       { id: "c", text: "Classes 7 and 8 students" },
-      { id: "d", text: "Only Class 9" }
+      { id: "d", text: "All students of the school" }
     ],
     answerId: "c",
-    explanation: "The announcement invites all Classes 7 and 8 students to the workshop. 'Only Class 9' tempts because senior classes often get workshops, but Class 9 is not named.",
+    explanation: "The announcement invites Classes 7 and 8 students to the workshop. 'All students of the school' tempts because it is read out in assembly, but only two classes are invited.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -557,12 +557,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "Thank you. The proposition painted a neat picture, but it skips an important fact. Many subjects — mathematics and languages especially — need spaced practice beyond a single hour. If we cap homework rigidly, weaker students lose the extra support they need at home. Moreover, \"one hour\" is not equal for everyone: a quiet desk at home is not the same as a crowded shared room. We on the opposition therefore reject a blanket limit. Instead, we propose clearer guidelines and better-designed tasks, not a one-size-fits-all clock. I ask the house to oppose the motion.\n\nRead the opposition rebuttal. Which subject areas does the speaker say especially need practice beyond one hour?",
     options: [
       { id: "a", text: "Cooking alone" },
-      { id: "b", text: "Only art and music" },
+      { id: "b", text: "Science and mathematics" },
       { id: "c", text: "Mathematics and languages" },
       { id: "d", text: "Only physical education" }
     ],
     answerId: "c",
-    explanation: "The rebuttal names mathematics and languages as needing spaced practice. 'Only art and music' tempts because those need practice too, but they are not the subjects named.",
+    explanation: "The rebuttal names mathematics and languages as needing spaced practice. 'Science and mathematics' tempts because mathematics is right, but science is never named.",
     hints: ["Which two subject areas does the opposition rebuttal name for extra practice?"]
   },
   {
@@ -611,10 +611,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "silence" },
       { id: "b", text: "only insults" },
       { id: "c", text: "a claim plus a reason or evidence" },
-      { id: "d", text: "only jokes" }
+      { id: "d", text: "a strong opinion said loudly" }
     ],
     answerId: "c",
-    explanation: "Persuasive debate links a clear claim to reasons or evidence listeners can judge. 'only jokes' tempts because humour can win an audience, but jokes alone prove nothing.",
+    explanation: "A persuasive debate point links a clear claim to a reason or evidence. 'a strong opinion said loudly' tempts because a strong point sounds forceful, but loudness proves nothing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

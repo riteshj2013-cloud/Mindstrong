@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "be" }
     ],
     answerId: "b",
-    explanation: "They means more than one, so we say 'They are playing.' 'Is' is tempting because we say 'He is playing', but 'is' goes with one person.",
+    explanation: "They means many people, so the helper is 'are': 'They are playing.' 'is' tempts because we say 'Ravi is playing', but is fits only one person.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -250,7 +250,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "jumping" }
     ],
     answerId: "c",
-    explanation: "Jumped is the past tense of jump. 'Jumping' is tempting because it also changes the word, but it is used for an action that is happening.",
+    explanation: "Jumped is the past tense of jump. 'jumping' tempts because it also adds an ending, but -ing shows an action going on now.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "it" }
     ],
     answerId: "a",
-    explanation: "'The children' means more than one child, so we use they: 'They are playing.' He is tempting because we use it for one boy, but it can stand for only one person, not a group.",
+    explanation: "'The children' means more than one child, so we use they. 'he' tempts because we use it for one boy, but it stands for only one person, not a group.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "near" }
     ],
     answerId: "a",
-    explanation: "Late is the opposite of early. 'Soon' is tempting because it is also a time word, but soon means in a short while, not the opposite of early.",
+    explanation: "Late is the opposite of early. 'soon' tempts because it also tells when, but soon means in a short while.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "careless" }
     ],
     answerId: "b",
-    explanation: "care + ful makes careful. 'Careless' is tempting because it is also made from care, but it adds -less and means the opposite.",
+    explanation: "Adding -ful to care makes careful. 'careless' tempts because it is made from care too, but its ending -less means without care.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {

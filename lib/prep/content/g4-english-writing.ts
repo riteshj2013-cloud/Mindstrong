@@ -85,13 +85,13 @@ const SET_A: PrepQuestion[] = [
     id: "g4-eng-ch05-a-q07",
     prompt: "12, Lake Road\nBengaluru\n8 October 2026\n\nDear Sana,\n\nHow are you? Last Sunday our class visited Cubbon Park. We saw huge trees and fed the squirrels. I missed you a lot. Please come during the holidays. Give my love to your parents.\n\nYours lovingly,\nAisha\n\nRead the letter. Where should the writer's address appear in this format?",
     options: [
-      { id: "a", text: "Only after the signature" },
+      { id: "a", text: "Just above \"Yours lovingly,\"" },
       { id: "b", text: "In the middle of the story" },
       { id: "c", text: "At the top (here: 12, Lake Road, Bengaluru)" },
       { id: "d", text: "Nowhere — letters need no address" }
     ],
     answerId: "c",
-    explanation: "In a personal letter, the sender's address and date sit at the top. 'Only after the signature' tempts because the name ends the letter, but the address opens it.",
+    explanation: "In a personal letter, the sender's address and date sit at the top. 'Just above \"Yours lovingly,\"' tempts because the end holds personal lines, but the address opens the letter.",
     hints: ["Look at the top lines before Dear…", "Address + date come first."],
   },
 {
@@ -375,12 +375,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "**SUNRISE PUBLIC SCHOOL, JAIPUR**\n**NOTICE**\n5 November 2026\n\n**SPORTS DAY PRACTICE**\n\nAll students of Class 4 must attend Sports Day practice on the playground every Tuesday and Thursday at 7:30 a.m. until 20 November. Wear PT shoes. Those who are unwell should bring a note from home.\n\nRohit Sharma\nSports Teacher\n\nWho signed the notice?",
     options: [
       { id: "a", text: "Rohit Sharma, Sports Teacher" },
-      { id: "b", text: "The Class Monitor only" },
+      { id: "b", text: "The students of Class 4" },
       { id: "c", text: "A parent from Jaipur" },
       { id: "d", text: "The bus driver" }
     ],
     answerId: "a",
-    explanation: "The name and role at the end are Rohit Sharma, Sports Teacher. 'The Class Monitor only' tempts because monitors share news, but the notice is signed by the teacher.",
+    explanation: "The name and role at the end are Rohit Sharma, Sports Teacher. 'The students of Class 4' tempts because the notice names them first, but they are its readers.",
     hints: ["Look at the last two lines of the notice.", "The name and role at the bottom tell who signed it."],
   },
 {
@@ -531,12 +531,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "A notice says \"Parents are welcome after 11:00 a.m.\" This tells us —",
     options: [
       { id: "a", text: "When parents may come" },
-      { id: "b", text: "The price of books only" },
+      { id: "b", text: "When the book fair ends" },
       { id: "c", text: "The Principal's favourite colour" },
       { id: "d", text: "Nothing useful" }
     ],
     answerId: "a",
-    explanation: "It is a clear timing rule for parents. 'The price of books only' tempts because book fairs sell books, but the line gives a time, not a price.",
+    explanation: "The line gives a timing rule: parents may come after 11:00 a.m. 'When the book fair ends' tempts because it is also about time, but after marks a start.",
     hints: ["After 11:00 a.m. is a time rule.", "Welcome = they may attend then."],
   },
 {
@@ -707,7 +707,7 @@ const lesson: ChapterDef["lesson"] = [
         { id: "d", text: "Never written" },
       ],
       answerId: "a",
-      explanation: "The Subject line sits above the body so readers see the purpose first. 'Only after the signature' tempts because the sign-off ends mail, but the subject goes first.",
+      explanation: "An email's Subject line comes before the body, so readers see the purpose first. 'Only after the signature' tempts because a sign-off ends mail, but the subject comes first.",
       hints: ["Subject is a top field.", "Body comes after Dear…"],
     },
   },
