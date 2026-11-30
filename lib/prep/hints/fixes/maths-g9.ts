@@ -78,7 +78,7 @@ export const G9_MATHS_HINT_FIXES: Record<string, HintOverlay> = {
   "g9-maths-coord-a-q07": ["The ordinate is the y-coordinate, the second number in (x, y)."],
   "g9-maths-coord-a-q08": ["Each point has y-coordinate 0, so none moves up or down from the origin. Along which line do they lie?"],
   "g9-maths-coord-a-q10": ["In quadrant I both coordinates are positive, and here the abscissa must equal the ordinate."],
-  "g9-maths-coord-a-q11": ["Use distance = √(x² + y²) with x = 3 and y = 4."],
+  "g9-maths-coord-a-q11": ["Distance comes from a square root taken at the end. Cross out the choice you get by leaving out only that last step."],
   "g9-maths-coord-a-q13": ["Quadrant IV is the bottom-right part of the plane. Is x right or left there, and is y up or down?"],
   "g9-maths-coord-a-q18": ["The origin is where the x-axis and y-axis cross, so it has moved neither right nor up."],
   "g9-maths-coord-a-q19": ["The abscissa is x and the ordinate is y. Write the pair in the order (x, y)."],

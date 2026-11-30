@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "displaces copper" }
     ],
     answerId: "d",
-    explanation: "Zinc is more reactive than copper, so it displaces copper from the solution and a reddish coat appears on the strip. “Acts as an acid” does not describe this metal-plus-salt reaction.",
+    explanation: "Zinc is more reactive than copper, so it displaces copper from the solution and a reddish coat appears on the strip. “Is reduced” is tempting because a reduction does happen in the beaker, but it is the copper ions that gain electrons to become copper metal; the zinc atoms lose electrons, so zinc is oxidised.",
     hints: ["Compare reactivity: Zn above Cu in the series."],
     figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A beaker of blue solution holds a grey metal strip. The lower part of the strip has a reddish-brown coating.\">\n  <rect x=\"0\" y=\"0\" width=\"320\" height=\"220\" fill=\"#ffffff\"/>\n<text x=\"160\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#111\">A metal strip in a blue solution</text>\n  <rect x=\"110\" y=\"50\" width=\"100\" height=\"140\" fill=\"none\" stroke=\"#333\" stroke-width=\"2\" rx=\"6\"/>\n  <rect x=\"112\" y=\"90\" width=\"96\" height=\"98\" fill=\"#60a5fa\" stroke=\"#1d4ed8\" stroke-width=\"1\" opacity=\"0.55\"/>\n  <rect x=\"148\" y=\"70\" width=\"24\" height=\"100\" fill=\"#94a3b8\" stroke=\"#334155\" stroke-width=\"1.5\"/>\n  <rect x=\"148\" y=\"130\" width=\"24\" height=\"40\" fill=\"#b45309\" stroke=\"#7c2d12\" stroke-width=\"1\"/>\n  <text x=\"160\" y=\"210\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">A new coating appears on the strip</text>\n</svg>", "alt": "A beaker of blue solution holds a grey metal strip. The lower part of the strip has a reddish-brown coating."}
   },
@@ -290,7 +290,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "silver" }
     ],
     answerId: "a",
-    explanation: "In galvanisation the iron is coated with zinc, shown as layer P. Silver is a metal coating in some other work, but it is not the metal used in galvanisation.",
+    explanation: "In galvanisation the iron is coated with zinc, shown as layer P. Zinc is more reactive than iron, so it corrodes first and keeps protecting the iron even where the coat is damaged. Copper is tempting because copper plating is a familiar coating, but copper is less reactive than iron, so a break in it would let the iron rust faster.",
     hints: ["Galvanised iron has a coating of a more reactive metal that corrodes first. Which listed metal is above iron?"],
     figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A cut-away iron bucket. A thin outer layer marked P coats the iron surface all around.\">\n  <rect x=\"0\" y=\"0\" width=\"320\" height=\"220\" fill=\"#ffffff\"/>\n<text x=\"160\" y=\"20\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#111\">A coated iron object</text>\n  <path d=\"M 80 60 L 80 180 L 240 180 L 240 60 L 220 60 L 220 160 L 100 160 L 100 60 Z\" fill=\"#4b5563\" stroke=\"#333\" stroke-width=\"2\"/>\n  <path d=\"M 74 54 L 74 186 L 246 186 L 246 54 L 226 54 L 226 166 L 94 166 L 94 54 Z\" fill=\"none\" stroke=\"#9ca3af\" stroke-width=\"4\"/>\n  <text x=\"260\" y=\"120\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#111\">P</text>\n  <line x1=\"250\" y1=\"120\" x2=\"246\" y2=\"140\" stroke=\"#333\" stroke-width=\"1.5\" fill=\"none\"/>  <polyline points=\"244.5,134.6 246,140 249.4,135.6\" stroke=\"#333\" stroke-width=\"1.5\" fill=\"none\"/>\n  <text x=\"160\" y=\"214\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">Layer P covers the iron</text>\n</svg>", "alt": "A cut-away iron bucket. A thin outer layer marked P coats the iron surface all around."}
   },
@@ -551,7 +551,7 @@ const SET_B: PrepQuestion[] = [
     id: "g10-sci-chem-b-q18",
     prompt: "Look at the collected gas. Dilute H₂SO₄ on zinc liberates a gas that —",
     options: [
-      { id: "a", text: "bleaches litmus permanently as Cl₂" },
+      { id: "a", text: "bleaches moist litmus paper" },
       { id: "b", text: "burns with a pop" },
       { id: "c", text: "turns limewater milky" },
       { id: "d", text: "relights a glowing splint" }

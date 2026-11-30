@@ -57,16 +57,16 @@ const SET_A: PrepQuestion[] = [
   },
   {
     id: "g6-eng-gram-a-q05",
-    prompt: "Choose the correct article: ____ apple a day keeps the doctor away.",
+    prompt: "Which choice makes the sentence correct? ____ apple a day keeps the doctor away.",
     options: [
       { id: "a", text: "A" },
       { id: "b", text: "An" },
-      { id: "c", text: "The only ever" },
-      { id: "d", text: "No article possible" }
+      { id: "c", text: "Many" },
+      { id: "d", text: "No word needed" }
     ],
     answerId: "b",
-    explanation: "Apple begins with a vowel sound, so the proverb needs 'an'. 'No article possible' is tempting because proverbs often drop words, but one countable apple needs an article here.",
-    hints: ["Swap apple for banana in this proverb, then check whether the same article sits comfortably before both fruit names.", "Read the proverb with the gap left empty; it sounds cut short, so some article is needed."]
+    explanation: "'Apple' starts with a vowel sound, so it takes 'An'. 'A' tempts because the proverb says 'a day', but 'a' goes before consonant sounds. 'Many' needs 'apples', and a lone 'apple' needs a word.",
+    hints: ["Any word placed before apple must flow into its first sound without stopping; say each pairing aloud.", "The proverb gives health advice: eat fruit daily and you will stay well, far from the doctor."]
   },
   {
     id: "g6-eng-gram-a-q06",
