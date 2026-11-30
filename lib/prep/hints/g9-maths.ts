@@ -108,7 +108,7 @@ export const G9_MATHS_HINTS: Record<string, HintOverlay> = {
   "g9-maths-coord-a-q08": ["y = 0 means on the x-axis."],
   "g9-maths-coord-a-q09": ["Re-check mirror, image against every clue, then drop options that fail one of them."],
   "g9-maths-coord-a-q10": ["Need x = y > 0."],
-  "g9-maths-coord-a-q11": ["Use √(x² + y²) from the origin."],
+  "g9-maths-coord-a-q11": ["Distance comes from a square root taken at the end. Cross out the choice you get by leaving out only that last step."],
   "g9-maths-coord-a-q12": ["Re-check origin, point against every clue, then drop options that fail one of them."],
   "g9-maths-coord-a-q13": ["Clockwise from I: IV is bottom-right."],
   "g9-maths-coord-a-q14": ["Which coordinate is zero on the y-axis?"],
