@@ -285,7 +285,7 @@ const SET_A: PrepQuestion[] = [
   },
   {
     id: "g3-eng-reading-a-q22",
-    prompt: "**A Note on the Fridge**\n\nSneha,\nI have gone to Aunty Leela's house next door\nto help with the Diwali sweets.\nYour milk is in the steel flask.\nPlease feed Bubbles a pinch of food from the\nsmall tin at 6 o'clock. Do not tap on the glass;\nit scares him.\nI will be back by 8.\n— Mumma\n\nRead the passage. Who or what is Bubbles?",
+    prompt: "**A Note on the Fridge**\n\nSneha,\nI have gone to Aunty Leela's house next door\nto help with the Diwali sweets.\nYour milk is in the steel flask.\nPlease feed Bubbles a pinch of food from the\nsmall tin at 6 o'clock. Do not tap on the glass;\nit scares him.\nI will be back by 8.\n— Mumma\n\nRead the note. Who or what is Bubbles?",
     options: [
       { id: "a", text: "Sneha's baby brother" },
       { id: "b", text: "A pet fish in a glass tank" },
