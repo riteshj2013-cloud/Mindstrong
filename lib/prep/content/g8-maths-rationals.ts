@@ -40,7 +40,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "5/8" }
     ],
     answerId: "d",
-    explanation: "The additive inverse is the number that gives 0 when added, and -5/8 + 5/8 =. -8/5 is tempting if you take the reciprocal instead of the opposite, or drop the sign change; the additive inverse is 5/8.",
+    explanation: "The additive inverse is the number you add to get 0. Since -5/8 + 5/8 = 0, the additive inverse of -5/8 is 5/8. -8/5 is tempting if you flip the fraction instead of changing its sign; that gives the reciprocal, because -5/8 × -8/5 = 1, not 0.",
     hints: ["The additive inverse is what you add to a number to get 0. Keep the digits and change only the sign."]
   },
   {
@@ -118,7 +118,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "3 and 4" }
     ],
     answerId: "b",
-    explanation: "-3/4 is three quarters of a unit to the left of 0, so it lies between -1 and. -2 and -1 is tempting if you pick an endpoint or a value outside the open interval; a rational strictly between the bounds is -1 and 0.",
+    explanation: "Three quarters is less than one whole, so -3/4 = -0.75 is less than one step left of 0. So -1 < -0.75 < 0, and it lies between -1 and 0. 0 and 1 is tempting if you drop the minus sign: 3/4 = 0.75 lies between 0 and 1, but -3/4 is left of 0.",
     hints: ["−3/4 is negative, so it sits to the left of the origin. Is it more or less than a whole step left?"]
   },
   {
@@ -355,7 +355,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "-9/4" }
     ],
     answerId: "c",
-    explanation: "4/-9 equals -4/9, and adding 4/9 to it gives. -4/9 is tempting if you take the reciprocal instead of the opposite, or drop the sign change; the additive inverse is 4/9.",
+    explanation: "First write 4/-9 with the minus sign on top: 4/-9 = -4/9. Its additive inverse is 4/9, because -4/9 + 4/9 = 0. -4/9 is tempting if you move the minus sign to the top and stop there without changing it; that is the same number, and (-4/9) + (-4/9) = -8/9, not 0.",
     hints: ["First rewrite 4/−9 with the minus sign on top. The additive inverse changes only the sign."]
   },
   {

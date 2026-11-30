@@ -602,7 +602,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "d",
     explanation: "If q divides p exactly, then p = q × (p/q). Degrees add when you multiply, so 4 = 2 + deg(p/q), which gives 2. 6 is tempting, but adding the degrees gives the degree of the product p·q, not of the quotient.",
-    hints: ["deg(p/q)=deg p − deg q when q divides p."]
+    hints: ["Dividing by q never raises the degree, so p/q cannot have a higher degree than p. Cross out the choice above deg p."]
   },
   {
     id: "g10-maths-poly-b-q23",

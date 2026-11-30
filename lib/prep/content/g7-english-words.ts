@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a loud song" }
     ],
     answerId: "c",
-    explanation: "A glimpse is a brief look.",
+    explanation: "A glimpse is a brief look. 'a long speech' tempts if you mix glimpse with words about talking, but it is about seeing, and quickly.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "flower" }
     ],
     answerId: "d",
-    explanation: "Flour and flower sound alike but differ in meaning.",
+    explanation: "Flour and flower sound alike but differ in meaning. 'floor' tempts because it looks almost the same, but it is said differently.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "plant seeds" }
     ],
     answerId: "a",
-    explanation: "It means to tell something that was meant to be secret.",
+    explanation: "\"Spill the beans\" means to reveal a secret. 'drop groceries' tempts if read literally, but nothing is dropped; a secret comes out.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "fair and unbiased" }
     ],
     answerId: "d",
-    explanation: "Impartial means not favouring either side.",
+    explanation: "Impartial means not favouring either side. 'secret' tempts because referees decide alone, but impartial is about fairness, not hiding.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "edible" }
     ],
     answerId: "a",
-    explanation: "Opaque materials do not let light through.",
+    explanation: "Opaque materials do not let light through. 'transparent' tempts because it is about light too, but it means the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "necesary" }
     ],
     answerId: "b",
-    explanation: "Necessary has one c and two s\u2019s.",
+    explanation: "Necessary is spelled with a single 'c' and a double 's'. 'neccessary' tempts because doubling letters feels right, but only the s doubles.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "underwater" }
     ],
     answerId: "c",
-    explanation: "It means something happens almost never.",
+    explanation: "\"Once in a blue moon\" means very rarely. 'every night' tempts because the moon comes out nightly, but a blue moon is rare.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "exact" }
     ],
     answerId: "d",
-    explanation: "Precise means exact and accurate.",
+    explanation: "Precise means exact and accurate. 'vague' tempts because it is about accuracy too, but it means the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "hungry" }
     ],
     answerId: "b",
-    explanation: "Reluctant people hesitate to do something.",
+    explanation: "Reluctant people hesitate and are unwilling. 'eager' tempts because it describes attitude too, but it means keen, the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "sound" }
     ],
     answerId: "c",
-    explanation: "Biology is the study of life.",
+    explanation: "\"Bio\" relates to life, as in biology, the study of life. 'heat' tempts because body heat is part of life, but heat is the root therm.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "peace / pierce" }
     ],
     answerId: "a",
-    explanation: "Peace and piece sound alike.",
+    explanation: "Peace and piece sound exactly alike. 'piece / pace' tempts because the words look similar, but pace has a different vowel sound.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "loud" }
     ],
     answerId: "b",
-    explanation: "Fragile means easily broken; delicate is close.",
+    explanation: "Fragile means easily broken, and delicate is close. 'sturdy' tempts because it is about strength too, but it means the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "kind and generous" }
     ],
     answerId: "d",
-    explanation: "Benevolent describes goodwill and kindness.",
+    explanation: "Benevolent describes goodwill and kindness. 'cruel' tempts because it describes character too, but it means the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "celebrate" }
     ],
     answerId: "a",
-    explanation: "Abandon means to leave completely.",
+    explanation: "Abandon means to leave completely. 'adopt' tempts because both are said of pets, but adopting takes a pet in.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "noisy" }
     ],
     answerId: "c",
-    explanation: "Diligent people work carefully and steadily.",
+    explanation: "Diligent people work carefully and steadily. 'careless' tempts because it describes work habits too, but it means the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "describe something exactly right" }
     ],
     answerId: "d",
-    explanation: "It means to be exactly correct.",
+    explanation: "The idiom means to be exactly right. 'do carpentry' tempts if read literally, but no nails are involved.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "frozen" }
     ],
     answerId: "c",
-    explanation: "Scarce means not enough.",
+    explanation: "Scarce means in short supply. 'flooding' tempts because it is also about water, but it means far too much.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "transparent" }
     ],
     answerId: "d",
-    explanation: "Transparent materials let light through.",
+    explanation: "Transparent materials let light through, the opposite of opaque. 'dark only' tempts because opaque things block light, but dark is not the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "sleep as make" }
     ],
     answerId: "a",
-    explanation: "English collocation: make a decision.",
+    explanation: "English says make a decision. 'homework (as make)' tempts because we 'make' many things, but we do homework.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "brief" }
     ],
     answerId: "b",
-    explanation: "Vast means very large.",
+    explanation: "Vast means very large. 'narrow' tempts because it is about size, but it means thin, nearly opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "edible" }
     ],
     answerId: "c",
-    explanation: "Ambiguous statements can be read in different ways.",
+    explanation: "Ambiguous statements can be read in more than one way. 'perfectly clear' tempts because it is about meaning, but it is the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "descend" }
     ],
     answerId: "d",
-    explanation: "Ascend = go up; descend = go down.",
+    explanation: "Ascend means go up; descend means go down. 'climb' tempts because it is linked to ascend, but it means nearly the same.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "sound only" }
     ],
     answerId: "a",
-    explanation: "Thermometer measures heat/temperature.",
+    explanation: "A thermometer measures heat, so therm relates to heat. 'light only' tempts because heat and light often go together, but the root names heat.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "be light" }
     ],
     answerId: "b",
-    explanation: "It means something costs a lot of money (use \u20b9 thinking).",
+    explanation: "It means something costs a lot of money, many rupees. 'need surgery' tempts if read literally, but nobody loses an arm.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "loud" }
     ],
     answerId: "c",
-    explanation: "Brief means short in time or length.",
+    explanation: "Brief means short in time or length. 'endless' tempts because it is about length too, but it is the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "scenery" }
     ],
     answerId: "d",
-    explanation: "Scenery is the standard spelling/form here.",
+    explanation: "Scenery is the standard spelling. 'scenary' tempts because it follows the sound of scene, but the correct ending is -ery.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "poem" }
     ],
     answerId: "a",
-    explanation: "Fiction is invented; non-fiction is factual.",
+    explanation: "Fiction is invented, so non-fiction is the opposite. 'novel' tempts because it is about books, but a novel is a kind of fiction.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "hungry" }
     ],
     answerId: "b",
-    explanation: "Optimistic people expect good outcomes.",
+    explanation: "Optimistic people expect good outcomes. 'sure of disaster' tempts because it is also about the future, but it describes a pessimist.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "along" }
     ],
     answerId: "c",
-    explanation: "Allowed and aloud sound the same.",
+    explanation: "Allowed and aloud sound the same. 'along' tempts because it starts the same way, but it ends with a different sound.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "forgotten" }
     ],
     answerId: "c",
-    explanation: "Essential means needed / cannot do without.",
+    explanation: "Essential means necessary, something you cannot do without. 'optional' tempts because it is about need too, but it means the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "clarity" }
     ],
     answerId: "d",
-    explanation: "Clarity is the noun that fits after \u201cwith great.\u201d",
+    explanation: "\"With great\" needs a noun, and clarity is the noun. 'clearly' tempts because it carries the meaning, but it is an adverb.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

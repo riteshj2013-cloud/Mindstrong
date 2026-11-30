@@ -95,7 +95,7 @@ export const G10_MATHS_HINTS: Record<string, HintOverlay> = {
   "g10-maths-poly-b-q19": ["Include factors x and (x\u22125)."],
   "g10-maths-poly-b-q20": ["x + 1 cannot divide x² + 1 exactly, since x² + 1 is positive whatever x is. So a remainder of nothing is wrong."],
   "g10-maths-poly-b-q21": ["Swap sum/product roles carefully: new polynomial c x\u00b2 + b x + a (reversed coeffs)."],
-  "g10-maths-poly-b-q22": ["deg(p/q)=deg p \u2212 deg q when q divides p."],
+  "g10-maths-poly-b-q22": ["Dividing by q never raises the degree, so p/q cannot have a higher degree than p. Cross out the choice above deg p."],
   "g10-maths-poly-b-q23": ["To get equal zeros, k is not found by lifting the last number into the middle slot. The option made by that shortcut is wrong."],
   "g10-maths-poly-b-q24": ["Divide out (x\u22121) after confirming p(1)=0."],
   "g10-maths-real-a-q01": ["Apply Euclid: remainder is non-negative and strictly less than the divisor."],

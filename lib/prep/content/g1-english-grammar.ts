@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The cap is on the bed" }
     ],
     answerId: "a",
-    explanation: "\"Where is my cap\" asks something, so it ends with a question mark. The others tell us something, so they end with a full stop.",
+    explanation: "'Where is my cap' asks something, so it needs a question mark. 'My cap is red' tempts, but it tells something, so it ends with a full stop.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {

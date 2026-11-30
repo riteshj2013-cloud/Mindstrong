@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"The sky is a drummer who practises at noon\"" }
     ],
     answerId: "b",
-    explanation: "A simile compares two things using \"like\" or \"as.\" Lines A and D compare without those words, so they are not similes.",
+    explanation: "A simile compares using \"like\" or \"as\", as in the peacock line. '\"The sky is a drummer who practises at noon\"' tempts because it compares, but without like or as it is a metaphor.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "are flowing with rainwater" }
     ],
     answerId: "d",
-    explanation: "The poem is about heavy rain. The poet compares the lanes to a stream because water is running through them.",
+    explanation: "In heavy rain, water runs through the lanes like a stream. 'are crowded with people' tempts because lanes can stream with people, but the poem is about rain.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "you fill" }
     ],
     answerId: "a",
-    explanation: "In a contraction, the apostrophe takes the place of missing letters. \"You'll\" drops the \"wi\" from \"you will.\"",
+    explanation: "The apostrophe in \"you'll\" stands for the missing \"wi\" of you will. 'you shall be' tempts because shall also shows the future, but the 'be' is already in the poem.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The frogs in the ditches" }
     ],
     answerId: "a",
-    explanation: "The drummer \"thunders and rumbles\" and packs up its sound by morning. These clues describe the stormy sky, not a person.",
+    explanation: "The drummer \"thunders and rumbles\" and packs up by morning, so it is the stormy sky. 'A boy playing a drum in the lane' tempts if you read literally, but no boy drums.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Could I take just one notebook today?\"" }
     ],
     answerId: "d",
-    explanation: "His problem is that he is short of money. \"Could I...?\" is a polite way to ask for something different.",
+    explanation: "Ishaan is short of money, and \"Could I...?\" politely asks for something different. '\"Good morning, uncle.\"' tempts because it is polite, but it is a greeting, not about his problem.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "They were" }
     ],
     answerId: "b",
-    explanation: "\"They're\" is a contraction of \"they are.\" Don't mix it up with \"their,\" which shows belonging, or \"there,\" which names a place.",
+    explanation: "\"They're\" is a contraction of they are. 'There are' tempts because it sounds the same, but there names a place.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "loved butterflies" }
     ],
     answerId: "c",
-    explanation: "This idiom describes the fluttery feeling of being nervous. The clues are her practising all week and her shaking knees.",
+    explanation: "This idiom means feeling nervous; she practised all week and her knees shook. 'was very hungry' tempts because the stomach is mentioned, but it is about nerves.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a person who offers to do something willingly" }
     ],
     answerId: "d",
-    explanation: "Ammu's hand \"shot up\" on its own. She chose to do the task, and that is exactly what a volunteer does.",
+    explanation: "Ammu's hand \"shot up\" on its own: she offered willingly. 'a person who is paid to do a job' tempts because volunteers do jobs, but they are not paid.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "sweet-smelling" }
     ],
     answerId: "a",
-    explanation: "A beehive is crowded with bees moving about. The simile shows the hall was full of people bustling around.",
+    explanation: "A beehive is crowded with busy bees, so the hall was full of activity. 'full of real bees' tempts if you read it literally, but it is only a comparison.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "inappear" }
     ],
     answerId: "a",
-    explanation: "The prefix \"dis-\" means \"not\" or \"the opposite of.\" It is the one used with \"appear,\" as in dislike and disagree.",
+    explanation: "The prefix dis- makes the opposite of appear. 'unappear' tempts because un- also makes opposites, but it is not used with appear.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "paintful" }
     ],
     answerId: "c",
-    explanation: "The suffix \"-er\" can mean \"a person who does something,\" as in teacher, singer and painter.",
+    explanation: "-er can mean a person who does something: painter. 'painting' tempts because it is about painting, but it names the activity or the picture.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Something expensive" }
     ],
     answerId: "c",
-    explanation: "This idiom means a task is very easy. Nobody is eating cake during a test!",
+    explanation: "This idiom means very easy; nobody eats cake during a test. 'A small portion' tempts because a piece is small, but the idiom is about difficulty.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "feather" }
     ],
     answerId: "b",
-    explanation: "Similes compare something with a thing famous for that quality. Lions are known for courage, so \"as brave as a lion.\"",
+    explanation: "Lions are famous for courage, so \"as brave as a lion\". 'mouse' tempts because similes use animals, but mice are known for being timid.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "I bought apples, bananas and grapes." }
     ],
     answerId: "d",
-    explanation: "In a list, a comma separates the items, and \"and\" joins the last two. No comma comes between the verb and the list.",
+    explanation: "Commas separate list items, and \"and\" joins the last two. 'I bought, apples bananas and grapes.' tempts with a comma, but it splits the verb from its list.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "S R P Q" }
     ],
     answerId: "d",
-    explanation: "Start with who (Our dog Bruno), then the action (walks), then where (to the park), then when (every evening).",
+    explanation: "Who, action, where, when: Our dog Bruno walks to the park every evening. 'Q P S R' tempts by starting with the time, but it ends on the verb.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Say nothing and keep walking." }
     ],
     answerId: "c",
-    explanation: "When we make a mistake, a good reply says sorry and shows we care. It doesn't blame the other person.",
+    explanation: "A good reply says sorry and shows care. '\"Watch where you are walking.\"' tempts because bumps happen both ways, but it blames the other person.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To ask Didi for a water bottle" }
     ],
     answerId: "b",
-    explanation: "A message passes on important information to someone who missed a call. Here, the practice time has changed.",
+    explanation: "The message passes on a change in the practice time. 'To ask Didi for a water bottle' tempts because a bottle may be mentioned, but the main point is the time.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "the puppie's toys" }
     ],
     answerId: "a",
-    explanation: "For a plural noun ending in -s, add only an apostrophe after the s: puppies'. \"Puppy's\" would mean one puppy.",
+    explanation: "For a plural ending in -s, add only an apostrophe: puppies'. 'the puppy's toys' tempts because it shows belonging, but it means one puppy.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "are muddy and dark" }
     ],
     answerId: "a",
-    explanation: "The poet compares puddles to mirrors because still water shows reflections, such as the sky or trees.",
+    explanation: "Still water shows reflections, so puddles act like mirrors. 'are made of glass' tempts because mirrors are glass, but the poem compares only how they reflect.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "falls asleep" }
     ],
     answerId: "c",
-    explanation: "\"Rumbles\" sits next to \"thunders,\" which is the clue. Both describe low, heavy sounds from a stormy sky.",
+    explanation: "\"Rumbles\" sits next to \"thunders\"; both are low, heavy storm sounds. 'whispers softly' tempts because both are sounds, but a whisper is quiet, not deep and rolling.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To separate items in a list" }
     ],
     answerId: "b",
-    explanation: "Inverted commas, or quotation marks, go around the exact words a person says aloud.",
+    explanation: "Inverted commas go around the exact words a person says. 'To show a question' tempts because Amma calls out, but she gives an order, and question marks show questions.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The rain, thunder and nature all around them" }
     ],
     answerId: "d",
-    explanation: "The whole poem describes the storm, the peacock, the frogs and paper boats. The poet calls this outdoor scene a \"show.\"",
+    explanation: "The poem describes the storm, the peacock, the frogs and paper boats; that outdoor scene is the show. 'A magic show in the lane' tempts because the lanes are in the poem, but no magician appears.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "He asks Ishaan to leave." }
     ],
     answerId: "c",
-    explanation: "\"Of course. You can buy the other one tomorrow.\" He agrees warmly and offers a way to solve the problem.",
+    explanation: "\"Of course. You can buy the other one tomorrow\" warmly offers a way out. 'He refuses to sell anything.' tempts because Ishaan cannot buy both, but the shopkeeper sells him one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Thank you, uncle! Have a nice day.\"" }
     ],
     answerId: "d",
-    explanation: "When someone wishes you well, thank them and return the good wishes. It keeps the conversation friendly.",
+    explanation: "When someone wishes you well, thank them and return the wish. '\"Okay.\"' tempts because it is not rude, but it gives no thanks.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a crack of thunder" }
     ],
     answerId: "b",
-    explanation: "Applause is clapping that shows people enjoyed something. The rain is only being compared with the sound of the clapping.",
+    explanation: "Applause is clapping that shows people enjoyed something. 'heavy rainfall' tempts because the rain is in the sentence, but it is only compared with the clapping.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "as if she could fly" }
     ],
     answerId: "b",
-    explanation: "A light heart means worry has gone away. Her speech was over and it went well, so she felt relieved and happy.",
+    explanation: "A light heart means worry has gone; her speech went well. 'as if she could fly' tempts because feathers float, but the simile is about feeling, not flying.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "people who watch or listen to a performance" }
     ],
     answerId: "d",
-    explanation: "Kiran watched Ammu practise and clapped. Those who watch or listen to a performance are its audience.",
+    explanation: "Kiran watched Ammu practise and clapped, so he was her audience. 'people who perform on stage' tempts because a performance is involved, but Ammu was the performer.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The name of the dance teacher" }
     ],
     answerId: "a",
-    explanation: "In a message, the writer's name goes at the end. The person it is for, Didi, is named at the start after \"Dear.\"",
+    explanation: "In a message, the writer's name goes at the end. 'Who the message is for' tempts because names start messages too, but Didi is named at the start.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "return" }
     ],
     answerId: "b",
-    explanation: "To arrive is to come to a place, and to depart is to leave it. Railway stations show both \"Arrivals\" and \"Departures.\"",
+    explanation: "To arrive is to come; to depart is to leave. 'return' tempts because it is about travel, but returning is arriving back, not leaving.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "hopely" }
     ],
     answerId: "c",
-    explanation: "The suffix \"-ful\" has only one l: hopeful, careful, playful. \"Full\" with two l's is a separate word.",
+    explanation: "The suffix -ful has one l: hopeful. 'hopefull' tempts because it means full of hope, but the suffix drops one l.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To write before" }
     ],
     answerId: "a",
-    explanation: "The prefix \"re-\" means \"again,\" as in reread, refill and rebuild.",
+    explanation: "Re- means again, as in reread. 'To write before' tempts because re- comes before the word, but pre- would mean before.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "They're going to the market too." }
     ],
     answerId: "d",
-    explanation: "They're = they are. \"To\" shows direction (to the market). \"Too\" means also. Only \"They're going to the market too.\" uses each word correctly; the other sentences mix up their/there/they're or use \"too\" where \"to\" is needed.",
+    explanation: "They're means they are, to shows direction, and too means also. 'They're going too the market.' tempts with the right they're, but it uses too where to is needed.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "to talk a lot" }
     ],
     answerId: "b",
-    explanation: "This idiom means giving someone your full attention. It doesn't mean anyone grew bigger ears!",
+    explanation: "This idiom means giving full attention. 'to have very big ears' tempts if you take it literally, but nobody's ears changed.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Pretend you didn't hear." }
     ],
     answerId: "a",
-    explanation: "A polite reply answers warmly and lets the person know when you will come. It shows respect even when you are busy.",
+    explanation: "A warm reply that says when you will come shows respect. '\"Not now!\"' tempts because you are busy, but it is rude to Nani.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "S R P Q" }
     ],
     answerId: "d",
-    explanation: "The order is who (Anjali), action (wrote), what (a letter), then to whom (to her pen pal): \"Anjali wrote a letter to her pen pal.\"",
+    explanation: "Who, action, what, to whom: Anjali wrote a letter to her pen pal. 'P R S Q' tempts by starting with the letter, but then the letter seems to write.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "R P Q S" }
     ],
     answerId: "b",
-    explanation: "\"When the bell rang, the children ran happily out of the classroom.\" A time phrase can open the sentence, followed by who, the action and where.",
+    explanation: "A time phrase can open the sentence, then who, action and where. 'R P Q S' tempts by starting with the children, but it breaks the time phrase into the middle.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

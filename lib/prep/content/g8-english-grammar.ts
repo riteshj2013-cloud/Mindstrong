@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "One person designs every machine, and another improves it." }
     ],
     answerId: "d",
-    explanation: "The passive \"is designed\" is simple present, so the active must stay in simple present: \"designs,\" \"improves.\" \"Designed\" and \"improved\" may look right, but they wrongly shift to the past.",
+    explanation: "\"Is designed\" is simple present, so the active stays simple present: designs, improves. 'One person designed every machine, and another improved it.' tempts because it keeps the passive's -ed words, but it shifts to the past.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She said who has designed the float." }
     ],
     answerId: "a",
-    explanation: "In reported questions: no question mark, no \"that\" before the question word, and the tense steps back (designed becomes had designed).",
+    explanation: "Reported questions drop the question mark and step back the tense: had designed. 'She asked who designed the float?' tempts because it keeps the words, but it keeps the question mark and the tense.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Ability" }
     ],
     answerId: "c",
-    explanation: "The speaker is reasoning about a likely outcome, not giving a duty. \"Should\" here means \"it is expected to,\" a logical expectation.",
+    explanation: "The speaker is reasoning about a likely outcome, so should means \"it is expected to\". 'Obligation' tempts because should often gives a duty, but a machine has no duty to work.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "had visit" }
     ],
     answerId: "a",
-    explanation: "A finished past time (\"Last winter\") needs the simple past, not the present perfect. \"Class\" acting as one group also takes a singular verb.",
+    explanation: "A finished past time, \"Last winter\", needs the simple past, and a class acting as one takes a singular verb. 'were visiting' tempts because it is past, but continuous does not suit a single finished trip.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "have read" }
     ],
     answerId: "d",
-    explanation: "\"Already\" with a repeated experience that still matters now calls for the present perfect: have + past participle.",
+    explanation: "\"Already\" with a repeated experience that still matters now calls for the present perfect. 'read' tempts because it can be simple past, but it does not fit already with continuing love for the book.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "till" }
     ],
     answerId: "b",
-    explanation: "Use \"for\" with a length of time (ten years) and \"since\" with a starting point (since 2016).",
+    explanation: "Use for with a length of time, ten years; since goes with a starting point. 'from' tempts because it also marks when something began, but it cannot go before a length of time here.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "can to swim" }
     ],
     answerId: "c",
-    explanation: "Modals (can, must, should, may) are always followed by the base form of the verb, with no -ing, no past form, and no \"to.\"",
+    explanation: "Modals like can are followed by the base verb, with no -ing, past form or \"to\". 'can to swim' tempts because 'to swim' sounds natural elsewhere, but can never takes to.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "had / left" }
     ],
     answerId: "d",
-    explanation: "The train left before we reached, so the earlier past action takes the past perfect: had left. \"Already\" supports this.",
+    explanation: "The train left before we reached, so the earlier action takes the past perfect: had left. 'has / leave' tempts because has also pairs with already, but it is present and needs a participle.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "rose up" }
     ],
     answerId: "a",
-    explanation: "The relative pronoun \"which\" takes the number of its antecedent. It refers to \"roots,\" which is plural, so the verb must be \"rise.\"",
+    explanation: "\"Which\" takes the number of its antecedent, roots, which is plural: rise. 'rose up' tempts because the passage is a story, but this describes what roots always do, so stays present.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "studied" }
     ],
     answerId: "c",
-    explanation: "An action that began in the past and is still continuing, with \"since,\" takes the present perfect continuous.",
+    explanation: "An action begun in the past and still continuing, with since, takes the present perfect continuous. 'is studying' tempts because she is studying now, but since needs the perfect form.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "will be complete" }
     ],
     answerId: "b",
-    explanation: "\"By + future time\" signals the future perfect (will have + past participle). The action will be finished before that point.",
+    explanation: "\"By\" with a future time signals the future perfect: the degree will be finished before June. 'will be complete' tempts because it also uses will, but it describes a state, not finishing an action.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The old bridge has been repairing by the workers." }
     ],
     answerId: "a",
-    explanation: "In the present continuous passive, use is/are + being + past participle. Keep the tense; only the focus changes.",
+    explanation: "The present continuous passive uses is/are, then being, then the past participle. 'The old bridge is repaired by the workers.' tempts because it is passive and present, but it loses the 'being' of the continuous.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Did the new timetable approved by the committee?" }
     ],
     answerId: "c",
-    explanation: "\"Did + approve\" is simple past, so the passive question uses \"Was + subject + past participle.\" Keep the question form and the tense.",
+    explanation: "\"Did approve\" is simple past, so the passive question opens with Was and uses the past participle. 'Was the new timetable approve by the committee?' tempts because it starts correctly, but approve needs its -ed ending.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The teacher asked us to not running in the corridor." }
     ],
     answerId: "b",
-    explanation: "A negative command is reported as \"told/ordered + object + not to + base verb.\" \"Said us\" is incorrect English.",
+    explanation: "A negative command is reported as told, an object, then not to and the base verb. 'The teacher said us not to run in the corridor.' tempts because it has not to, but said cannot take us directly.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The main clause" }
     ],
     answerId: "a",
-    explanation: "It describes the noun \"girl\" and tells us which girl, so it does the job of an adjective. Relative pronouns like who, which and that often introduce such clauses.",
+    explanation: "It describes the noun girl and tells us which girl, so it is an adjective clause. 'A noun clause' tempts because it sits next to a noun, but it describes the noun rather than acting as one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He is weak enough to walk." }
     ],
     answerId: "b",
-    explanation: "\"Too... to\" carries a negative meaning. When rewritten with \"so... that,\" the negative must appear openly: cannot walk.",
+    explanation: "\"Too… to\" has a negative meaning, so the so… that form needs cannot walk. 'He is so weak that he can walk.' tempts because it copies the words, but it loses the negative.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "One of my friend live in Pune." }
     ],
     answerId: "a",
-    explanation: "\"One of\" is followed by a plural noun (friends), but the subject is \"one,\" which is singular. So the verb is \"lives.\"",
+    explanation: "\"One of\" takes a plural noun, friends, but the subject one is singular: lives. 'One of my friends live in Pune.' tempts because friends is next to the verb, but the subject is one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "had" }
     ],
     answerId: "a",
-    explanation: "\"For more than two centuries\" up to today calls for the present perfect. Because cricket receives the action, the passive is \"has been played.\"",
+    explanation: "\"For more than two centuries\" up to today needs the present perfect, passive because cricket receives the action. 'was' tempts because it is past and passive, but it suggests cricket is no longer played.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The actions were completed before the main past event, the judging." }
     ],
     answerId: "d",
-    explanation: "The story's \"now\" is the judging, which is already in the past. Earlier events, like building and flooding, step further back into the past perfect.",
+    explanation: "The story's \"now\" is the judging, already past, so earlier building and flooding step back further. 'The actions are regular habits.' tempts because it flooded twice, but those were finished events, not habits.",
     hints: ["Find the later past event in the passage that the drip-rate work came before.", "Past perfect shows which past action finished before another past action."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Arnav said that she does it and I only cut the bottles." }
     ],
     answerId: "b",
-    explanation: "Both simple past verbs step back to past perfect. \"I\" becomes \"he.\" When two statements are reported, \"that\" is repeated for clarity.",
+    explanation: "Both past verbs step back to past perfect and \"I\" becomes \"he\". 'Arnav told that she had done it and he only cut the bottles.' tempts because the tense is nearly right, but told needs an object.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "My bicycle is being stolen." }
     ],
     answerId: "b",
-    explanation: "Present perfect passive = has/have + been + past participle. When the doer is vague (\"someone\"), we leave out the \"by\" phrase.",
+    explanation: "The present perfect passive is has/have been with a past participle, with the vague doer left out. 'My bicycle was stolen.' tempts because it is a correct passive, but it changes the tense to simple past.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "is playing" }
     ],
     answerId: "d",
-    explanation: "\"Listen!\" draws attention to something happening right now, so use the present continuous.",
+    explanation: "\"Listen!\" points to something happening right now, so use the present continuous. 'plays' tempts because it is present, but simple present describes habits, not this moment.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "have saw" }
     ],
     answerId: "a",
-    explanation: "The present perfect cannot be used with a finished time like \"yesterday.\" Use the simple past.",
+    explanation: "The present perfect cannot go with a finished time like yesterday, so use the simple past. 'have seen' tempts because it is a past-meaning form, but yesterday rules out the present perfect.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "have been waiting" }
     ],
     answerId: "c",
-    explanation: "The waiting lasted a period (\"for an hour\") up to another past event (the bus arrived). That calls for the past perfect continuous.",
+    explanation: "Waiting for an hour up to another past event, the bus arriving, takes the past perfect continuous. 'have been waiting' tempts because it shows duration, but it reaches the present, not a past moment.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The results will be announced tomorrow." }
     ],
     answerId: "d",
-    explanation: "Future passive = will + be + past participle. Don't drop \"be,\" and don't change \"will\" to \"would.\"",
+    explanation: "The future passive is will be with a past participle. 'The results will announced tomorrow.' tempts because it keeps will and the participle, but it drops be.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "She told me if I am coming to the party." }
     ],
     answerId: "c",
-    explanation: "Yes/no questions are reported with \"if\" or \"whether,\" in statement word order (I was), with the tense stepped back.",
+    explanation: "Yes/no questions are reported with if or whether, in statement order, with the tense stepped back. 'She asked me was I coming to the party.' tempts because the tense is right, but it keeps question word order.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The teacher said that the Earth is revolving around the Sun." }
     ],
     answerId: "a",
-    explanation: "Universal truths and scientific facts keep the present tense in reported speech. The Earth still revolves, so the backshift rule does not apply.",
+    explanation: "Scientific facts keep the present tense in reported speech. 'The teacher said that the Earth revolved around the Sun.' tempts because backshift is the usual rule, but it does not apply to universal truths.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "should" }
     ],
     answerId: "d",
-    explanation: "\"Should have + past participle\" expresses advice or regret about something that did not happen in the past.",
+    explanation: "\"Should have\" with a past participle expresses regret about something that did not happen. 'must' tempts because must have is also a pattern, but it shows a confident guess, not regret.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A phrase, not a clause" }
     ],
     answerId: "b",
-    explanation: "The clause answers \"Know what?\" It is the object of \"know,\" just as a noun would be. Clauses that act as subjects or objects are noun clauses.",
+    explanation: "The clause answers \"Know what?\", acting as the object of know, so it is a noun clause. 'An adjective clause' tempts because it begins with that, but it describes no noun.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "He was unwell unless he went to school." }
     ],
     answerId: "c",
-    explanation: "Going to school despite being unwell is a contrast, so \"though\" fits. \"So\" and \"because\" wrongly suggest that illness caused the trip.",
+    explanation: "Going to school despite being unwell is a contrast, so though fits. 'He was unwell, so he went to school.' tempts because so joins the clauses, but illness did not cause the trip.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Jupiter is the largest planet in the solar system." }
     ],
     answerId: "d",
-    explanation: "\"No other... as large as\" means Jupiter beats all the others. The superlative needs \"the\" + -est: the largest.",
+    explanation: "\"No other… as large as\" means Jupiter beats all others, so use the with an -est form: the largest. 'Jupiter is the larger planet in the solar system.' tempts because it has the, but larger compares only two.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Opposition" }
     ],
     answerId: "a",
-    explanation: "Rohan says he is on the proposition, so he argues that social media does more harm than good.",
+    explanation: "Rohan says he is on the proposition, arguing that social media does more harm than good. 'Opposition' tempts because he answers Anya's points, but Anya is the one opposing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "interrupt Anya" }
     ],
     answerId: "b",
-    explanation: "Sequencing markers signal the order of points so listeners can follow the speech.",
+    explanation: "Sequencing markers signal the order of points so listeners can follow. 'interrupt Anya' tempts because he speaks at length, but the markers order his own points.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "ask for a dictionary" }
     ],
     answerId: "c",
-    explanation: "\"On the other hand\" introduces a contrasting idea \u2014 here, benefits of social media against Rohan's harms.",
+    explanation: "\"On the other hand\" introduces a contrasting idea: benefits against Rohan's harms. 'end the conversation' tempts because it can open a final point, but it leads into a new argument.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Would you mind if we practise for ten minutes after lunch?\"" }
     ],
     answerId: "d",
-    explanation: "\"Would you mind if\u2026\" is a classic softener for a polite request. The others are a question, advice, or agreement.",
+    explanation: "\"Would you mind if…\" is a classic softener for a polite request. '\"Please don't use 'like' every second word in the hall.\"' tempts because it says please, but it is advice, not a request.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He wants her to copy his speech word for word" }
     ],
     answerId: "a",
-    explanation: "Rohan says judges notice when you answer the other side \u2014 that is the purpose of a rebuttal.",
+    explanation: "Rohan says judges notice when you answer the other side, the purpose of a rebuttal. 'Rebuttals replace the need for an opening speech' tempts because both are prepared, but Anya still needs her opening.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Anya is on the proposition" }
     ],
     answerId: "b",
-    explanation: "Casual fillers suit chat with friends; a debate hall expects clearer, more formal spoken English.",
+    explanation: "Casual fillers suit chat with friends; a debate hall expects formal spoken English. 'the word \"like\" is grammatically illegal' tempts because he warns against it, but the word is correct, just informal.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "let's break something" }
     ],
     answerId: "c",
-    explanation: "\"Get cracking\" is an informal idiom meaning to begin a task without delay.",
+    explanation: "\"Get cracking\" is an informal idiom meaning to begin a task without delay. 'let's break something' tempts because cracking sounds like breaking, but nothing is broken.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "accepts Rohan's advice" }
     ],
     answerId: "d",
-    explanation: "\"Point taken\" means she acknowledges and accepts what he said.",
+    explanation: "\"Point taken\" means she acknowledges and accepts what he said. 'rejects Rohan's advice' tempts because she answers briefly, but she then agrees to a formal register.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Social media should be banned in schools" }
     ],
     answerId: "a",
-    explanation: "The speaker states the motion clearly in the opening: homework limited to one hour on school nights.",
+    explanation: "The speaker states the motion in the opening: homework limited to one hour on school nights. 'Social media should be banned in schools' tempts because it was debated in the dialogue, but that is a different debate.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Timekeeper only" }
     ],
     answerId: "b",
-    explanation: "The speaker says \"We on the proposition firmly support this motion.\"",
+    explanation: "The speaker says \"We on the proposition firmly support this motion.\" 'Opposition' tempts because the speech answers critics, but answering critics is part of the proposition's case.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "apologise for speaking" }
     ],
     answerId: "c",
-    explanation: "\"To sum up\" is a concluding marker used before a closing restatement of the case.",
+    explanation: "\"To sum up\" is a concluding marker before a closing restatement of the case. 'ask the opposition to speak first' tempts because turns follow, but the phrase signals the speaker's own ending.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "By naming a likely claim (\"less homework means less learning\") and answering it" }
     ],
     answerId: "d",
-    explanation: "Anticipating critics and answering them strengthens a proposition speech.",
+    explanation: "The speaker names a likely claim, \"less homework means less learning\", and answers it. 'By ignoring critics completely' tempts because the speech stays on its own case, but it addresses that critic directly.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Family meals are unnecessary" }
     ],
     answerId: "a",
-    explanation: "The first point links the one-hour limit to falling concentration after about sixty minutes.",
+    explanation: "The first point links the one-hour limit to concentration falling after about sixty minutes. 'Homework should last four hours' tempts because a length of time is involved, but no one claims four hours.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "praise the proposition without changes" }
     ],
     answerId: "b",
-    explanation: "The opposition rejects a blanket limit and asks the house to oppose the motion.",
+    explanation: "The opposition rejects a blanket limit and asks the house to oppose the motion. 'support the one-hour homework limit' tempts because the speaker agrees homework matters, but not with a fixed cap.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"I ask the house to oppose the motion.\"" }
     ],
     answerId: "c",
-    explanation: "Naming the proposition's picture and saying it skips a fact directly challenges the other side \u2014 classic rebuttal framing. D adds evidence; B marks the rebuttal move.",
+    explanation: "Saying the proposition's neat picture skips a fact directly challenges the other side. '\"Moreover, 'one hour' is not equal for everyone…\"' tempts because it argues against the cap, but it adds a new point rather than answering theirs.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "add a further supporting point" }
     ],
     answerId: "d",
-    explanation: "\"Moreover\" adds another reason on the same side of the argument.",
+    explanation: "\"Moreover\" adds another reason on the same side of the argument. 'withdraw the previous sentence' tempts because it starts a new sentence, but it builds on the last one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Ban all homework forever" }
     ],
     answerId: "a",
-    explanation: "The speaker proposes clearer guidelines and better-designed tasks, not a one-size-fits-all clock.",
+    explanation: "The speaker proposes clearer guidelines and better-designed tasks, not a fixed clock. 'Ban all homework forever' tempts because the speaker attacks the cap, but the opposition still wants homework.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a written notice heading" }
     ],
     answerId: "b",
-    explanation: "The phrase politely gathers listeners before an announcement.",
+    explanation: "The phrase politely gathers listeners before an announcement. 'a rude command' tempts because it demands attention, but please and may make it polite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Only Class 9" }
     ],
     answerId: "c",
-    explanation: "The announcement invites all Classes 7 and 8 students to the workshop.",
+    explanation: "The announcement invites all Classes 7 and 8 students to the workshop. 'Only Class 9' tempts because senior classes often get workshops, but Class 9 is not named.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Thursday" }
     ],
     answerId: "d",
-    explanation: "Names should be given to the Club Secretary by Thursday.",
+    explanation: "Names go to the Club Secretary by Thursday. 'Saturday noon' tempts because another time appears in the announcement, but Thursday is the deadline for names.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"That's nonsense.\"" }
     ],
     answerId: "a",
-    explanation: "Acknowledging the other person's point and then offering a reason is respectful disagreement.",
+    explanation: "Acknowledging the other person's concern, then giving a reason, is respectful disagreement. '\"You are wrong, full stop.\"' tempts because it clearly disagrees, but it is blunt, not polite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "change the motion without permission" }
     ],
     answerId: "b",
-    explanation: "Turn-taking and following debate rules keep discussion fair; interrupting by shouting breaks them.",
+    explanation: "Turn-taking and debate rules keep discussion fair. 'shout your next point over them' tempts when you are eager to reply, but shouting breaks the rules.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Um, like, I guess homework is, you know, bad?\"" }
     ],
     answerId: "c",
-    explanation: "Debate openings use formal address and a clear stance; slang and heavy fillers weaken the register.",
+    explanation: "Debate openings use formal address and a clear stance. '\"Um, like, I guess homework is, you know, bad?\"' tempts because it states a view, but the fillers weaken the register.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "social media does more harm than good" }
     ],
     answerId: "a",
-    explanation: "Opposition argues against the motion; Anya plans to stress organising campaigns and study groups.",
+    explanation: "The opposition argues against the motion; Anya stresses campaigns and study groups. 'social media does more harm than good' tempts because it is the motion's wording, but that is Rohan's side.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The bus timetable" }
     ],
     answerId: "b",
-    explanation: "She asks, \"What's your strongest point?\" to understand his case.",
+    explanation: "She asks, \"What's your strongest point?\" to understand his case. 'The judges' names' tempts because judges are mentioned, but Rohan mentions them, not Anya.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a written notice heading" }
     ],
     answerId: "c",
-    explanation: "\"May I suggest\u2026\" softens advice into a polite suggestion.",
+    explanation: "\"May I suggest…\" softens advice into a polite suggestion. 'an order shouted at a junior' tempts because it tells Anya what to do, but the wording is gentle.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "speak more carefully and formally in the debate hall" }
     ],
     answerId: "d",
-    explanation: "Register means matching tone to the situation; she agrees to speak formally.",
+    explanation: "Register means matching tone to the situation; she agrees to speak formally. 'use more slang on purpose' tempts if register is misread, but she accepts the formal advice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Secondly\"" }
     ],
     answerId: "a",
-    explanation: "The first reason is introduced with \"Firstly.\"",
+    explanation: "The first reason is introduced with \"Firstly\". '\"Secondly\"' tempts because it is also a sequence marker, but it introduces the next point.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "More exams every week" }
     ],
     answerId: "b",
-    explanation: "The second point lists sport, family meals and rest as necessary, not luxuries.",
+    explanation: "The second point lists sport, family meals and rest as necessary, not luxuries. 'Longer school days' tempts because school time is discussed, but the speaker wants more free time.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "surrender the debate" }
     ],
     answerId: "c",
-    explanation: "A closing appeal asks listeners to vote with the speaker's side.",
+    explanation: "A closing appeal asks listeners to vote with the speaker's side. 'surrender the debate' tempts because it is the last line, but urging a vote is not giving up.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Because clocks are broken in schools" }
     ],
     answerId: "a",
-    explanation: "The speaker contrasts a quiet desk with a crowded shared room to show unequal conditions.",
+    explanation: "The speaker contrasts a quiet desk with a crowded shared room to show unequal conditions. 'Because clocks are broken in schools' tempts because time is the topic, but the inequality is about homes.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "thank only the timekeeper" }
     ],
     answerId: "b",
-    explanation: "\"Instead\" introduces a different course of action \u2014 guidelines and better tasks.",
+    explanation: "\"Instead\" introduces a different course of action: guidelines and better tasks. 'repeat the proposition's exact plan' tempts because it follows their plan, but it replaces it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Lunch for the teachers" }
     ],
     answerId: "c",
-    explanation: "The announcement asks them to bring a notebook and a pencil.",
+    explanation: "The announcement asks them to bring a notebook and a pencil. 'Nothing at all' tempts because workshops often provide materials, but this one names items.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Room 12" }
     ],
     answerId: "d",
-    explanation: "The spoken notice places the workshop in Room 12.",
+    explanation: "The spoken notice places the workshop in Room 12. 'The city library' tempts because workshops are sometimes held there, but this one is in school.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Anya leaves before Rohan finishes a sentence every time" }
     ],
     answerId: "a",
-    explanation: "Alternating questions and answers is cooperative turn-taking.",
+    explanation: "Alternating questions and answers is cooperative turn-taking. 'Rohan ignores every question' tempts because he does talk at length, but he answers Anya each time.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Whatever, I don't care.\"" }
     ],
     answerId: "b",
-    explanation: "Acknowledging feedback and naming a concrete fix keeps the exchange constructive.",
+    explanation: "Acknowledging feedback and naming a concrete fix keeps the exchange constructive. '\"Whatever, I don't care.\"' tempts because it sounds calm, but it dismisses the feedback.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "the name of the school bus" }
     ],
     answerId: "c",
-    explanation: "The motion is the claim under debate \u2014 for example, that homework should be limited.",
+    explanation: "The motion is the claim under debate, for example that homework should be limited. 'a type of homework diary' tempts because the sample motion is about homework, but a motion is a statement.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Firstly\" = sequence; \"However\" = contrast" }
     ],
     answerId: "d",
-    explanation: "\"Firstly\" orders points; \"However\" introduces contrast.",
+    explanation: "\"Firstly\" orders points; \"However\" introduces contrast. '\"Firstly\" = contrast; \"However\" = sequence' tempts because it uses the right two markers, but it swaps their jobs.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"To sum up, the evidence favours the opposition.\"" }
     ],
     answerId: "a",
-    explanation: "Heavy slang and chat abbreviations suit friends, not a formal debate floor.",
+    explanation: "Heavy slang and chat abbreviations suit friends, not a debate floor. '\"Moreover, weaker students need spaced practice.\"' tempts because it is casual in length, but moreover is formal.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "morning assembly" }
     ],
     answerId: "b",
-    explanation: "His third point is that cyberbullying is hard to escape.",
+    explanation: "His third point is that cyberbullying is hard to escape. 'free libraries' tempts because the debate mentions study, but libraries are not one of the harms.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Only physical education" }
     ],
     answerId: "c",
-    explanation: "The rebuttal names mathematics and languages as needing spaced practice.",
+    explanation: "The rebuttal names mathematics and languages as needing spaced practice. 'Only art and music' tempts because those need practice too, but they are not the subjects named.",
     hints: ["Which two subject areas does the opposition rebuttal name for extra practice?"]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Could you please speak a little more slowly?\"" }
     ],
     answerId: "d",
-    explanation: "\"Could you please\u2026\" is a standard polite request form.",
+    explanation: "\"Could you please…\" is a standard polite request form. '\"Slow down, will you?\"' tempts because the tag sounds like a question, but it is still a command.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "replace teachers" }
     ],
     answerId: "a",
-    explanation: "The speech argues that shorter, well-designed tasks teach more than long, rushed ones.",
+    explanation: "The speech argues that shorter, well-designed tasks teach more than long, rushed ones. 'must last four hours' tempts because length is discussed, but the speaker wants shorter tasks.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"As if!\"" }
     ],
     answerId: "b",
-    explanation: "Softeners acknowledge the other person before presenting a different view.",
+    explanation: "Softeners acknowledge the other person before giving a different view. '\"As if!\"' tempts because it is short and casual, but it mocks rather than softens.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "only jokes" }
     ],
     answerId: "c",
-    explanation: "Persuasive debate links a clear claim to reasons or evidence listeners can evaluate.",
+    explanation: "Persuasive debate links a clear claim to reasons or evidence listeners can judge. 'only jokes' tempts because humour can win an audience, but jokes alone prove nothing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "closes the spoken announcement politely" }
     ],
     answerId: "d",
-    explanation: "\"Thank you\" is a polite closing for a public announcement.",
+    explanation: "\"Thank you\" is a polite closing for a public announcement. 'opens a new debate motion' tempts because it follows the debate texts, but here it simply ends the message.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

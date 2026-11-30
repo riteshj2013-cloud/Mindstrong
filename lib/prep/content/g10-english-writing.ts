@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "inside the last paragraph" }
     ],
     answerId: "a",
-    explanation: "The subject line comes after the receiver's address and before the salutation (Sir/Madam). Putting it above the sender's address is tempting, but it breaks the standard layout.",
+    explanation: "The subject line comes after the receiver's address and before the salutation. 'at the very top, above the sender's address' tempts because a subject feels like a heading, but the sender's address always opens the letter.",
     hints: ["The subject line tells the topic before the letter greets the reader.", "It is not at the end and not above the sender's address; think of the order you read a letter in."]
   },
   {
