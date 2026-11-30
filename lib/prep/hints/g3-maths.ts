@@ -135,7 +135,7 @@ export const G3_MATHS_HINTS: Record<string, HintOverlay> = {
   "g3-maths-multiply-b-q11": ["Rows × desks in a row: 3 × 8."],
   "g3-maths-multiply-b-q12": ["Work out each product, then compare."],
   "g3-maths-multiply-b-q13": ["Use a 9 times fact, or 10 × 5 then subtract one 5."],
-  "g3-maths-multiply-b-q14": ["Leela's answer is wrong, so the correct product is not the number she wrote. Cross that choice out."],
+  "g3-maths-multiply-b-q14": ["Two 8s already make 16, and the product of Leela's two numbers has more 8s than that. Cross out the choice below 16."],
   "g3-maths-multiply-b-q15": ["Equal packets → multiply packets by biscuits in each."],
   "g3-maths-multiply-b-q16": ["Double means two groups — multiply by 2."],
   "g3-maths-multiply-b-q17": ["Four children each plant the same amount — multiply."],

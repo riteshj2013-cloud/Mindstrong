@@ -105,7 +105,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "at the origin" }
     ],
     answerId: "a",
-    explanation: "Each point has y = 0, so all three lie on the x-axis. on the y-axis is tempting if you think y = 0 puts a point on the y-axis.",
+    explanation: "Each point has y = 0, so all three lie on the x-axis. On the y-axis is tempting if you think y = 0 puts a point on the y-axis.",
     hints: ["Each point has y-coordinate 0, so none moves up or down from the origin. Along which line do they lie?"]
   },
   {
@@ -144,8 +144,8 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "d",
-    explanation: "\u221a(3\u00b2 + 4\u00b2) = \u221a(9 + 16) = \u221a25 = 5. 7 is tempting if you add the gaps 3 and 4 instead of squaring them first.",
-    hints: ["Use distance = √(x² + y²) with x = 3 and y = 4."]
+    explanation: "The gaps are 3 and 4, so the distance is √(9 + 16) = 5. 7 is tempting if you add the gaps 3 and 4 instead of squaring them first.",
+    hints: ["Distance comes from a square root taken at the end. Cross out the choice you get by leaving out only that last step."]
   },
   {
     id: "g9-maths-coord-a-q12",
@@ -287,7 +287,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "does not exist" }
     ],
     answerId: "c",
-    explanation: "A point with both coordinates zero is the origin, which lies on both axes. lies on x-axis only, not y-axis is tempting if you check y = 0 but forget that x = 0 too.",
+    explanation: "A point with both coordinates zero is the origin, which lies on both axes. Lies on x-axis only, not y-axis is tempting if you check y = 0 but forget that x = 0 too.",
     hints: ["Write the point with both coordinates zero as an ordered pair. How far is it from each axis?", "Is that point on the x-axis, on the y-axis, on both or on neither? Which description fits?"]
   },
   {
@@ -342,7 +342,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "in quadrant II" }
     ],
     answerId: "c",
-    explanation: "(0, 8) has x = 0 and y > 0, so it is on the positive y-axis. on the positive x-axis is tempting if you think x = 0 puts a point on the x-axis.",
+    explanation: "(0, 8) has x = 0 and y > 0, so it is on the positive y-axis. On the positive x-axis is tempting if you think x = 0 puts a point on the x-axis.",
     hints: ["Axis points are not inside quadrants."]
   },
   {
