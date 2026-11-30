@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "where did I lived" }
     ],
     answerId: "c",
-    explanation: "Wh-question: ask + clause, no auxiliary inversion, tense backshift.",
+    explanation: "A reported wh-question uses statement order and backshifts the tense: where I lived. 'where do I live' tempts because it keeps the question's words, but reported questions drop the inversion and shift the tense back.",
     hints: ["In a reported question, use statement word order and drop \"do\".", "\"asked\" is past, so shift \"live\" back one tense and change \"you\" to \"I\"."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "is" }
     ],
     answerId: "a",
-    explanation: "With neither\u2026nor, verb often agrees with the nearer subject (friends \u2192 were).",
+    explanation: "With neither…nor, the verb agrees with the nearer subject, and 'friends' is plural, so 'were' fits. 'was' tempts because Ravi is singular, but Ravi is not the subject nearest the verb.",
     hints: ["With neither ... nor, the verb agrees with the nearer subject.", "\"his friends\" is closest to the blank and is plural."]
   }
 ];
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "has lost" }
     ],
     answerId: "c",
-    explanation: "Past reporting + earlier past \u2192 past perfect; yesterday \u2192 the day before.",
+    explanation: "A past reporting verb plus an even earlier action needs the past perfect, so 'had lost' fits 'the day before'. 'has lost' tempts because it is a perfect form, but present perfect cannot follow a past reporting verb here.",
     hints: ["\"said\" and \"the day before\" signal backshift to an earlier past.", "Losing the keys happened before she said it, so use the past perfect form of lose."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Startled" }
     ],
     answerId: "d",
-    explanation: "Past participle for the experiencer who receives the action.",
+    explanation: "The baby receives the action of the noise, so the past participle 'Startled' fits. 'Startling' tempts because it is also a participle, but it would mean the baby did the startling.",
     hints: ["The baby was affected by the noise — a passive meaning.", "Use the past participle (-ed form) for a participle phrase with \"by the noise\"."]
   },
   {

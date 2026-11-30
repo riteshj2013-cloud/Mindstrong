@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "What Kavya eats for breakfast on Pongal." }
     ],
     answerId: "a",
-    explanation: "The main idea covers the whole passage. Every part of the passage is about the smudged rangoli, the clues, and how Kavya reacts.",
+    explanation: "Every part of the passage is about the smudged rangoli, the clues and Kavya's reaction. 'How to make a rangoli with rice flour.' tempts because rangoli is central, but it is a story, not instructions.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Beside the milk bowl" }
     ],
     answerId: "b",
-    explanation: "For detail questions, find the exact line. The passage says the prints \"disappeared under the neem tree.\"",
+    explanation: "The passage says the prints \"disappeared under the neem tree.\" 'Beside the milk bowl' tempts because a kitten likes milk, but the prints led to the tree.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It was born with white paws." }
     ],
     answerId: "c",
-    explanation: "Link the clues: the rangoli was made of white rice flour, and prints ran across it. The kitten's paws picked up the flour.",
+    explanation: "The rangoli was white rice flour, and prints ran across it, so the paws picked up flour. 'Milk had spilled on them.' tempts because milk is white too, but nothing spilled.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "puzzled or a little upset" }
     ],
     answerId: "d",
-    explanation: "A frown is the face we make when something seems wrong or confusing. She had just seen her rangoli smudged.",
+    explanation: "A frown shows something seems wrong; she had just seen her rangoli smudged. 'proud' tempts because she had made a lovely rangoli, but a frown does not show pride.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Quick to give up" }
     ],
     answerId: "a",
-    explanation: "Actions show character. She laughed instead of getting cross (forgiving) and added a kitten to her design (creative).",
+    explanation: "She laughed instead of getting cross and added a kitten to her design. 'Careless and lazy' tempts because the rangoli was spoiled, but the kitten spoiled it, not Kavya.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A music class" }
     ],
     answerId: "a",
-    explanation: "The first sentence tells us. He was \"tying his shoelaces for cricket practice.\"",
+    explanation: "He was \"tying his shoelaces for cricket practice.\" 'School' tempts because children tie shoelaces for school, but the first sentence names cricket practice.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The sun still peeping out" }
     ],
     answerId: "d",
-    explanation: "Watch for NOT in a question. Sunshine is why Rohan thought it would stay dry, so it is not a rain clue.",
+    explanation: "Sunshine made Rohan think it would stay dry, so it is not a rain clue. 'The smell of wet earth' tempts because it comes first, but that smell warns of rain.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "the shadow of a tall building" }
     ],
     answerId: "b",
-    explanation: "The writer is describing the sky. The clouds cover it the way a thick blanket covers a bed.",
+    explanation: "The writer describes clouds covering the sky as a blanket covers a bed. 'a woollen blanket on a clothesline' tempts if you read literally, but the line is about the sky.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Ants are afraid of the rain." }
     ],
     answerId: "b",
-    explanation: "A lesson fits the whole story. Dadi read nature's clues, Rohan listened, and it helped him.",
+    explanation: "A lesson fits the whole story: Dadi read nature's clues, Rohan listened, and it helped him. 'Ants are afraid of the rain.' tempts because the ants are a clue, but it is one detail, not the lesson.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Designed a borrowing card" }
     ],
     answerId: "c",
-    explanation: "Order words like First, Next, Then and Finally show the sequence. \"First\" comes before sorting the books.",
+    explanation: "\"First\" comes with sorting the books into piles. 'Made labels for the shelves' tempts because labels sound like a starting step, but the passage puts labels \"Next\".",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Tenzin" }
     ],
     answerId: "d",
-    explanation: "Scan for the key words \"borrowing card.\" The sentence says Tenzin designed it.",
+    explanation: "The sentence about the borrowing card says Tenzin designed it. 'Priya' tempts because she worked on the project too, but she made labels with Imran.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Students must return books more quickly." }
     ],
     answerId: "a",
-    explanation: "The shelves are empty because every book is being borrowed and read. To her, that is the highest praise.",
+    explanation: "The shelves are empty because every book is out with readers, which is the highest praise. 'The library does not have enough books.' tempts if you read empty literally, but she is praising it.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Seeds" }
     ],
     answerId: "d",
-    explanation: "The notice says \"Seeds and tools will be provided.\" That means the club will give them out.",
+    explanation: "The notice says \"Seeds and tools will be provided,\" so students need not bring seeds. 'Old gloves' tempts because gardeners use tools, but the notice asks students to bring gloves.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "the, an" }
     ],
     answerId: "b",
-    explanation: "\"Honest\" begins with a vowel sound because the h is silent, so it takes \"an.\" We always say \"the truth.\"",
+    explanation: "The h in \"honest\" is silent, so it takes 'an', and we always say 'the truth'. 'a, a' tempts because honest is spelled with a consonant, but it starts with a vowel sound.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "has flown" }
     ],
     answerId: "c",
-    explanation: "\"Look!\" tells us it is happening right now. Use the present continuous (am/is/are + -ing).",
+    explanation: "\"Look!\" shows it is happening now, so we use are flying. 'fly' tempts because it is present, but it shows a habit, not this moment.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "since" }
     ],
     answerId: "a",
-    explanation: "\"Under\" shows position below something. A frightened puppy hides below the bed.",
+    explanation: "\"Under\" shows the puppy hid below the bed. 'at' tempts because it shows place too, but 'at the bed' does not say where it hid.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "or" }
     ],
     answerId: "b",
-    explanation: "\"But\" joins two ideas that go against each other. He wanted to play, but the rain stopped him.",
+    explanation: "\"But\" joins two ideas that clash: he wanted to play, yet it poured. 'so' tempts because the rain caused a result, but 'so' would make the rain his wish's result.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "nonhappy" }
     ],
     answerId: "c",
-    explanation: "The prefix \"un-\" means \"not.\" It is the one used with \"happy,\" as in unkind and unable.",
+    explanation: "The prefix un- means not and goes with happy. 'dishappy' tempts because dis- also means not, as in dislike, but it is not used with happy.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Let me help you pick these up.\"" }
     ],
     answerId: "d",
-    explanation: "A kind reply offers help and does not blame. Offering to help makes your friend feel supported.",
+    explanation: "A kind reply offers help without blame. '\"Why did you do that?\"' tempts because you want to know what happened, but it blames your classmate.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "R Q S P" }
     ],
     answerId: "d",
-    explanation: "English sentences usually follow who + action + what + when. \"My grandmother visits the old library every Monday.\"",
+    explanation: "Who, action, what, when: My grandmother visits the old library every Monday. 'S Q R P' tempts by starting with the library, but it makes the library do the visiting.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Both are adverbs." }
     ],
     answerId: "a",
-    explanation: "A word's job depends on where it sits. \"We watch\" is an action (verb). \"Watch tower\" names a kind of tower.",
+    explanation: "\"We watch\" is an action, a verb; \"watch tower\" names a kind of tower. 'Both are verbs.' tempts because the word is the same, but its job changes with its place.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A ball of wool" }
     ],
     answerId: "b",
-    explanation: "The passage says she \"had left a bowl of milk near the gate\" for the visiting kitten.",
+    explanation: "She \"had left a bowl of milk near the gate\" for the kitten. 'Some rice flour' tempts because rice flour is in the story, but it was used for the rangoli.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Kavya drew a small kitten in her design." }
     ],
     answerId: "d",
-    explanation: "Retell the story in order. Drawing the kitten is the final action in the passage.",
+    explanation: "Drawing the kitten into her design is the final action. 'Kavya spotted the kitten on the branch.' tempts because it comes late, but she draws the kitten after that.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The kitten liked to watch her draw." }
     ],
     answerId: "b",
-    explanation: "Kavya is joking. The star-shaped prints were like the kitten's own \"art\" on her rangoli.",
+    explanation: "The kitten's star-shaped prints were like its own art on the rangoli. 'The kitten liked to watch her draw.' tempts because artists watch, but the joke is about its prints.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "hid from" }
     ],
     answerId: "a",
-    explanation: "To visit is to come and spend time somewhere. The kitten came to Kavya's house each evening.",
+    explanation: "To visit is to come and spend time somewhere. 'hid from' tempts because the kitten hid under the neem tree, but it came to the house every evening.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Dadi Was Right" }
     ],
     answerId: "d",
-    explanation: "A good title matches the main idea. The story is about Dadi's warning coming true.",
+    explanation: "The story is about Dadi's rain warning coming true. 'The Lost Cricket Ball' tempts because there is cricket practice, but nothing is lost.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "South" }
     ],
     answerId: "c",
-    explanation: "Look for the direction word in the sky description. The clouds were \"creeping in from the east.\"",
+    explanation: "The clouds were \"creeping in from the east.\" 'West' tempts because many storms come from the west, but the passage names the east.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "were part of a band" }
     ],
     answerId: "b",
-    explanation: "The writer compares the sound of rain to a drum. \"Drummed\" means the drops beat steadily on the ground.",
+    explanation: "The writer compares the rain's sound to a drum beating steadily. 'were part of a band' tempts if you take the drum literally, but it is only a comparison.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "He was not playing that day." }
     ],
     answerId: "a",
-    explanation: "Rohan stayed dry because of his umbrella. If he was the only dry one, the others must not have had umbrellas.",
+    explanation: "If Rohan, with his umbrella, was the only dry player, the others had none. 'He stood under a tree the whole time.' tempts because trees give shelter, but his umbrella kept him dry.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Frightened" }
     ],
     answerId: "c",
-    explanation: "The clue \"he grinned\" shows he was happy. Deciding to listen to Dadi more shows he was grateful.",
+    explanation: "\"He grinned\" and decided to listen to Dadi more, so he was grateful. 'Angry with Dadi' tempts because she made him carry an umbrella, but he ends up thanking her advice.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "An election for class monitor" }
     ],
     answerId: "a",
-    explanation: "The main idea runs from beginning to end: a problem (dusty books), the steps taken, and a happy result.",
+    explanation: "The passage moves from dusty books to steps taken to a happy result. 'Ms. Fernandes's favourite books' tempts because she leads the class, but the passage is about the class project.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Three" }
     ],
     answerId: "d",
-    explanation: "The passage names three piles: stories, science and poems. Counting the list helps confirm it.",
+    explanation: "The passage names three piles: stories, science and poems. 'Two' tempts if you miss one item in the list, but counting gives three.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Books that were lost forever" }
     ],
     answerId: "c",
-    explanation: "\"Once\" here means \"at an earlier time.\" Before the project, the books sat unused and gathering dust.",
+    explanation: "\"Once\" means at an earlier time; the books sat unused before. 'Books that were lost forever' tempts because forgotten sounds lost, but they were found and read.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ms. Fernandes suggested the project." }
     ],
     answerId: "b",
-    explanation: "Labels came \"Next,\" and \"Then\" the class voted. Order words act like steps on a ladder.",
+    explanation: "Labels came \"Next,\" and \"Then\" the class voted. 'Tenzin designed a borrowing card.' tempts because it is a later step, but it comes after the vote.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To report a lost cap" }
     ],
     answerId: "a",
-    explanation: "A notice's purpose is usually in its first lines. Students are \"invited to join\" and plant saplings.",
+    explanation: "Students are \"invited to join\" and plant saplings. 'To sell seeds and tools' tempts because seeds and tools are mentioned, but they are given free.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ms. Fernandes" }
     ],
     answerId: "c",
-    explanation: "The writer's name and role usually appear at the end of a notice. Here it is Anita Rao, Club Secretary.",
+    explanation: "The name and role at the end are Anita Rao, Club Secretary. 'Ms. Fernandes' tempts because she is a teacher in another passage, but she did not sign this notice.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "No, because the club is only for teachers." }
     ],
     answerId: "b",
-    explanation: "Check who the notice is for. It invites only Class 4 and Class 5 students, and bringing gloves does not change that.",
+    explanation: "The notice invites only Class 4 and Class 5 students. 'Yes, if she brings old gloves.' tempts because gloves are asked for, but bringing them does not change who may join.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "sparrow, built" }
     ],
     answerId: "a",
-    explanation: "Adjectives describe nouns. \"Tiny\" describes the sparrow and \"neat\" describes the nest.",
+    explanation: "Adjectives describe nouns: tiny describes the sparrow, neat the nest. 'sparrow, nest' tempts because they sit next to the describing words, but they are the nouns.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "watching" }
     ],
     answerId: "c",
-    explanation: "\"Yesterday\" signals the past, so we need the simple past tense: watched.",
+    explanation: "\"Yesterday\" signals the simple past: watched. 'watches' tempts because it is a correct form for one class, but it is present, not yesterday.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "but" }
     ],
     answerId: "a",
-    explanation: "Here \"or\" means \"if you don't.\" It shows what will happen if you don't follow the advice.",
+    explanation: "Here \"or\" means if you don't: take it, or you will get wet. 'and' tempts because it joins the two parts, but it would make getting wet part of the plan.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "kindness" }
     ],
     answerId: "d",
-    explanation: "The suffix \"-ness\" turns an adjective into a noun, as in kind to kindness and happy to happiness.",
+    explanation: "-ness turns an adjective into a noun: kindness. 'kindly' tempts because it is made from kind, but it describes how an action is done.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"May I borrow this book, please?\"" }
     ],
     answerId: "d",
-    explanation: "\"May I\" asks for permission, and \"please\" adds politeness. Together they make a respectful request.",
+    explanation: "\"May I\" asks permission and \"please\" adds politeness. '\"I am taking this book.\"' tempts because it is calm, but it tells the teacher instead of asking.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Where is my bag? \"asked Meena.\"" }
     ],
     answerId: "b",
-    explanation: "Quotation marks go around the exact spoken words. A question starts with a capital letter, and its question mark stays inside the quotation marks.",
+    explanation: "A question starts with a capital, and its question mark stays inside the quotation marks. '\"where is my bag\" asked Meena.' tempts with its quotation marks, but it lacks a capital and a question mark.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   }
 ];

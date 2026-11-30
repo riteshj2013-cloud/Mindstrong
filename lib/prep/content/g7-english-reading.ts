@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A school classroom" }
     ],
     answerId: "a",
-    explanation: "Ananya goes to the community garden behind the library.",
+    explanation: "Ananya goes to the community garden behind the library. 'A school classroom' tempts because Ananya is a student, but the passage takes place in the garden.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Bicycles damage plants" }
     ],
     answerId: "b",
-    explanation: "He is teaching patience \u2014 plants grow at their own pace.",
+    explanation: "He is teaching patience: plants grow at their own pace. 'Roots should be pulled quickly' tempts because hurry and root are both mentioned, but he warns against rushing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It rained at night" }
     ],
     answerId: "c",
-    explanation: "The closing feeling shows her value for urban green pockets.",
+    explanation: "Her closing feeling, that the city still has green worth protecting, shows she values green spaces. 'Sparrows hop' tempts because it is a green detail, but it says nothing about Ananya's feelings.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Orderly" }
     ],
     answerId: "d",
-    explanation: "Neat rows are tidy and carefully arranged.",
+    explanation: "Neat rows are tidy and carefully arranged. 'Hidden' tempts if you picture seedlings tucked into soil, but neat describes order, not concealment.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It begins to snow" }
     ],
     answerId: "a",
-    explanation: "After planting and watering, they share chai as the sun climbs.",
+    explanation: "After planting and watering, they share chai as the sun climbs, a break together. 'The library closed' tempts because the garden is behind a library, but nothing says it closed.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Missing libraries" }
     ],
     answerId: "b",
-    explanation: "The passage focuses on light pollution and its effects.",
+    explanation: "The passage focuses on upward light that wastes energy and harms wildlife. 'Lack of chai shops' tempts only because chai appears in another passage; it is not a problem here.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Plant only spinach" }
     ],
     answerId: "c",
-    explanation: "Shielding/tilting lamps toward the ground is the suggested change.",
+    explanation: "Volunteers suggest aiming outdoor lamps at the pavement, not the sky. 'Turn off all electricity forever' tempts as the extreme fix, but the passage stresses simple adjustments.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Residents saw more stars from rooftops" }
     ],
     answerId: "d",
-    explanation: "Residents reported seeing more stars once lights were adjusted.",
+    explanation: "Residents saw more stars once lights were adjusted. 'Birds disappeared' tempts because birds are mentioned, but the changes help birds rather than drive them away.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Full of storms" }
     ],
     answerId: "a",
-    explanation: "Bright city light made the night sky look faded.",
+    explanation: "Bright city light made the night sky look faded and pale. 'Cleaned with soap' tempts if washed is read literally, but the sky was not cleaned; its colour was drowned out.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Indifferent" }
     ],
     answerId: "b",
-    explanation: "The piece notes a problem but highlights simple, workable fixes.",
+    explanation: "The piece names a problem but stresses simple, workable fixes, so it is hopeful and practical. 'Angry and hopeless' tempts because harm to wildlife is described, but the fixes give hope.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It has no captain" }
     ],
     answerId: "c",
-    explanation: "The passage states the ferry leaves them closer to their nets.",
+    explanation: "The passage states the ferry leaves fishermen closer to their nets. 'It is faster than the bridge' tempts because speed is discussed, but the bridge is the faster crossing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It is faster" }
     ],
     answerId: "d",
-    explanation: "Children prefer the bridge because it is faster.",
+    explanation: "Children prefer the bridge because it is faster. 'It tells stories' tempts because stories are in the passage, but Captain Leela tells them on the ferry.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Confused" }
     ],
     answerId: "a",
-    explanation: "She never argues; she keeps the timetable and tells stories.",
+    explanation: "She never argues; she keeps the timetable and tells stories, so she is calm and accepting. 'Dismissive of children' tempts because children choose the bridge, but she does not mind.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A weather report" }
     ],
     answerId: "b",
-    explanation: "A ferry is not literally a conversation; the image is figurative.",
+    explanation: "A ferry is not literally a conversation, so the line is a metaphor. 'Literal measurement' tempts because a ferry is a real object, but the sentence describes it figuratively.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "That children dislike water" }
     ],
     answerId: "c",
-    explanation: "Bridge = line/speed; ferry = conversation \u2014 different relationships to travel.",
+    explanation: "The bridge stands for speed, the ferry for a slower, relational journey. 'That bridges are useless' tempts because the ferry is praised, but children rightly prefer the faster bridge.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Ananya values both work and quiet appreciation of nature" }
     ],
     answerId: "d",
-    explanation: "She works carefully and leaves with a quiet protective feeling.",
+    explanation: "She works carefully and leaves with a quiet, protective feeling. 'Ananya hates cities' tempts because she loves the garden, but she finds green worth protecting in the city.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Ferry captains" }
     ],
     answerId: "a",
-    explanation: "Volunteers map bright blocks and ask shops to adjust lamps.",
+    explanation: "Volunteers map the brightest blocks and ask shops to adjust lamps. 'Only astronomers abroad' tempts because stars are the goal, but local volunteers do the mapping.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Arguing daily" }
     ],
     answerId: "b",
-    explanation: "She keeps the timetable, polishes railings, and tells stories.",
+    explanation: "She keeps the timetable, polishes railings and tells stories. 'Arguing daily' tempts because the groups disagree, but the passage says she never argues.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A maths problem" }
     ],
     answerId: "c",
-    explanation: "Sparrows hopping among bean poles enrich the garden atmosphere.",
+    explanation: "Sparrows hopping among bean poles add a lively natural detail. 'A warning about danger' tempts because birds can signal danger, but nothing threatens the garden.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Shielded lamps \u2192 more visible stars" }
     ],
     answerId: "d",
-    explanation: "Adjusting lamps reduces upward glare so stars become visible again.",
+    explanation: "Shielded lamps reduce upward glare, so more stars become visible. 'More stars → more light pollution' tempts because both are linked, but it reverses the real cause and effect.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Under the garden" }
     ],
     answerId: "a",
-    explanation: "A new bridge stood nearby while the ferry still crossed at dawn.",
+    explanation: "A new bridge stood nearby while the ferry still crossed at dawn. 'On the ferry deck' tempts because both are crossings, but a bridge cannot stand on a boat.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Sparrows" }
     ],
     answerId: "b",
-    explanation: "She planted tomato seedlings in neat rows.",
+    explanation: "She planted tomato seedlings in neat rows. 'Only spinach' tempts because spinach is in the garden, but Mr. Fernandes waters it; Ananya plants tomatoes.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Stopping rain" }
     ],
     answerId: "c",
-    explanation: "It figuratively means people can see the night sky again.",
+    explanation: "It figuratively means people can see the starry night sky again. 'Building glass windows' tempts if read literally, but no windows are built.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Different journeys can serve different needs" }
     ],
     answerId: "d",
-    explanation: "Fishermen and children choose differently; both needs coexist.",
+    explanation: "Fishermen and children choose differently, and both needs are met. 'Speed is the only value' tempts because children want speed, but the fishermen value the ferry.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Bored" }
     ],
     answerId: "a",
-    explanation: "Muddy shoes and a quiet protective feeling create a calm, hopeful mood.",
+    explanation: "Muddy shoes and a quiet, protective feeling create a calm, hopeful mood. 'Bored' tempts because the scene is quiet, but quiet here is peaceful, not dull.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Chase sparrows" }
     ],
     answerId: "b",
-    explanation: "He waters spinach and remarks on patience.",
+    explanation: "He waters the spinach and remarks on patience. 'Chase sparrows' tempts because sparrows are in the garden, but he leaves them hopping freely.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Bean poles" }
     ],
     answerId: "c",
-    explanation: "The soil was dark and soft after the night\u2019s rain.",
+    explanation: "The soil was dark and soft after the night’s rain. 'Bean poles' tempts because they stand in the soil, but they do not soften it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Shine upward uselessly" }
     ],
     answerId: "d",
-    explanation: "Upward-shining streetlights waste electricity.",
+    explanation: "Upward-shining lamps waste electricity on the sky. 'Are shielded toward the ground' tempts because it mentions lamps, but shielding is the fix, not the waste.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Eat steel" }
     ],
     answerId: "a",
-    explanation: "Upward light confuses birds that navigate by night cues.",
+    explanation: "Upward light confuses birds that navigate by night cues. 'Avoid all cities forever by law' tempts because birds are protected, but the passage describes confusion, not laws.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Mapping is impossible" }
     ],
     answerId: "b",
-    explanation: "Simple lamp adjustments multiplied across a neighbourhood help.",
+    explanation: "Simple lamp adjustments across a neighbourhood make a difference. 'Only new laws abroad work' tempts because big change sounds legal, but the passage stresses local fixes.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A muddy garden" }
     ],
     answerId: "c",
-    explanation: "Compared with the ferry\u2019s \u201cconversation,\u201d a line implies straight efficiency.",
+    explanation: "Set against the ferry’s “conversation”, a line suggests a direct, efficient path. 'A fishing net' tempts because nets are made of lines, but the image is about straightness.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "At dawn" }
     ],
     answerId: "d",
-    explanation: "The old ferry still crossed the river at dawn.",
+    explanation: "The old ferry still crossed the river at dawn. 'Only at midnight' tempts because the other passage is about night skies, but the ferry runs at dawn.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "She removed the timetable" }
     ],
     answerId: "a",
-    explanation: "Polishing railings shows steady care.",
+    explanation: "Polishing the railings shows steady care for the boat. 'She removed the timetable' tempts because the timetable is mentioned, but she keeps it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Submarine" }
     ],
     answerId: "b",
-    explanation: "She wheeled her bicycle to the garden.",
+    explanation: "She wheeled her bicycle to the garden. 'Ferry' tempts because a ferry is in another passage, but Ananya arrives by bicycle.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ferry passengers only" }
     ],
     answerId: "c",
-    explanation: "It asks shops to tilt lamps and notes neighbourhood habits.",
+    explanation: "It asks shops to tilt lamps and notes neighbourhood habits. 'People without electricity' tempts because energy is discussed, but they have no lamps to adjust.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Plants teach patience" }
     ],
     answerId: "d",
-    explanation: "\u201cPlants teach patience\u201d is a spoken judgment, not a measurable fact.",
+    explanation: "\"Plants teach patience\" is a judgment, not a checkable fact. 'It rained at night' tempts because it is said in passing, but it is a fact the scene confirms.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Turning lights brighter" }
     ],
     answerId: "a",
-    explanation: "Many small actions together create a large effect.",
+    explanation: "Many people repeating small good habits add up to a large effect. 'Doing maths homework' tempts because multiplied is a maths word, but here it is figurative.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The river disappeared" }
     ],
     answerId: "b",
-    explanation: "Though a bridge stood nearby, the ferry still crossed at dawn.",
+    explanation: "Though a bridge stood nearby, the ferry still crossed at dawn. 'Children fear bridges' tempts because children appear, but they prefer the bridge.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A bus ticket" }
     ],
     answerId: "c",
-    explanation: "They share chai from a steel flask \u2014 a concrete scene detail.",
+    explanation: "Sharing chai from a steel flask is a realistic detail of their break. 'A safety warning' tempts because steel sounds sturdy, but the flask warns of nothing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Reclaiming the Night Sky" }
     ],
     answerId: "d",
-    explanation: "The focus is reducing light pollution to see stars again.",
+    explanation: "The focus is cutting light pollution so stars can be seen again. 'How to Build a Bridge' tempts because bridges appear in another passage, but this one is about lights.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Star maps only" }
     ],
     answerId: "a",
-    explanation: "She told stories about the river\u2019s moods.",
+    explanation: "She told stories about the river’s moods. 'Star maps only' tempts because stars appear in the light passage, but the captain's stories are about the river.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Sharing chai" }
     ],
     answerId: "b",
-    explanation: "Leaving with muddy shoes closes the scene.",
+    explanation: "Leaving with muddy shoes closes the scene. 'Sharing chai' tempts because it comes late, but she leaves after the chai.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Mapping takes centuries" }
     ],
     answerId: "c",
-    explanation: "Within weeks, more stars were visible after adjustments.",
+    explanation: "Residents saw more stars within weeks of the adjustments. 'Mapping takes centuries' tempts because mapping is part of the work, but the passage shows quick results, not slow ones.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Show how different crossings serve different human needs" }
     ],
     answerId: "d",
-    explanation: "The piece contrasts bridge and ferry without declaring one worthless.",
+    explanation: "The piece contrasts bridge and ferry without calling either worthless. 'Ban ferries' tempts because the new bridge is faster, but the passage shows the ferry still serving fishermen.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Library books" }
     ],
     answerId: "a",
-    explanation: "It means remaining green spaces worth protecting.",
+    explanation: "\"Pockets of green\" are the small natural spaces left in the city. 'Money in a wallet' tempts because pockets hold money and money can be called green, but here the phrase means gardens.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Closing the night sky" }
     ],
     answerId: "b",
-    explanation: "Volunteers engage local shops \u2014 grassroots action.",
+    explanation: "Volunteers working with local shops is community action. 'Ignoring the problem' tempts only if you miss who acts, but asking shops to shield lamps tackles the problem directly.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Rain vs chai" }
     ],
     answerId: "c",
-    explanation: "The passage turns on two ways of crossing the river.",
+    explanation: "The passage turns on two ways of crossing the river. 'Stars vs sparrows' tempts because both appear in this unit, but they belong to the other passages.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ananya and a neighbour tend a city garden and value patient green spaces" }
     ],
     answerId: "d",
-    explanation: "Summary must cover garden work and the protective feeling.",
+    explanation: "A summary must cover the garden work and the protective feeling. 'Volunteers map streetlights' tempts because it is a true event in the unit, but it belongs to the light-pollution passage.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

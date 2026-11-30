@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Mrs Rao’s house" }
     ],
     answerId: "a",
-    explanation: "The first sentence says they visit the neighbourhood library every Sunday.",
+    explanation: "The first sentence says they visit the neighbourhood library every Sunday. 'Mrs Rao’s house' tempts because Mrs Rao appears in the passage, but she is the librarian they meet there.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Poetry only" }
     ],
     answerId: "b",
-    explanation: "The passage says Kabir chooses science magazines.",
+    explanation: "The passage says Kabir chooses science magazines. 'Folk tales' tempts because folk tales are mentioned, but that is Meera's kind of reading, not Kabir's.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "An Indian author" }
     ],
     answerId: "c",
-    explanation: "Mrs Rao, the librarian, showed them the new shelf.",
+    explanation: "Mrs Rao, the librarian, showed them the new shelf. 'An Indian author' tempts because the shelf holds books by Indian authors, but authors did not show it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A girl who plants trees by a dry river" }
     ],
     answerId: "d",
-    explanation: "Meera borrowed a story about a girl who plants trees along a dry river.",
+    explanation: "Meera borrowed a story about a girl who plants trees along a dry river. 'Mangroves in storms' tempts because trees are involved, but that is Kabir's science article.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "are folk tales" }
     ],
     answerId: "a",
-    explanation: "The article said mangroves protect the coast during storms.",
+    explanation: "The article said mangroves protect the coast during storms. 'harm the coast' tempts if you link storms with damage, but the mangroves are what stop the damage.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Never" }
     ],
     answerId: "b",
-    explanation: "They promised to return the books in ten days.",
+    explanation: "They promised to return the books in ten days. 'In two days' tempts because the numbers sound alike when skimmed, but the passage says ten.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Mr Das" }
     ],
     answerId: "c",
-    explanation: "She buys from Uncle Raju’s stall.",
+    explanation: "She buys from Uncle Raju’s stall. 'Mr Das' tempts because he appears in the next passage, but he is the science teacher, not a vendor.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He weighs carefully and never rushes" }
     ],
     answerId: "d",
-    explanation: "He weighs tomatoes carefully and never rushes.",
+    explanation: "He weighs tomatoes carefully and never rushes. 'He sells only fruit' tempts because a stall could sell fruit, but he sells vegetables and coriander.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "None" }
     ],
     answerId: "a",
-    explanation: "She asked for a bunch of coriander.",
+    explanation: "She asked for a bunch of coriander. 'Two kilos' tempts because vegetables are weighed in kilos, but herbs like coriander come in bunches.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The school club" }
     ],
     answerId: "b",
-    explanation: "Uncle Raju said it was fresh from his brother’s farm.",
+    explanation: "Uncle Raju said it was fresh from his brother’s farm. 'A factory' tempts because shops sell factory goods, but fresh coriander comes from a farm.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "₹9" }
     ],
     answerId: "c",
-    explanation: "Amma paid ₹90.",
+    explanation: "Amma paid ₹90. '₹9' tempts because it uses the same digit, but the passage gives ninety rupees.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Honest traders make shopping a pleasure" }
     ],
     answerId: "d",
-    explanation: "She said honest traders make shopping a pleasure.",
+    explanation: "She said honest traders make shopping a pleasure. 'Coriander is expensive' tempts because she paid money, but she praises the trader, not the price.",
     hints: ["Read the closing sentence of the passage, on the walk home.", "Find what Amma says about honest traders."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "On Sunday only" }
     ],
     answerId: "a",
-    explanation: "The club met after lunch.",
+    explanation: "The club met after lunch. 'On Sunday only' tempts because the library visit was on Sunday, but the club met at school after lunch.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Makes plastic" }
     ],
     answerId: "b",
-    explanation: "Ananya said recycling paper saves trees.",
+    explanation: "Ananya said recycling paper saves trees. 'Blocks drains' tempts because drains are mentioned, but Rohan spoke about drains and plastic.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "buys tomatoes" }
     ],
     answerId: "c",
-    explanation: "Rohan said sorting plastic keeps drains cleaner.",
+    explanation: "Rohan said sorting plastic from kitchen waste keeps drains cleaner. 'grows mangroves' tempts because mangroves appear in another passage, but Rohan talks about drains.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "One idea for the annual fair" }
     ],
     answerId: "d",
-    explanation: "He asked each member to bring one idea for the annual fair.",
+    explanation: "He asked each member to bring one idea for the annual fair. 'Lunch boxes' tempts because the club met after lunch, but he asked for ideas.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Indoor cricket" }
     ],
     answerId: "a",
-    explanation: "Ananya suggested a stall that shows how to make seed balls.",
+    explanation: "Ananya suggested a stall showing how to make seed balls. 'Composting only' tempts because composting is also a fair idea, but it was Rohan's, not Ananya's.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He cancelled the fair" }
     ],
     answerId: "b",
-    explanation: "He said both ideas could share one corner of the hall.",
+    explanation: "He said both ideas could share one corner of the hall. 'He chose only Rohan’s idea' tempts if you expect one winner, but he kept both ideas.",
     hints: ["Read the last sentence of the passage, about the annual fair.", "Everyone clapped when Mr Das decided about the two stalls — what did he say?"]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It has no coach" }
     ],
     answerId: "c",
-    explanation: "The ground turns muddy during the monsoon.",
+    explanation: "The ground turns muddy during the monsoon. 'It becomes too dry' tempts because grounds can crack in summer, but monsoon rain makes it muddy.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To the indoor hall" }
     ],
     answerId: "d",
-    explanation: "Practice moves to the indoor hall.",
+    explanation: "Practice moves to the indoor hall. 'To the library' tempts because a library appears in another passage, but the coach uses the indoor hall.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Mr Das cancelled science club" }
     ],
     answerId: "a",
-    explanation: "Lightning flashed and practice was cut short.",
+    explanation: "Lightning flashed and practice was cut short. 'They played until dusk outdoors' tempts because that happens in the passage, but it was Wednesday, not Tuesday.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She sorted plastic" }
     ],
     answerId: "b",
-    explanation: "She used the time to mend her bat grip.",
+    explanation: "She used the time to mend her bat grip. 'She slept' tempts because rainy evenings feel sleepy, but she used the time to fix her bat.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Mud is good for batting" }
     ],
     answerId: "c",
-    explanation: "She said patience is part of becoming a better player.",
+    explanation: "She said patience is part of becoming a better player. 'Speed matters most' tempts because cricket rewards speed, but the rain taught her to wait.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Practised fielding until dusk" }
     ],
     answerId: "d",
-    explanation: "With the sun back, they practised fielding until dusk.",
+    explanation: "With the sun back, they practised fielding until dusk. 'Stayed home' tempts after Tuesday's storm, but Wednesday was sunny.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "vendor" }
     ],
     answerId: "a",
-    explanation: "The opening calls Meera his sister.",
+    explanation: "The opening calls Meera his sister. 'librarian' tempts because they go to the library together, but Mrs Rao is the librarian.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "scientists only" }
     ],
     answerId: "b",
-    explanation: "Mrs Rao showed a shelf of books by Indian authors.",
+    explanation: "Mrs Rao showed a shelf of books by Indian authors. 'only foreign authors' tempts if you think new shelves bring imported books, but the passage says Indian authors.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Absent" }
     ],
     answerId: "c",
-    explanation: "She showed them a new shelf — a helpful action.",
+    explanation: "She showed them a new shelf, a helpful action. 'Unhelpful' tempts if you misread her role, but she points them to books they like.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "coastal protection" }
     ],
     answerId: "d",
-    explanation: "Mangroves protecting the coast is about coastal protection.",
+    explanation: "An article on mangroves protecting the coast is about coastal protection. 'market prices' tempts because the next passage is set in a market, but Kabir's article is about mangroves.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "to mend a bat" }
     ],
     answerId: "a",
-    explanation: "They visit the library and borrow/find reading material.",
+    explanation: "They go to the library to find and borrow books. 'to plant mangroves' tempts because Kabir reads about mangroves, but the visit is for reading, not planting.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "They will return books in ten days" }
     ],
     answerId: "b",
-    explanation: "No cricket bat is mentioned for Kabir.",
+    explanation: "No cricket bat is mentioned for Kabir. 'Meera likes folk tales' tempts if you misremember who reads what, but the passage does say Meera enjoys folk tales.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "only in the monsoon" }
     ],
     answerId: "c",
-    explanation: "She buys from the same stall each week.",
+    explanation: "She buys from the same stall each week. 'only in the monsoon' tempts because the monsoon comes up in a later passage, but her shopping is weekly.",
     hints: ["Read the first sentence of the passage for how often Amma visits.", "Look at the time phrase right after \"from the same stall\"."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Two kilos of tomatoes" }
     ],
     answerId: "d",
-    explanation: "She asked for two kilos of tomatoes and a bunch of coriander.",
+    explanation: "She asked for two kilos of tomatoes and a bunch of coriander. 'Seed balls' tempts because they appear in the fair passage, but they are not sold at the stall.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "silent always" }
     ],
     answerId: "a",
-    explanation: "Smiling while talking about fresh coriander suggests friendliness.",
+    explanation: "Smiling while talking about fresh coriander suggests friendliness. 'silent always' tempts because he works carefully, but he chats with Amma.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "£" }
     ],
     answerId: "b",
-    explanation: "Amma paid ₹90.",
+    explanation: "Amma paid ₹90, the rupee symbol. '$' tempts because it is the most familiar money sign worldwide, but Indian prices use ₹.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Mr Das" }
     ],
     answerId: "c",
-    explanation: "She told her son on the walk home.",
+    explanation: "She spoke to her son on the walk home. 'Uncle Raju' tempts because he is in the same passage, but he stays at his stall.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "honesty in trade" }
     ],
     answerId: "d",
-    explanation: "Honest traders make shopping a pleasure.",
+    explanation: "Amma says honest traders make shopping a pleasure. 'high prices' tempts because she pays money, but the passage praises honesty, not cost.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Uncle Raju" }
     ],
     answerId: "a",
-    explanation: "Ananya explained that point.",
+    explanation: "Ananya explained that recycling paper saves trees. 'Rohan' tempts because he speaks just after her, but his point was about plastic and drains.",
     hints: ["Find the sentence about recycling paper in the passage.", "Two students speak in that sentence; check who spoke first, before \"Rohan added\"."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "mangroves" }
     ],
     answerId: "b",
-    explanation: "Rohan wanted a demo on composting.",
+    explanation: "Rohan wanted a demo on composting. 'seed balls' tempts because it is the other fair idea, but that was Ananya's.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "librarian" }
     ],
     answerId: "c",
-    explanation: "The passage calls him their teacher.",
+    explanation: "The passage calls Mr Das their teacher. 'coach' tempts because a coach appears in the cricket passage, but Mr Das runs the science club.",
     hints: ["Find how Mr Das is introduced in the passage.", "Look at the words just before \"Mr Das\": \"Their ___\"."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Everyone clapped" }
     ],
     answerId: "d",
-    explanation: "Everyone clapped.",
+    explanation: "Everyone clapped. 'They left silently' tempts if you expect disappointment at sharing a corner, but the group was pleased.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "library fines" }
     ],
     answerId: "a",
-    explanation: "Seed balls and composting are environment-care ideas.",
+    explanation: "Seed balls and composting both care for the environment. 'sports scores' tempts because a sports passage follows, but the fair ideas are about nature.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The club met before breakfast" }
     ],
     answerId: "b",
-    explanation: "Mr Das said both ideas could share one corner.",
+    explanation: "Mr Das said both ideas could share one corner. 'Only Ananya may present' tempts because her idea came first, but both ideas were accepted.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "tomatoes are cheap" }
     ],
     answerId: "c",
-    explanation: "On rainy evenings practice moves indoors.",
+    explanation: "On rainy evenings practice moves indoors. 'it is sunny' tempts because the venue changes with weather, but sun brings them back outside.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Lightning flashed" }
     ],
     answerId: "d",
-    explanation: "Lightning led to cutting practice short.",
+    explanation: "Lightning led to practice being cut short. 'Priya was late' tempts because a late player can delay practice, but the passage blames the lightning.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A mangrove fact" }
     ],
     answerId: "a",
-    explanation: "Priya told her friend that idea.",
+    explanation: "Priya told her friend that idea, so it is her belief. 'Mrs Rao’s library rule' tempts because rules sound like advice, but Mrs Rao is in another passage.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "recycling paper" }
     ],
     answerId: "b",
-    explanation: "They practised fielding until dusk.",
+    explanation: "They practised fielding until dusk. 'batting only for one minute' tempts because batting is part of cricket, but Wednesday was for fielding.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a librarian" }
     ],
     answerId: "c",
-    explanation: "She mends her grip and values patience — improving through setbacks.",
+    explanation: "She mends her grip and values patience, improving through setbacks. 'giving up cricket' tempts after the cancelled practice, but she keeps working at her game.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Rain, Practice and Patience" }
     ],
     answerId: "d",
-    explanation: "The focus is rainy practice, patience and returning to the ground.",
+    explanation: "The focus is rainy practice, patience and returning to the ground. 'Library Sundays' tempts because it names an earlier passage, but it does not fit this one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The House Captains" }
     ],
     answerId: "a",
-    explanation: "A notice ends with the issuer's name and designation \u2014 here Kabir Sen, Cultural Secretary.",
+    explanation: "A notice ends with the issuer's name and designation: Kabir Sen, Cultural Secretary. 'The House Captains' tempts because names go to them, but they only collect entries.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Kabir Sen's favourite play" }
     ],
     answerId: "c",
-    explanation: "Notices must answer what, when and where so readers can act.",
+    explanation: "Notices must say what, when and where so readers can act. 'The school's founding year' tempts because it is a fact about the school, but it does not help anyone take part.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "None of A\u2013C \u2014 each gives a usable rule or fact for participants" }
     ],
     answerId: "d",
-    explanation: "Time/place, deadline and safety rule are all actionable; none is pure decoration.",
+    explanation: "The time and place, the deadline and the safety rule are all actionable; none is pure decoration. '\"Props, if any, should be simple and safe.\"' tempts because it sounds optional, but it is a rule participants must follow.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It is vague on purpose" }
     ],
     answerId: "a",
-    explanation: "A strong subject names the purpose (extend return date) and the topic (Class 8 project books).",
+    explanation: "A strong subject names the purpose, extending the return date, and the topic, Class 8 project books. 'It lists every book title' tempts because it is detailed, but subject lines should be brief.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Yours sincerely\" is used only with \"Dear Sir/Madam\"" }
     ],
     answerId: "b",
-    explanation: "A named salutation pairs with \"Yours sincerely\"; \"Dear Sir/Madam\" pairs with \"Yours faithfully.\"",
+    explanation: "A named salutation pairs with \"Yours sincerely\". '\"Yours sincerely\" is used only with \"Dear Sir/Madam\"' tempts because both are formal, but Sir/Madam pairs with faithfully.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To close the library" }
     ],
     answerId: "c",
-    explanation: "The opening paragraph states she is requesting a one-week extension.",
+    explanation: "The opening paragraph requests a one-week extension. 'To close the library' tempts because the librarian is addressed, but Nisha only wants more time with the books.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Polite, specific and purposeful" }
     ],
     answerId: "d",
-    explanation: "She explains the need, offers a return date and thanks the librarian in advance \u2014 polite and clear.",
+    explanation: "She explains the need, offers a return date and thanks the librarian in advance. 'Rude and demanding' tempts because she makes a request, but her wording is polite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Only after the signature" }
     ],
     answerId: "a",
-    explanation: "In a formal letter the sender's address comes first, followed by the date.",
+    explanation: "In a formal letter the sender's address comes first, followed by the date. 'Only after the signature' tempts because the name comes at the end, but the address goes at the top.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Faithfully is only for emails" }
     ],
     answerId: "b",
-    explanation: "Unnamed salutations take \"Yours faithfully.\"",
+    explanation: "Unnamed salutations like Sir/Madam take \"Yours faithfully\". 'Faithfully is only for emails' tempts because emails use closings too, but faithfully belongs to formal letters.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To advertise a scooter brand" }
     ],
     answerId: "c",
-    explanation: "The subject and body focus on the faded crossing and a request for coverage and safety measures.",
+    explanation: "The subject and body focus on the faded crossing and a request for safety measures. 'To advertise a scooter brand' tempts because traffic is involved, but nothing is advertised.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Subject line before the salutation" }
     ],
     answerId: "d",
-    explanation: "Formal letters include a subject after the receiver's details and before \"Dear\u2026\"",
+    explanation: "Formal letters place the subject after the receiver's details and before \"Dear…\". 'Subject line after \"Yours faithfully\"' tempts because it is a formal element, but it belongs before the body.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "By Meera Joseph, Class 8" }
     ],
     answerId: "a",
-    explanation: "The heading/title is the bold line that names the piece; the byline names the writer.",
+    explanation: "The heading is the bold line naming the piece; the byline names the writer. 'By Meera Joseph, Class 8' tempts because it sits near the top, but it is the byline.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "agenda" }
     ],
     answerId: "b",
-    explanation: "A byline identifies the author of an article.",
+    explanation: "A byline identifies the author of an article. 'salutation' tempts because it is an opening line, but salutations greet a reader in letters.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Cricket was banned nationwide" }
     ],
     answerId: "c",
-    explanation: "Diggers turned the pitch into a construction site, so break-time play was lost.",
+    explanation: "Diggers turned the pitch into a construction site, so break-time play was lost. 'Cricket was banned nationwide' tempts because cricket stopped, but only this school's pitch was lost.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A temporary games zone on the front lawn with soft balls only" }
     ],
     answerId: "d",
-    explanation: "The article reports a temporary games zone on the front lawn until the block opens.",
+    explanation: "The article reports a temporary games zone on the front lawn until the block opens. 'Stop all construction' tempts because building caused the problem, but the Council works around it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"The diggers came.\"" }
     ],
     answerId: "a",
-    explanation: "The closing line crystallises the opinion: building work and play can coexist with small compromises.",
+    explanation: "The closing line gives the opinion: building and play can coexist. '\"In three days the pitch became a trench…\"' tempts because it is vivid, but it reports facts, not a view.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A poem with no dates" }
     ],
     answerId: "b",
-    explanation: "Notices are the standard public format for school events and deadlines.",
+    explanation: "Notices are the standard public format for school events and deadlines. 'A personal text to one friend only' tempts because it is quick, but it reaches only one person.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Bank cheque" }
     ],
     answerId: "c",
-    explanation: "Magazine pieces use article format: heading, byline, engaging body and close.",
+    explanation: "Magazine pieces use article format: heading, byline, engaging body and close. 'Formal letter to an editor of a city paper only' tempts because it shares opinions, but it is not a magazine piece.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The Editor of The City Herald" }
     ],
     answerId: "d",
-    explanation: "The receiver's address and salutation target the newspaper editor.",
+    explanation: "The receiver's address and salutation target the newspaper editor. 'Aarav's classmates only' tempts because the crossing affects them, but the letter is addressed to the editor.",
     hints: ["A formal letter has the receiver's address block below the sender's address and date.", "Read the three lines after \"10 November 2026\" in the formal letter."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "using a subject line" }
     ],
     answerId: "a",
-    explanation: "Formal letters need formal greeting and closing; casual chat language mismatches the genre.",
+    explanation: "Formal letters need a formal greeting and close; chat language mismatches the genre. 'using a subject line' tempts because it is a format choice, but subject lines are correct in formal letters.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Permission needed: AV room, 12 Nov, 2\u20133 p.m.\"" }
     ],
     answerId: "b",
-    explanation: "\"Hello\" gives no purpose; the others name the request clearly.",
+    explanation: "\"Hello\" gives no purpose; the others name the request clearly. '\"Permission needed: AV room, 12 Nov, 2–3 p.m.\"' tempts because it is short and abbreviated, but it still states the purpose.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "inside the signature only" }
     ],
     answerId: "c",
-    explanation: "Standard notice layout places NOTICE prominently under the issuing body's name.",
+    explanation: "Standard layout places NOTICE prominently near the top, under the issuing body's name. 'only in the last sentence' tempts because the signature is at the end, but the heading comes first.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The city stadium" }
     ],
     answerId: "a",
-    explanation: "The notice states the Activity Hall as the venue.",
+    explanation: "The notice gives the Activity Hall as the venue. 'Room 12 only' tempts because Room 12 is the venue in another announcement, but not this notice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Unlimited" }
     ],
     answerId: "b",
-    explanation: "\"Each House may send up to eight participants.\"",
+    explanation: "The notice says, \"Each House may send up to eight participants.\" 'Unlimited' tempts because the auditions are open to all, but each House has a limit.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Only a cricket bat" }
     ],
     answerId: "c",
-    explanation: "The notice asks for a short prepared piece of one to two minutes.",
+    explanation: "The notice asks for a short prepared piece of one to two minutes. 'Expensive stage lights' tempts because it is a stage event, but props must be simple and safe.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "an official, formal tone" }
     ],
     answerId: "d",
-    explanation: "\"Hereby\" and passive \"are informed\" are markers of formal notice language.",
+    explanation: "\"Hereby\" and the passive \"are informed\" mark formal notice language. 'a threat' tempts because the wording sounds stern, but it simply gives official information.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The whole school on a notice board" }
     ],
     answerId: "a",
-    explanation: "The To-field and salutation address Ms. Iyer at the library.",
+    explanation: "The To-field and salutation address Ms. Iyer at the library. 'The editor of a newspaper' tempts because the unit has a letter to an editor, but that is Aarav's letter.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "8 November" }
     ],
     answerId: "b",
-    explanation: "She says all titles will be returned by 22 November.",
+    explanation: "She says all titles will be returned by 22 November. '20 November' tempts because it appears in the email, but that is the Science Fair date.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Dear Ms. Iyer,\"" }
     ],
     answerId: "c",
-    explanation: "Explaining the Science Fair purpose gives the librarian a concrete reason to grant the extension.",
+    explanation: "Explaining the Science Fair display gives the librarian a concrete reason for the extension. '\"Dear Ms. Iyer,\"' tempts because it opens politely, but a greeting gives no detail.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Concern over unsafe crossing near Green Park School" }
     ],
     answerId: "d",
-    explanation: "The subject line states concern over the unsafe crossing near Green Park School.",
+    explanation: "The subject line states concern over the unsafe crossing near Green Park School. 'Street play auditions' tempts because the unit's notice covers them, but this letter is about traffic safety.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Hire him as editor immediately" }
     ],
     answerId: "a",
-    explanation: "He asks for a report and for pressure on traffic authorities to repaint and marshal the crossing.",
+    explanation: "He asks for a report and for pressure on authorities to repaint and marshal the crossing. 'Ban all scooters in India' tempts because a scooter was involved, but he wants safety, not a ban.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "No date on the letter" }
     ],
     answerId: "b",
-    explanation: "A concrete incident gives editors and authorities something factual to investigate.",
+    explanation: "A concrete incident gives editors and authorities something factual to investigate. 'Vague anger without examples' tempts because anger shows feeling, but it does not persuade.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Salutation → Sender's address → Date at the end only" }
     ],
     answerId: "c",
-    explanation: "Standard formal-letter order runs from sender details through subject and body to closing and signature.",
+    explanation: "Standard order runs from sender's address and date, through receiver, subject and body, to closing and signature. 'Salutation → Sender's address → Date at the end only' tempts because it has the parts, but the order is wrong.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Behind the canteen" }
     ],
     answerId: "d",
-    explanation: "The opening says the ground behind the canteen rang with cricket scores.",
+    explanation: "The opening says the ground behind the canteen rang with cricket scores. 'On the roof' tempts because some schools have rooftop play areas, but the article names the canteen.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Exams were cancelled" }
     ],
     answerId: "a",
-    explanation: "With the pitch gone, break crowds move into corridors, blocking the way.",
+    explanation: "With the pitch gone, students crowd the corridors at break, blocking the way. 'The lawn is too large' tempts because the lawn is mentioned, but it is the later solution.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a notice heading" }
     ],
     answerId: "c",
-    explanation: "It wraps the article with a clear, memorable stance.",
+    explanation: "It wraps up the article with a clear, memorable stance. 'a complimentary close like \"Yours sincerely\"' tempts because it is the last line, but articles do not use letter closings.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "argue a newspaper editorial" }
     ],
     answerId: "a",
-    explanation: "The email asks for an extension, explains why, and proposes a return date.",
+    explanation: "The email asks for an extension, explains why and proposes a return date. 'announce auditions to the whole school' tempts because the unit's notice does that, but this email has one reader.",
     hints: ["Is the email mainly entertaining, announcing, editorialising, or requesting?"]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Sup, editor?\"" }
     ],
     answerId: "b",
-    explanation: "Formal complaint letters use measured openings such as \"I wish to draw your attention to\u2026\"",
+    explanation: "Formal complaint letters use measured openings like \"I wish to draw your attention to…\". '\"Guess what happened!!!\"' tempts because it hooks the reader, but it is far too casual.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Replace all facts with opinions" }
     ],
     answerId: "c",
-    explanation: "Dates and issuer details are core notice elements readers rely on.",
+    explanation: "Dates and issuer details are core notice elements readers rely on. 'Remove the heading NOTICE' tempts as a tidy-up, but the heading is also essential.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Yours sincerely" }
     ],
     answerId: "d",
-    explanation: "Named formal readers take \"Yours sincerely.\"",
+    explanation: "Named formal readers take \"Yours sincerely\". 'Yours faithfully' tempts because it is also a formal closing, but it pairs with Sir/Madam.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A blank attendance sheet" }
     ],
     answerId: "a",
-    explanation: "Articles commonly name the writer in a byline; notices use name and designation at the end instead.",
+    explanation: "Articles name the writer in a byline; notices give name and designation at the end. 'A standard school notice' tempts because notices name their writer too, but not in a byline.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Receiver's address again" }
     ],
     answerId: "c",
-    explanation: "The complimentary close comes before the typed or written name.",
+    explanation: "The complimentary close comes before the written name. 'Signature, then \"Yours faithfully,\" then subject' tempts because it has the right parts, but the order is reversed.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a formal letter format than an article format" }
     ],
     answerId: "d",
-    explanation: "Salutation and \"Yours faithfully\" belong to letters; articles use heading, byline and a journalistic close instead.",
+    explanation: "A salutation and \"Yours faithfully\" belong to letters; articles use a heading and byline. 'a perfect magazine article' tempts because the classmate called it one, but it lacks both features.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

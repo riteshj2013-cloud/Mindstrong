@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "of" }
     ],
     answerId: "b",
-    explanation: "Curiosity names an idea \u2014 a noun.",
+    explanation: "\"Curiosity\" names an idea, so it is a noun. 'surprised' tempts because it is a key word in the sentence, but it is the verb.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "They" }
     ],
     answerId: "d",
-    explanation: "Subject pronoun They is needed.",
+    explanation: "The subject position needs They. 'Them' tempts because it refers to the same people, but it is an object pronoun.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "softness" }
     ],
     answerId: "a",
-    explanation: "Softly tells how he spoke.",
+    explanation: "\"Softly\" tells how he spoke, so it is the adverb. 'soft' tempts because it carries the meaning, but it is an adjective.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "under" }
     ],
     answerId: "d",
-    explanation: "Under shows position.",
+    explanation: "\"Under\" shows the cat's position relative to the table. 'table' tempts because it is part of the phrase, but it is the noun the preposition links to.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\u201cAre you ready,\u201d asked Kabir?" }
     ],
     answerId: "a",
-    explanation: "Question mark stays inside the quote; attribution follows.",
+    explanation: "The question mark stays inside the quotation marks, and the speaker tag follows. '“Are you ready” asked Kabir?' tempts because it has a question mark, but it is outside the quote.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "most light" }
     ],
     answerId: "a",
-    explanation: "Lighter is the correct comparative; avoid double comparative.",
+    explanation: "\"Lighter\" is the comparative of light. 'more lighter' tempts because 'more' also compares, but using both makes a double comparative.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Play!" }
     ],
     answerId: "b",
-    explanation: "It has a dependent clause (Although\u2026) plus a main clause.",
+    explanation: "It has a dependent clause (Although…) plus a main clause, so it is complex. 'Rained and played.' tempts because it has two verbs, but it has no subject.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Mayas\u2019" }
     ],
     answerId: "c",
-    explanation: "Singular possessive adds \u2019s.",
+    explanation: "A singular possessive adds ’s: Maya’s book. 'Mayas’' tempts because it has an apostrophe, but that form is for plural owners.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Clean the window!" }
     ],
     answerId: "c",
-    explanation: "Was cleaned focuses on the receiver of the action.",
+    explanation: "\"Was cleaned\" focuses on the receiver of the action, so it is passive. 'Arun is cleaning.' tempts because 'is' looks like a passive helper, but Arun still does the action.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "ran" }
     ],
     answerId: "b",
-    explanation: "Dogs perform the action (inverted sentence).",
+    explanation: "The dogs perform the action in this inverted sentence. 'Across' tempts because it opens the sentence, but it begins a phrase about place.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "small brown" }
     ],
     answerId: "d",
-    explanation: "Opinion/size before colour is the usual order: small brown.",
+    explanation: "Size comes before colour: small brown. 'brown small' tempts because both words are right, but English puts size before colour.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "has" }
     ],
     answerId: "a",
-    explanation: "With neither\u2026nor, the verb agrees with the nearer subject (friends \u2192 are).",
+    explanation: "With neither…nor, the verb agrees with the nearer subject, friends: are. 'is' tempts because Ravi is singular, but he is not nearest the verb.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Interjection" }
     ],
     answerId: "b",
-    explanation: "It tells when \u2014 an adverb clause of time.",
+    explanation: "\"When the bell rang\" tells when we left, so it is an adverb clause. 'Noun only' tempts because bell is a noun inside it, but the whole clause works like an adverb.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "nor" }
     ],
     answerId: "c",
-    explanation: "Use and before the final item in a simple list.",
+    explanation: "Use 'and' before the final item in a simple list. 'but' tempts because it is also a joining word, but it shows contrast, not addition.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Swimming" }
     ],
     answerId: "d",
-    explanation: "Swimming acts as a noun (gerund).",
+    explanation: "\"Swimming\" works as a noun here, so it is a gerund. 'Swam' tempts because it is a form of swim, but it is a past verb and cannot be a subject.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "may perhaps" }
     ],
     answerId: "c",
-    explanation: "Must expresses strong obligation.",
+    explanation: "\"Must\" expresses strong obligation. 'might' tempts because it is also a modal, but it shows only possibility.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "her" }
     ],
     answerId: "d",
-    explanation: "After a preposition, use object pronoun her.",
+    explanation: "After a preposition like to, use the object pronoun her. 'she' tempts because it names the same person, but it is a subject pronoun.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "under" }
     ],
     answerId: "b",
-    explanation: "Not only\u2026 but also\u2026",
+    explanation: "The pair is not only… but also. 'and or' tempts because both are joining words, but they do not complete not only.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "mine" }
     ],
     answerId: "c",
-    explanation: "Object of preposition between \u2192 me.",
+    explanation: "\"Between\" is a preposition, so its object is me. 'I' tempts because it sounds polite, but I is a subject pronoun.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "don\u2019t we" }
     ],
     answerId: "b",
-    explanation: "Positive statement \u2192 negative tag with matching verb.",
+    explanation: "A positive statement takes a negative tag with the same verb: aren’t you. 'isn’t I' tempts because it is negative, but it does not match 'you are'.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "She." }
     ],
     answerId: "c",
-    explanation: "Two independent clauses joined by and.",
+    explanation: "Two independent clauses joined by 'and' make a compound sentence. 'When I cooked, she cleaned.' tempts because it has two clauses, but 'when' makes one dependent.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "lives" }
     ],
     answerId: "d",
-    explanation: "One is singular \u2192 lives.",
+    explanation: "\"One\" is the subject and is singular, so lives. 'live' tempts because friends sits next to the verb, but the subject is one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "My" }
     ],
     answerId: "a",
-    explanation: "A pilot renames brother.",
+    explanation: "\"A pilot\" renames my brother, so it is the appositive. 'My' tempts because it describes brother too, but it is a possessive word, not a renaming phrase.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "left" }
     ],
     answerId: "b",
-    explanation: "Insist on + gerund.",
+    explanation: "\"Insist on\" takes a gerund: leaving. 'leave' tempts because it is the base verb, but after a preposition we need the -ing form.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "I never told nobody." }
     ],
     answerId: "c",
-    explanation: "A single negative is enough.",
+    explanation: "A single negative is enough: I have no homework. 'I don’t have no homework.' tempts because people say it, but two negatives cancel in standard English.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "over" }
     ],
     answerId: "a",
-    explanation: "Good at a skill.",
+    explanation: "We are good at a skill. 'over' tempts because it suggests being above others, but 'good over chess' is not standard English.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "smiled" }
     ],
     answerId: "b",
-    explanation: "Wrote takes an object (poem).",
+    explanation: "\"Wrote\" takes an object, the poem, so it is transitive. 'smiled' tempts because people can smile at poems, but smiled cannot take 'a poem' as its object.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "because" }
     ],
     answerId: "c",
-    explanation: "Hardly\u2026 when\u2026 is the standard correlative.",
+    explanation: "\"Hardly… when…\" is the standard pair. 'than' tempts because 'no sooner… than' is a similar pattern, but hardly goes with when.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The list of names is long." }
     ],
     answerId: "d",
-    explanation: "The head noun list is singular \u2192 is.",
+    explanation: "The head noun \"list\" is singular, so is. 'The list of names are long.' tempts because names sits next to the verb, but the subject is list.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
