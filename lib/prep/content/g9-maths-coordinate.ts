@@ -27,7 +27,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "c",
-    explanation: "Abscissa means the x-coordinate, which is 3. 5 is tempting if you set x = 0 (the y-axis) instead of y = 0.",
+    explanation: "The abscissa is the x-coordinate, the first number in the pair, so it is 3. −2 is tempting if you mix up abscissa and ordinate and take the second number.",
     hints: ["Subtracting the two numbers gives the gap between them, not the abscissa. Cross out the choice made by subtracting."]
   },
   {
@@ -79,7 +79,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "(2, −3)" }
     ],
     answerId: "c",
-    explanation: "Both coordinates negative → quadrant III. (2, 3) is tempting if you flip the sign of only one coordinate when placing the point.",
+    explanation: "Quadrant III needs both coordinates negative, so (−2, −3) fits. (−2, 3) is tempting if you check only that x is negative.",
     hints: ["Only in quadrant I are both coordinates positive. This question asks about another quadrant, so drop the point with no minus sign."]
   },
   {
@@ -118,7 +118,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "(4, 3)" }
     ],
     answerId: "b",
-    explanation: "Reflection in the x-axis flips the sign of y. (−3, 4) is tempting if you set x = 0 (the y-axis) instead of y = 0.",
+    explanation: "A mirror in the x-axis flips the sign of y, giving (3, −4). (−3, 4) is tempting if you use the y-axis as the mirror and change the sign of x.",
     hints: ["A mirror in an axis never makes the two coordinates trade places. Cross out the point made by swapping them."]
   },
   {
@@ -157,7 +157,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "(0, −3)" }
     ],
     answerId: "a",
-    explanation: "Left on the x-axis means negative x: (−3, 0). (3, 0) is tempting if you name a quadrant or an axis instead of the single point (0, 0) where the axes meet.",
+    explanation: "Left of the origin means negative x, so the point is (−3, 0). (3, 0) is tempting if you forget that left means a minus sign.",
     hints: ["Walking left along the x-axis never lifts you upwards. So the choice raised above the origin fails."]
   },
   {
@@ -196,7 +196,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "on the negative y-axis" }
     ],
     answerId: "d",
-    explanation: "x = 0 and y < 0 means on the negative y-axis (not inside a quadrant). in quadrant III is tempting if you move the point one unit too far along an axis.",
+    explanation: "The point (0, −5) has x = 0 and y < 0, so it lies on the negative y-axis. \"In quadrant III\" is tempting if you treat the 0 as a negative number.",
     hints: ["The second number in this pair is not 0, so the point is not on the x-axis. Rule out that option."]
   },
   {
@@ -222,7 +222,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "(2, −5)" }
     ],
     answerId: "b",
-    explanation: "y-axis reflection flips the sign of x. (5, 2) is tempting if you set y = 0 (the x-axis) instead of x = 0.",
+    explanation: "A mirror in the y-axis flips the sign of x, giving (−5, −2). (5, 2) is tempting if you mirror in the x-axis instead, which changes the sign of y.",
     hints: ["Turning the point halfway round the origin is a different move from a mirror in the y-axis. Cross out the point that turn gives."]
   },
   {
@@ -313,7 +313,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "x = −2" }
     ],
     answerId: "d",
-    explanation: "A vertical line has constant x-coordinate: x = −2. y = −2 is tempting if you use the y-value from the point (−2, 5) as if the line were horizontal; a vertical line keeps x fixed, so the equation is x = −2.",
+    explanation: "A vertical line keeps x fixed, so its equation is x = −2. y = 5 is tempting if you keep the y-value instead, which gives a horizontal line.",
     hints: ["The given point lies to the left of the y-axis. A vertical line through it can't be on the right, so cross out that choice."]
   }
 ];
@@ -329,7 +329,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "ray plane" }
     ],
     answerId: "a",
-    explanation: "It is the coordinate (or Cartesian) plane. number line only is tempting if you swap x and y or misread a quadrant; the correct result is coordinate plane.",
+    explanation: "The Cartesian plane is also called the coordinate plane, since every point on it has coordinates. Quadrant line is tempting if you name it after the four quadrants the axes cut it into.",
     hints: ["This plane is made from two axes that cross. A name that speaks of a single axis by itself is wrong, so cross it out."]
   },
   {
@@ -368,7 +368,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "25" }
     ],
     answerId: "a",
-    explanation: "Distance is absolute: 5 units along the x-axis. 0 is tempting if you name a quadrant or an axis instead of the single point (0, 0) where the axes meet.",
+    explanation: "Distance is never negative, so (−5, 0) is 5 units from the origin. −5 is tempting if you keep the minus sign of the x-coordinate.",
     hints: ["Only the origin itself is no distance from the origin. This point is not the origin, so cross out the choice that says no distance."]
   },
   {
@@ -511,7 +511,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "y = 5" }
     ],
     answerId: "c",
-    explanation: "Horizontal lines have constant y. x = 5 is tempting if you write a vertical line (constant x) instead of a horizontal line (constant y).",
+    explanation: "A horizontal line keeps y fixed, so its equation is y = −2. x = 5 is tempting if you write a vertical line (constant x) instead of a horizontal line (constant y).",
     hints: ["Below the x-axis is where the given point sits, so no flat line through it can sit higher up. Strike the choice that would."]
   },
   {
@@ -537,7 +537,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "(0, 4)" }
     ],
     answerId: "a",
-    explanation: "Flip y: (0, −4). (4, 0) is tempting if you set x = 0 (the y-axis) instead of y = 0.",
+    explanation: "A mirror in the x-axis flips the sign of y, giving (0, −4). (4, 0) is tempting if you swap the two numbers of (0, 4) instead.",
     hints: ["A point off the mirror line always moves when reflected. This one is off the x-axis, so the unchanged point is wrong."]
   },
   {
@@ -602,7 +602,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "in quadrant II" }
     ],
     answerId: "b",
-    explanation: "x = 0, y > 0 → positive y-axis. on the positive x-axis is tempting if you set x = 0 (the y-axis) instead of y = 0.",
+    explanation: "Zero abscissa and positive ordinate put the point on the positive y-axis. \"On the positive x-axis\" is tempting if you think x = 0 puts a point on the x-axis.",
     hints: ["Left of the y-axis needs an abscissa below zero. Here it is exactly zero, so the top-left quadrant is out."]
   },
   {
@@ -615,7 +615,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "(2, 3) and (3, 2)" }
     ],
     answerId: "c",
-    explanation: "y-axis symmetry flips x only: (2,3) ↔ (−2,3). (2, 3) and (2, −3) is tempting if you set y = 0 (the x-axis) instead of x = 0.",
+    explanation: "Symmetry about the y-axis flips the sign of x: (2, 3) and (−2, 3). (2, 3) and (2, −3) is tempting because that pair is symmetric about the x-axis, not the y-axis.",
     hints: ["Swapping the two numbers of a point mirrors it in the slanted line y = x, not in an axis. That pair is out."]
   },
   {
@@ -628,7 +628,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "the intersection of the axes" }
     ],
     answerId: "d",
-    explanation: "Origin is where both axes meet and belongs to both. in quadrant I only is tempting if you name a quadrant or an axis instead of the single point (0, 0) where the axes meet.",
+    explanation: "The origin is the intersection of the axes, so it lies on both axes. \"In quadrant I only\" is tempting if you think 0 counts as positive, so (0, 0) seems to have two positive coordinates.",
     hints: ["The origin has its own pair of coordinates and can be marked like any other spot. Cross out the choice that denies this."]
   }
 ];
