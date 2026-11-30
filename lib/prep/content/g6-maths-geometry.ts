@@ -14,7 +14,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A rope tied between two poles" }
     ],
     answerId: "a",
-    explanation: "A ray starts at one point and goes on without end in one direction, like a torch beam starting at the torch. A ruler edge, a track between two stations and a rope between poles all have two ends, so they model line segments. The edge of a ruler is tempting if you confuse a line, a ray, and a line segment (how many endpoints each has).",
+    explanation: "A ray starts at one point and goes on without end in one direction. A torch beam starts at the torch and keeps going into the sky. So it is a good model of a ray. The edge of a ruler is tempting because we draw rays with a ruler. But the edge stops at both ends, so it is a line segment.",
     hints: ["A ray has a starting point but no finishing point. Which of these has only one end?"]
   },
   {
@@ -196,7 +196,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Divider" }
     ],
     answerId: "c",
-    explanation: "A protractor measures angles in degrees. Ruler is tempting if you confuse complementary with supplementary.",
+    explanation: "A protractor is the half-circle marked from 0° to 180°, and it measures angles in degrees. Compass is tempting because you use it to construct angles, but it only draws circles and arcs and has no degree marks.",
     hints: ["Angles are measured in degrees. Which geometry-box instrument is a half-circle marked from 0° to 180°?"]
   },
   {
@@ -209,7 +209,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "polygon" }
     ],
     answerId: "d",
-    explanation: "Polygons are closed shapes with straight sides. ray is tempting if you confuse a line, a ray, and a line segment (how many endpoints each has).",
+    explanation: "A closed figure whose sides are straight line segments, such as a triangle or a hexagon, is called a polygon. Line is tempting if you name what the sides are made of instead of the closed shape they make.",
     hints: ["A closed figure with straight line segments as sides, like a triangle or hexagon, has a general name. What is it?"]
   },
   {
@@ -381,7 +381,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "right-angled" }
     ],
     answerId: "a",
-    explanation: "Exactly two sides are equal (6 cm and 6 cm), so it is isosceles. It is not equilateral, because that needs all three sides equal, and it is not scalene, because scalene triangles have no equal sides. scalene is tempting if you confuse complementary with supplementary.",
+    explanation: "Two sides are equal, 6 cm and 6 cm, and the third side, 4 cm, is different. So the triangle is isosceles. Equilateral is tempting if you see the two 6 cm sides and assume the third side matches them.",
     hints: ["Count how many sides have the same length."]
   },
   {
@@ -498,7 +498,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "4" }
     ],
     answerId: "b",
-    explanation: "A cube has 8 corners (vertices). 6 is tempting if you mix up faces, edges, and vertices of the solid (for example counting faces when asked for edges).",
+    explanation: "A cube has 4 corners on its top face and 4 on its bottom face. So it has 4 + 4 = 8 vertices. 4 is tempting if you count the corners of the top face only and forget the bottom face.",
     hints: ["Picture a dice: count the corners on the top face of the cube, then on the bottom face."]
   },
   {
@@ -511,7 +511,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "4" }
     ],
     answerId: "c",
-    explanation: "A cube has 12 edges. 8 is tempting if you mix up faces, edges, and vertices of the solid (for example counting faces when asked for edges).",
+    explanation: "A cube has 8 vertices, and 3 edges meet at each one. Each edge joins 2 vertices, so there are 8 × 3 ÷ 2 = 12 edges. 8 is tempting if you count the edges round the top and bottom faces but leave out the upright edges.",
     hints: ["Count the edges of a cube: the top face has 4, the bottom face has 4, then add the upright edges."]
   },
   {

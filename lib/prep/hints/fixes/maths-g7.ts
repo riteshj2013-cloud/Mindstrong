@@ -62,7 +62,7 @@ export const G7_MATHS_HINT_FIXES: Record<string, HintOverlay> = {
   "g7-maths-equations-b-q16": ["Subtract 7 from both sides of 4x + 7 = −9, then divide by the coefficient of x. Keep the negative sign."],
   "g7-maths-equations-b-q17": ["Let the number be x. Write half a number first, then show it decreased by 3, then set it equal to 10."],
   "g7-maths-equations-b-q18": ["Combine 5x − 2x into one term, subtract the constant from 24, then divide by the coefficient of x."],
-  "g7-maths-equations-b-q19": ["Put x = −2 into 3x + 8. Does it equal 2?"],
+  "g7-maths-equations-b-q19": ["Three lots of −2 is still a minus amount. Carry that sign when you work out the left side for x = −2."],
   "g7-maths-equations-b-q20": ["Solve by undoing. The bracket is multiplied by a number, so undo that on both sides first. Then finish getting x by itself."],
   "g7-maths-equations-b-q21": ["Write the cost of three tickets and of one ticket using x. Decide which cost is bigger, then add to the smaller one to balance."],
   "g7-maths-equations-b-q24": ["A linear equation such as 2x + 5 = 9 has no x² or x³ term. What power of the variable is left?"],

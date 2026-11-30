@@ -40,7 +40,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "6/3" }
     ],
     answerId: "c",
-    explanation: "Multiply top and bottom by 2: 2/3 = 4/6. 3/2 is tempting if you multiply or divide only the numerator (or only the denominator) instead of both by the same number.",
+    explanation: "Multiply the top and bottom of 2/3 by the same number, 2: (2 × 2)/(3 × 2) = 4/6. 2/6 is tempting if you double only the bottom number, 3 × 2 = 6, and leave the top as 2.",
     hints: ["Multiply the top and bottom of 2/3 by the same number, such as 2."]
   },
   {
@@ -235,7 +235,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "6/4" }
     ],
     answerId: "b",
-    explanation: "2 × 4 + 1 = 9, so 9/4. 5/4 is tempting if you mishandle the whole-number part when converting between mixed and improper form.",
+    explanation: "Each whole is 4 quarters, so 2 wholes are 2 × 4 = 8 quarters, and 1 more quarter makes 8 + 1 = 9. So 2 1/4 = 9/4. 8/4 is tempting if you stop at the 8 quarters in the 2 wholes and forget to add the extra 1 quarter.",
     hints: ["Each whole has 4 quarters. Find the quarters in 2 wholes, then add 1 more quarter."]
   },
   {
@@ -274,7 +274,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "0.67" }
     ],
     answerId: "a",
-    explanation: "1.00 − 0.37 = 0.63. 0.73 is tempting if you round one decimal before adding; keeping both decimals exact gives 0.63.",
+    explanation: "Write 1 as 1.00 and subtract: 1.00 − 0.37 = 0.63. Check: 0.63 + 0.37 = 1. 0.73 is tempting if you borrow for the hundredths, 10 − 7 = 3, but forget that the tenths column lent one, so you take 10 − 3 = 7 instead of 9 − 3 = 6.",
     hints: ["Write 1 as 1.00, then subtract 0.37. Check: your answer plus 0.37 should make 1."]
   },
   {
@@ -355,7 +355,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "4/6 and 2/2" }
     ],
     answerId: "c",
-    explanation: "3/5 × 2/2 = 6/10. 1/2 and 2/3 is tempting if you multiply or divide only the numerator (or only the denominator) instead of both by the same number.",
+    explanation: "Multiply the top and bottom of 3/5 by 2: (3 × 2)/(5 × 2) = 6/10. So 3/5 and 6/10 are equivalent. 1/2 and 2/3 is tempting if you add 1 to the top and the bottom of 1/2 instead of multiplying both by the same number.",
     hints: ["Simplify both fractions in every pair. An equivalent pair reduces to the same simplest form."]
   },
   {
@@ -394,7 +394,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "4/9" }
     ],
     answerId: "b",
-    explanation: "9 ÷ 4 = 2 remainder 1 → 2 1/4. 2 1/9 is tempting if you mishandle the whole-number part when converting between mixed and improper form.",
+    explanation: "Share 9 into 4s: 2 × 4 = 8 and 9 − 8 = 1, so 9 ÷ 4 is 2 with 1 left over. That is 2 wholes and 1 quarter: 2 1/4. 2 1/9 is tempting if you put the leftover 1 over 9, the old top number, instead of over the 4.",
     hints: ["How many whole 4s fit in 9? That is the whole part; the remainder stays over 4."]
   },
   {
@@ -433,7 +433,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "0.45" }
     ],
     answerId: "a",
-    explanation: "1.5 ÷ 0.3 = 15 ÷ 3 = 5. 4.5 is tempting if you flip the wrong fraction, or multiply without taking the reciprocal.",
+    explanation: "Multiply both numbers by 10 so you divide by a whole number: 1.5 ÷ 0.3 = 15 ÷ 3 = 5. Check: 5 × 0.3 = 1.5. 0.5 is tempting if you multiply only 0.3 by 10 and then work out 1.5 ÷ 3 = 0.5.",
     hints: ["Multiply 0.3 and the other number by 10 to remove the decimals. Then divide."]
   },
   {
@@ -550,7 +550,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "0.42" }
     ],
     answerId: "b",
-    explanation: "12.6 ÷ 3 = 4.2. 3.2 is tempting if you flip the wrong fraction, or multiply without taking the reciprocal.",
+    explanation: "Split 12.6 into 12 and 0.6: 12 ÷ 3 = 4 and 0.6 ÷ 3 = 0.2, so 12.6 ÷ 3 = 4.2. Check: 4.2 × 3 = 12.6. 42 is tempting if you divide 126 by 3 and forget to put the decimal point back.",
     hints: ["Divide 12 by 3, then 0.6 by 3, and add the two results."]
   },
   {

@@ -68,7 +68,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Shape D" }
     ],
     answerId: "a",
-    explanation: "A triangle has 3 straight sides. Shape A is the only triangle. Shape B is tempting if you pick a closed shape that is not made of three straight sides.",
+    explanation: "A triangle has exactly 3 straight sides, and Shape A is the only shape with 3. Shape B is tempting if you skip one side while counting the square's 4 sides, since 4 − 1 = 3.",
     hints: ["Count the straight sides on each shape; a triangle has 3."],
     figure: {"type": "svg", "markup": "<svg viewBox=\"0 0 470 190\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" role=\"img\" aria-label=\"Four polygons labelled A to D\">\n  <rect class=\"bg\" x=\"0\" y=\"0\" width=\"470\" height=\"190\" fill=\"#fff\"/>\n  <text class=\"title\" x=\"240\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#333\">Count the sides</text>\n  <polygon class=\"part poly\" points=\"70.0,58.0 106.4,121.0 33.6,121.0\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label option-label\" x=\"70\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">A</text>\n  <polygon class=\"part poly\" points=\"180.0,58.0 222.0,100.0 180.0,142.0 138.0,100.0\" fill=\"#e8f5e9\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label option-label\" x=\"180\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">B</text>\n  <polygon class=\"part poly\" points=\"290.0,58.0 329.9,87.0 314.7,134.0 265.3,134.0 250.1,87.0\" fill=\"#fff8e1\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label option-label\" x=\"290\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">C</text>\n  <polygon class=\"part poly\" points=\"400.0,58.0 436.4,79.0 436.4,121.0 400.0,142.0 363.6,121.0 363.6,79.0\" fill=\"#fce4ec\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label option-label\" x=\"400\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">D</text>\n  <text class=\"label small\" x=\"240\" y=\"178\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#666\">All shapes are closed with straight sides.</text>\n</svg>", "alt": "Four shapes in a row. A is a triangle, B a square, C a pentagon and D a hexagon."}
   },
@@ -82,7 +82,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Shape D" }
     ],
     answerId: "a",
-    explanation: "Shape A is a triangle with no gaps. B and D are open, and C is a closed circle, not a triangle. Shape B is tempting if you pick a closed shape that is not made of three straight sides.",
+    explanation: "A closed triangle has no gap and exactly 3 straight sides. Only Shape A has both. Shape C is tempting if you check only that the shape is closed. The circle has no gap, but it has no straight sides at all.",
     hints: ["A closed shape has no gap — the pencil ends where it began."],
     figure: {"type": "svg", "markup": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" role=\"img\" aria-label=\"Four shapes A to D open or closed\">\n  <rect class=\"bg\" x=\"0\" y=\"0\" width=\"480\" height=\"240\" fill=\"#fff\"/>\n  <text class=\"title\" x=\"240\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#333\">Open or closed?</text>\n  <rect class=\"part panel\" x=\"10\" y=\"34\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"24\" y=\"56\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">A</text>\n  <polygon class=\"part\" points=\"122,50 162,110 82,110\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"2\"/>\n  <rect class=\"part panel\" x=\"245\" y=\"34\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"259\" y=\"56\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">B</text>\n  <path class=\"part\" d=\"M 410 70 A 35 35 0 1 0 410 108\" fill=\"none\" stroke=\"#333\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <rect class=\"part panel\" x=\"10\" y=\"134\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"24\" y=\"156\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">C</text>\n  <circle class=\"part\" cx=\"122\" cy=\"180\" r=\"32\" fill=\"#bbdefb\" stroke=\"#333\" stroke-width=\"2\"/>\n  <rect class=\"part panel\" x=\"245\" y=\"134\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"259\" y=\"156\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">D</text>\n  <path class=\"part\" d=\"M 280 180 Q 310 150 340 180 T 400 180\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n</svg>", "alt": "Four panels. A is a closed triangle. B is an open C-shaped curve. C is a closed circle. D is an open wavy line."}
   },
@@ -230,7 +230,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "45\u00b0" }
     ],
     answerId: "d",
-    explanation: "Half of a right angle is 90° ÷ 2 = 45°. 30° is tempting if you treat a closed polygon as open, or an open mark as a closed shape.",
+    explanation: "Fully closed is 0° and a right angle is 90°. Halfway between them is 90 ÷ 2 = 45°. 135° is tempting if you go halfway between a right angle and a straight angle instead: (90 + 180) ÷ 2 = 135.",
     hints: ["A right angle is a square corner — like a book corner."]
   },
   {
@@ -243,7 +243,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "10" }
     ],
     answerId: "c",
-    explanation: "A pentagon has 5 sides and a quadrilateral has 4, so together they have 5 + 4 = 9 sides. 8 is tempting if you mix up the side counts of the shapes; adding them correctly gives 9.",
+    explanation: "A pentagon has 5 sides and a quadrilateral has 4. So Asha drew 5 + 4 = 9 sides. 10 is tempting if you mix up a pentagon with a hexagon and count 6 sides for it: 6 + 4 = 10.",
     hints: ["A pentagon has 5 sides and a quadrilateral has 4. Add them."]
   },
   {
@@ -322,7 +322,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "120\u00b0" }
     ],
     answerId: "d",
-    explanation: "In 20 minutes the minute hand moves from 12 to 4, which is 4 gaps × 30° = 120°, not 20°. 100° is tempting if you count the destination as the direction you were already facing; after the turn you face 90°.",
+    explanation: "The minute hand turns 360° in 60 minutes, so it turns 360 ÷ 60 = 6° each minute. In 20 minutes it turns 20 × 6 = 120°. 20° is tempting if you take one minute as one degree.",
     hints: ["The minute hand turns 30° every 5 minutes. How far does it go from 2:00 to 2:20?"]
   }
 ];
@@ -391,7 +391,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "North" }
     ],
     answerId: "a",
-    explanation: "A half turn is 180°. From East, the opposite direction is West. South is tempting if you count the destination as the direction you were already facing; after the turn you face West.",
+    explanation: "A half turn is 180°, so the child ends up facing the opposite way. The opposite of East is West. South is tempting if you make only a quarter turn, 90° clockwise, which takes East round to South.",
     hints: ["A half turn is 180° — you face the opposite direction."],
     figure: {"type": "svg", "markup": "<svg viewBox=\"0 0 440 235\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" role=\"img\" aria-label=\"Compass facing East with half turn\">\n  <rect class=\"bg\" x=\"0\" y=\"0\" width=\"440\" height=\"235\" fill=\"#fff\"/>\n  <text class=\"title\" x=\"220\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#333\">Half turn</text>\n  <circle class=\"part compass\" cx=\"140\" cy=\"120\" r=\"55\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label\" x=\"140.0\" y=\"49.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">N</text>\n  <text class=\"label\" x=\"211.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">E</text>\n  <text class=\"label\" x=\"140.0\" y=\"191.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">S</text>\n  <text class=\"label\" x=\"69.0\" y=\"120.0\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">W</text>\n  <polygon class=\"part arrow\" points=\"185.0,120.0 123.3,110.4 123.3,129.6\" fill=\"#e65100\" stroke=\"#333\" stroke-width=\"1.5\"/>\n  <circle class=\"part hub\" cx=\"140\" cy=\"120\" r=\"5\" fill=\"#333\"/>\n  <text class=\"label\" x=\"140\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#333\">Start: facing East</text>\n  <path class=\"arrow jump\" d=\"M 220 80 A 50 50 0 0 1 220 160\" fill=\"none\" stroke=\"#e65100\" stroke-width=\"2.5\"/>\n  <polygon class=\"arrow\" points=\"220,162 214,152 226,152\" fill=\"#e65100\"/>\n  <text class=\"label\" x=\"300\" y=\"110\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#e65100\">\u00bd turn</text>\n  <text class=\"label\" x=\"300\" y=\"130\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#e65100\">(180\u00b0)</text>\n  <text class=\"label small\" x=\"220\" y=\"220\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#666\">A half turn faces you the opposite way.</text>\n</svg>", "alt": "A compass with an orange arrow pointing East. A curved arrow shows a half turn of 180\u00b0."}
   },
@@ -418,7 +418,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The letter M" }
     ],
     answerId: "d",
-    explanation: "The letter M has two loose ends that do not meet, so it is open, while the polygons are all closed. A triangle is tempting if you treat a closed polygon as open, or an open mark as a closed shape.",
+    explanation: "An open shape has ends that do not meet. The letter M starts at one point and finishes at another, so it is open; each of the other shapes joins up with no gap. A triangle is tempting if you think the shape with the fewest sides, just 3, must be the least closed.",
     hints: ["An open shape does not end where it starts. Trace each one: which leaves a gap?"]
   },
   {
@@ -457,7 +457,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Octagon" }
     ],
     answerId: "a",
-    explanation: "A closed shape with 5 straight sides is a pentagon, while a hexagon has 6. Hexagon is tempting if you mix up the side counts of the shapes; adding them correctly gives Pentagon.",
+    explanation: "Penta means 5, so a closed shape with 5 straight sides is a pentagon. Hexagon is tempting because the two names sound alike, but hexa means 6, one side too many for this border.",
     hints: ["Shape names count sides: tri for 3, quad for 4, hexa for 6. Which name means 5 sides?"]
   },
   {

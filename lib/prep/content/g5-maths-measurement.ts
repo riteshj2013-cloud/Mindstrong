@@ -170,7 +170,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "90 m" }
     ],
     answerId: "a",
-    explanation: "Perimeter = 2 × (40 + 25) = 2 × 65 = 130 m. 90 m is tempting if you add only some of the sides instead of the full distance around.",
+    explanation: "The park has two lengths and two breadths. So the perimeter is 2 × (40 + 25) = 2 × 65 = 130 m. 65 m is tempting if you add one length and one breadth, 40 + 25 = 65, and forget to double.",
     hints: ["Perimeter = 2 × (length + breadth). Add 40 m and 25 m first, then double."]
   },
   {
@@ -261,7 +261,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "40 m\u00b2" }
     ],
     answerId: "d",
-    explanation: "Area = 8 × 5 = 40 m². 45 m² is tempting if you find the perimeter (or under-count the covering) instead of using length × breadth for area.",
+    explanation: "Carpet covers the floor, so find the area: 8 × 5 = 40 m². 26 m² is tempting if you find the distance round the floor instead. That is the perimeter, 2 × (8 + 5) = 26 m, not the space covered.",
     hints: ["Carpet covers the area: multiply the length 8 m by the breadth 5 m."]
   },
   {
@@ -287,7 +287,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "30 m" }
     ],
     answerId: "b",
-    explanation: "Fence length = perimeter = 2 × (15 + 10) = 50 m. 30 m is tempting if you add length and breadth only once, or use area, instead of the full perimeter.",
+    explanation: "The fence runs right round the garden: two lengths and two breadths. That is 15 + 10 + 15 + 10 = 50 m. 25 m is tempting if you walk along just one length and one breadth, 15 + 10 = 25. That is only half the way round.",
     hints: ["The fence goes around the garden, so find the perimeter: 2 × (15 m + 10 m)."]
   },
   {
@@ -485,7 +485,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "48 cm" }
     ],
     answerId: "a",
-    explanation: "2 × (18 + 12) = 60 cm. 48 cm is tempting if you add only some of the sides instead of the full distance around.",
+    explanation: "The perimeter is the distance round the edge. Add all four sides: 18 + 12 + 18 + 12 = 60 cm. 216 cm is tempting if you multiply the sides, 18 × 12 = 216; that is the area in square centimetres.",
     hints: ["Perimeter = 2 × (length + breadth). Add 18 cm and 12 cm first, then double."]
   },
   {
@@ -602,7 +602,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\u20b93600" }
     ],
     answerId: "b",
-    explanation: "Perimeter = 2 × (60 + 40) = 200 m; cost = 200 × 15 = ₹3000. ₹2400 is tempting if you add length and breadth only once, or use area, instead of the full perimeter.",
+    explanation: "The fence goes all round the field: 2 × (60 + 40) = 200 m. The cost is 200 × ₹15 = ₹3000. ₹1500 is tempting if you pay for only one length and one breadth. That is 60 + 40 = 100 m, and 100 × ₹15 = ₹1500.",
     hints: ["Find the perimeter first: 2 × (60 m + 40 m). Then multiply by ₹15 for each metre."]
   },
   {
@@ -615,7 +615,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "108" }
     ],
     answerId: "c",
-    explanation: "Area = 9 × 6 = 54 m²; each tile is 1 m², so 54 tiles. 30 is tempting if you find the perimeter (or under-count the covering) instead of using length × breadth for area.",
+    explanation: "Each tile covers 1 m², so the number of tiles equals the floor area. That is 9 × 6 = 54 tiles. 15 is tempting if you add the length and breadth, 9 + 6 = 15, instead of multiplying them.",
     hints: ["Each tile covers 1 m², so the number of tiles equals the floor area, 9 m × 6 m."]
   },
   {
