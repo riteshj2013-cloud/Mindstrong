@@ -1,0 +1,899 @@
+{
+  "meta": {
+    "batch": "batch-10c-maths-held-r1",
+    "baseCommit": "54678423eb4d0fe928d23751a497ae474008f77a",
+    "servedVia": "applyHints(applyPictorial(q))",
+    "entryCount": 14,
+    "ids": [
+      "g9-maths-coord-a-q02",
+      "g9-maths-coord-a-q06",
+      "g9-maths-coord-a-q09",
+      "g9-maths-coord-a-q12",
+      "g9-maths-coord-a-q15",
+      "g9-maths-coord-a-q17",
+      "g9-maths-coord-a-q24",
+      "g9-maths-coord-b-q01",
+      "g9-maths-coord-b-q04",
+      "g9-maths-coord-b-q15",
+      "g9-maths-coord-b-q17",
+      "g9-maths-coord-b-q22",
+      "g9-maths-coord-b-q23",
+      "g9-maths-coord-b-q24"
+    ],
+    "writer": "qa/batch-10c-maths-held-r1.json",
+    "writerMd5": "df09fa11c5664a61c7fa80d8916af689",
+    "verifier": "qa/batch-10c-maths-held-r1-verify.py",
+    "verifierMd5": "36e22594b7d5671eb58e465ed27e45e7",
+    "note": "14 explanation-only entries on lib/prep/content/g9-maths-coordinate.ts. g9-maths-coord-b-q16 was dropped (pending 10e-2 r1 / #173). Did not apply superseded batch-10c-maths-held.json. No key, option, stem or hint changes."
+  },
+  "items": {
+    "g9-maths-coord-a-q02": {
+      "before": {
+        "prompt": "In the ordered pair (3, −2), the abscissa is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "−2"
+          },
+          {
+            "id": "b",
+            "text": "0"
+          },
+          {
+            "id": "c",
+            "text": "3"
+          },
+          {
+            "id": "d",
+            "text": "5"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Subtracting the two numbers gives the gap between them, not the abscissa. Cross out the choice made by subtracting."
+        ],
+        "itemHints": [
+          "Subtracting the two numbers gives the gap between them, not the abscissa. Cross out the choice made by subtracting."
+        ],
+        "explanation": "Abscissa means the x-coordinate, which is 3. 5 is tempting if you set x = 0 (the y-axis) instead of y = 0.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "In the ordered pair (3, −2), the abscissa is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "−2"
+          },
+          {
+            "id": "b",
+            "text": "0"
+          },
+          {
+            "id": "c",
+            "text": "3"
+          },
+          {
+            "id": "d",
+            "text": "5"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Subtracting the two numbers gives the gap between them, not the abscissa. Cross out the choice made by subtracting."
+        ],
+        "itemHints": [
+          "Subtracting the two numbers gives the gap between them, not the abscissa. Cross out the choice made by subtracting."
+        ],
+        "explanation": "The abscissa is the x-coordinate, the first number in the pair, so it is 3. −2 is tempting if you mix up abscissa and ordinate and take the second number.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-a-q06": {
+      "before": {
+        "prompt": "Which point lies in quadrant III?",
+        "options": [
+          {
+            "id": "a",
+            "text": "(2, 3)"
+          },
+          {
+            "id": "b",
+            "text": "(−2, 3)"
+          },
+          {
+            "id": "c",
+            "text": "(−2, −3)"
+          },
+          {
+            "id": "d",
+            "text": "(2, −3)"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Only in quadrant I are both coordinates positive. This question asks about another quadrant, so drop the point with no minus sign."
+        ],
+        "itemHints": [
+          "Only in quadrant I are both coordinates positive. This question asks about another quadrant, so drop the point with no minus sign."
+        ],
+        "explanation": "Both coordinates negative → quadrant III. (2, 3) is tempting if you flip the sign of only one coordinate when placing the point.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "Which point lies in quadrant III?",
+        "options": [
+          {
+            "id": "a",
+            "text": "(2, 3)"
+          },
+          {
+            "id": "b",
+            "text": "(−2, 3)"
+          },
+          {
+            "id": "c",
+            "text": "(−2, −3)"
+          },
+          {
+            "id": "d",
+            "text": "(2, −3)"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Only in quadrant I are both coordinates positive. This question asks about another quadrant, so drop the point with no minus sign."
+        ],
+        "itemHints": [
+          "Only in quadrant I are both coordinates positive. This question asks about another quadrant, so drop the point with no minus sign."
+        ],
+        "explanation": "Quadrant III needs both coordinates negative, so (−2, −3) fits. (−2, 3) is tempting if you check only that x is negative.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-a-q09": {
+      "before": {
+        "prompt": "The mirror image of (3, 4) in the x-axis is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "(−3, 4)"
+          },
+          {
+            "id": "b",
+            "text": "(3, −4)"
+          },
+          {
+            "id": "c",
+            "text": "(−3, −4)"
+          },
+          {
+            "id": "d",
+            "text": "(4, 3)"
+          }
+        ],
+        "answerId": "b",
+        "servedHints": [
+          "A mirror in an axis never makes the two coordinates trade places. Cross out the point made by swapping them."
+        ],
+        "itemHints": [
+          "A mirror in an axis never makes the two coordinates trade places. Cross out the point made by swapping them."
+        ],
+        "explanation": "Reflection in the x-axis flips the sign of y. (−3, 4) is tempting if you set x = 0 (the y-axis) instead of y = 0.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "The mirror image of (3, 4) in the x-axis is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "(−3, 4)"
+          },
+          {
+            "id": "b",
+            "text": "(3, −4)"
+          },
+          {
+            "id": "c",
+            "text": "(−3, −4)"
+          },
+          {
+            "id": "d",
+            "text": "(4, 3)"
+          }
+        ],
+        "answerId": "b",
+        "servedHints": [
+          "A mirror in an axis never makes the two coordinates trade places. Cross out the point made by swapping them."
+        ],
+        "itemHints": [
+          "A mirror in an axis never makes the two coordinates trade places. Cross out the point made by swapping them."
+        ],
+        "explanation": "A mirror in the x-axis flips the sign of y, giving (3, −4). (−3, 4) is tempting if you use the y-axis as the mirror and change the sign of x.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-a-q12": {
+      "before": {
+        "prompt": "Which point is 3 units to the left of the origin on the x-axis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "(−3, 0)"
+          },
+          {
+            "id": "b",
+            "text": "(3, 0)"
+          },
+          {
+            "id": "c",
+            "text": "(0, 3)"
+          },
+          {
+            "id": "d",
+            "text": "(0, −3)"
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "Walking left along the x-axis never lifts you upwards. So the choice raised above the origin fails."
+        ],
+        "itemHints": [
+          "Walking left along the x-axis never lifts you upwards. So the choice raised above the origin fails."
+        ],
+        "explanation": "Left on the x-axis means negative x: (−3, 0). (3, 0) is tempting if you name a quadrant or an axis instead of the single point (0, 0) where the axes meet.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "Which point is 3 units to the left of the origin on the x-axis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "(−3, 0)"
+          },
+          {
+            "id": "b",
+            "text": "(3, 0)"
+          },
+          {
+            "id": "c",
+            "text": "(0, 3)"
+          },
+          {
+            "id": "d",
+            "text": "(0, −3)"
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "Walking left along the x-axis never lifts you upwards. So the choice raised above the origin fails."
+        ],
+        "itemHints": [
+          "Walking left along the x-axis never lifts you upwards. So the choice raised above the origin fails."
+        ],
+        "explanation": "Left of the origin means negative x, so the point is (−3, 0). (3, 0) is tempting if you forget that left means a minus sign.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-a-q15": {
+      "before": {
+        "prompt": "The point (0, −5) is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "in quadrant III"
+          },
+          {
+            "id": "b",
+            "text": "in quadrant IV"
+          },
+          {
+            "id": "c",
+            "text": "on the positive x-axis"
+          },
+          {
+            "id": "d",
+            "text": "on the negative y-axis"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "The second number in this pair is not 0, so the point is not on the x-axis. Rule out that option."
+        ],
+        "itemHints": [
+          "The second number in this pair is not 0, so the point is not on the x-axis. Rule out that option."
+        ],
+        "explanation": "x = 0 and y < 0 means on the negative y-axis (not inside a quadrant). in quadrant III is tempting if you move the point one unit too far along an axis.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "The point (0, −5) is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "in quadrant III"
+          },
+          {
+            "id": "b",
+            "text": "in quadrant IV"
+          },
+          {
+            "id": "c",
+            "text": "on the positive x-axis"
+          },
+          {
+            "id": "d",
+            "text": "on the negative y-axis"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "The second number in this pair is not 0, so the point is not on the x-axis. Rule out that option."
+        ],
+        "itemHints": [
+          "The second number in this pair is not 0, so the point is not on the x-axis. Rule out that option."
+        ],
+        "explanation": "The point (0, −5) has x = 0 and y < 0, so it lies on the negative y-axis. \"In quadrant III\" is tempting if you treat the 0 as a negative number.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-a-q17": {
+      "before": {
+        "prompt": "Reflecting (5, −2) in the y-axis gives…",
+        "options": [
+          {
+            "id": "a",
+            "text": "(5, 2)"
+          },
+          {
+            "id": "b",
+            "text": "(−5, −2)"
+          },
+          {
+            "id": "c",
+            "text": "(−5, 2)"
+          },
+          {
+            "id": "d",
+            "text": "(2, −5)"
+          }
+        ],
+        "answerId": "b",
+        "servedHints": [
+          "Turning the point halfway round the origin is a different move from a mirror in the y-axis. Cross out the point that turn gives."
+        ],
+        "itemHints": [
+          "Turning the point halfway round the origin is a different move from a mirror in the y-axis. Cross out the point that turn gives."
+        ],
+        "explanation": "y-axis reflection flips the sign of x. (5, 2) is tempting if you set y = 0 (the x-axis) instead of x = 0.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "Reflecting (5, −2) in the y-axis gives…",
+        "options": [
+          {
+            "id": "a",
+            "text": "(5, 2)"
+          },
+          {
+            "id": "b",
+            "text": "(−5, −2)"
+          },
+          {
+            "id": "c",
+            "text": "(−5, 2)"
+          },
+          {
+            "id": "d",
+            "text": "(2, −5)"
+          }
+        ],
+        "answerId": "b",
+        "servedHints": [
+          "Turning the point halfway round the origin is a different move from a mirror in the y-axis. Cross out the point that turn gives."
+        ],
+        "itemHints": [
+          "Turning the point halfway round the origin is a different move from a mirror in the y-axis. Cross out the point that turn gives."
+        ],
+        "explanation": "A mirror in the y-axis flips the sign of x, giving (−5, −2). (5, 2) is tempting if you mirror in the x-axis instead, which changes the sign of y.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-a-q24": {
+      "before": {
+        "prompt": "The vertical line through (−2, 5) has equation…",
+        "options": [
+          {
+            "id": "a",
+            "text": "y = −2"
+          },
+          {
+            "id": "b",
+            "text": "y = 5"
+          },
+          {
+            "id": "c",
+            "text": "x = 5"
+          },
+          {
+            "id": "d",
+            "text": "x = −2"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "The given point lies to the left of the y-axis. A vertical line through it can't be on the right, so cross out that choice."
+        ],
+        "itemHints": [
+          "The given point lies to the left of the y-axis. A vertical line through it can't be on the right, so cross out that choice."
+        ],
+        "explanation": "A vertical line has constant x-coordinate: x = −2. y = −2 is tempting if you use the y-value from the point (−2, 5) as if the line were horizontal; a vertical line keeps x fixed, so the equation is x = −2.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "The vertical line through (−2, 5) has equation…",
+        "options": [
+          {
+            "id": "a",
+            "text": "y = −2"
+          },
+          {
+            "id": "b",
+            "text": "y = 5"
+          },
+          {
+            "id": "c",
+            "text": "x = 5"
+          },
+          {
+            "id": "d",
+            "text": "x = −2"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "The given point lies to the left of the y-axis. A vertical line through it can't be on the right, so cross out that choice."
+        ],
+        "itemHints": [
+          "The given point lies to the left of the y-axis. A vertical line through it can't be on the right, so cross out that choice."
+        ],
+        "explanation": "A vertical line keeps x fixed, so its equation is x = −2. y = 5 is tempting if you keep the y-value instead, which gives a horizontal line.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-b-q01": {
+      "before": {
+        "prompt": "The Cartesian plane is also called the…",
+        "options": [
+          {
+            "id": "a",
+            "text": "coordinate plane"
+          },
+          {
+            "id": "b",
+            "text": "number line only"
+          },
+          {
+            "id": "c",
+            "text": "quadrant line"
+          },
+          {
+            "id": "d",
+            "text": "ray plane"
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "This plane is made from two axes that cross. A name that speaks of a single axis by itself is wrong, so cross it out."
+        ],
+        "itemHints": [
+          "This plane is made from two axes that cross. A name that speaks of a single axis by itself is wrong, so cross it out."
+        ],
+        "explanation": "It is the coordinate (or Cartesian) plane. number line only is tempting if you swap x and y or misread a quadrant; the correct result is coordinate plane.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "The Cartesian plane is also called the…",
+        "options": [
+          {
+            "id": "a",
+            "text": "coordinate plane"
+          },
+          {
+            "id": "b",
+            "text": "number line only"
+          },
+          {
+            "id": "c",
+            "text": "quadrant line"
+          },
+          {
+            "id": "d",
+            "text": "ray plane"
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "This plane is made from two axes that cross. A name that speaks of a single axis by itself is wrong, so cross it out."
+        ],
+        "itemHints": [
+          "This plane is made from two axes that cross. A name that speaks of a single axis by itself is wrong, so cross it out."
+        ],
+        "explanation": "The Cartesian plane is also called the coordinate plane, since every point on it has coordinates. Quadrant line is tempting if you name it after the four quadrants the axes cut it into.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-b-q04": {
+      "before": {
+        "prompt": "The distance of (−5, 0) from the origin is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "5"
+          },
+          {
+            "id": "b",
+            "text": "−5"
+          },
+          {
+            "id": "c",
+            "text": "0"
+          },
+          {
+            "id": "d",
+            "text": "25"
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "Only the origin itself is no distance from the origin. This point is not the origin, so cross out the choice that says no distance."
+        ],
+        "itemHints": [
+          "Only the origin itself is no distance from the origin. This point is not the origin, so cross out the choice that says no distance."
+        ],
+        "explanation": "Distance is absolute: 5 units along the x-axis. 0 is tempting if you name a quadrant or an axis instead of the single point (0, 0) where the axes meet.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "The distance of (−5, 0) from the origin is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "5"
+          },
+          {
+            "id": "b",
+            "text": "−5"
+          },
+          {
+            "id": "c",
+            "text": "0"
+          },
+          {
+            "id": "d",
+            "text": "25"
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "Only the origin itself is no distance from the origin. This point is not the origin, so cross out the choice that says no distance."
+        ],
+        "itemHints": [
+          "Only the origin itself is no distance from the origin. This point is not the origin, so cross out the choice that says no distance."
+        ],
+        "explanation": "Distance is never negative, so (−5, 0) is 5 units from the origin. −5 is tempting if you keep the minus sign of the x-coordinate.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-b-q15": {
+      "before": {
+        "prompt": "The horizontal line through (5, −2) has equation…",
+        "options": [
+          {
+            "id": "a",
+            "text": "x = 5"
+          },
+          {
+            "id": "b",
+            "text": "x = −2"
+          },
+          {
+            "id": "c",
+            "text": "y = −2"
+          },
+          {
+            "id": "d",
+            "text": "y = 5"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Below the x-axis is where the given point sits, so no flat line through it can sit higher up. Strike the choice that would."
+        ],
+        "itemHints": [
+          "Below the x-axis is where the given point sits, so no flat line through it can sit higher up. Strike the choice that would."
+        ],
+        "explanation": "Horizontal lines have constant y. x = 5 is tempting if you write a vertical line (constant x) instead of a horizontal line (constant y).",
+        "figure": null
+      },
+      "after": {
+        "prompt": "The horizontal line through (5, −2) has equation…",
+        "options": [
+          {
+            "id": "a",
+            "text": "x = 5"
+          },
+          {
+            "id": "b",
+            "text": "x = −2"
+          },
+          {
+            "id": "c",
+            "text": "y = −2"
+          },
+          {
+            "id": "d",
+            "text": "y = 5"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Below the x-axis is where the given point sits, so no flat line through it can sit higher up. Strike the choice that would."
+        ],
+        "itemHints": [
+          "Below the x-axis is where the given point sits, so no flat line through it can sit higher up. Strike the choice that would."
+        ],
+        "explanation": "A horizontal line keeps y fixed, so its equation is y = −2. x = 5 is tempting if you write a vertical line (constant x) instead of a horizontal line (constant y).",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-b-q17": {
+      "before": {
+        "prompt": "Which point is the reflection of (0, 4) in the x-axis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "(0, −4)"
+          },
+          {
+            "id": "b",
+            "text": "(4, 0)"
+          },
+          {
+            "id": "c",
+            "text": "(−4, 0)"
+          },
+          {
+            "id": "d",
+            "text": "(0, 4)"
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "A point off the mirror line always moves when reflected. This one is off the x-axis, so the unchanged point is wrong."
+        ],
+        "itemHints": [
+          "A point off the mirror line always moves when reflected. This one is off the x-axis, so the unchanged point is wrong."
+        ],
+        "explanation": "Flip y: (0, −4). (4, 0) is tempting if you set x = 0 (the y-axis) instead of y = 0.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "Which point is the reflection of (0, 4) in the x-axis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "(0, −4)"
+          },
+          {
+            "id": "b",
+            "text": "(4, 0)"
+          },
+          {
+            "id": "c",
+            "text": "(−4, 0)"
+          },
+          {
+            "id": "d",
+            "text": "(0, 4)"
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "A point off the mirror line always moves when reflected. This one is off the x-axis, so the unchanged point is wrong."
+        ],
+        "itemHints": [
+          "A point off the mirror line always moves when reflected. This one is off the x-axis, so the unchanged point is wrong."
+        ],
+        "explanation": "A mirror in the x-axis flips the sign of y, giving (0, −4). (4, 0) is tempting if you swap the two numbers of (0, 4) instead.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-b-q22": {
+      "before": {
+        "prompt": "A point with zero abscissa and positive ordinate lies…",
+        "options": [
+          {
+            "id": "a",
+            "text": "on the positive x-axis"
+          },
+          {
+            "id": "b",
+            "text": "on the positive y-axis"
+          },
+          {
+            "id": "c",
+            "text": "in quadrant I"
+          },
+          {
+            "id": "d",
+            "text": "in quadrant II"
+          }
+        ],
+        "answerId": "b",
+        "servedHints": [
+          "Left of the y-axis needs an abscissa below zero. Here it is exactly zero, so the top-left quadrant is out."
+        ],
+        "itemHints": [
+          "Left of the y-axis needs an abscissa below zero. Here it is exactly zero, so the top-left quadrant is out."
+        ],
+        "explanation": "x = 0, y > 0 → positive y-axis. on the positive x-axis is tempting if you set x = 0 (the y-axis) instead of y = 0.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "A point with zero abscissa and positive ordinate lies…",
+        "options": [
+          {
+            "id": "a",
+            "text": "on the positive x-axis"
+          },
+          {
+            "id": "b",
+            "text": "on the positive y-axis"
+          },
+          {
+            "id": "c",
+            "text": "in quadrant I"
+          },
+          {
+            "id": "d",
+            "text": "in quadrant II"
+          }
+        ],
+        "answerId": "b",
+        "servedHints": [
+          "Left of the y-axis needs an abscissa below zero. Here it is exactly zero, so the top-left quadrant is out."
+        ],
+        "itemHints": [
+          "Left of the y-axis needs an abscissa below zero. Here it is exactly zero, so the top-left quadrant is out."
+        ],
+        "explanation": "Zero abscissa and positive ordinate put the point on the positive y-axis. \"On the positive x-axis\" is tempting if you think x = 0 puts a point on the x-axis.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-b-q23": {
+      "before": {
+        "prompt": "Which pair of points are symmetric about the y-axis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "(2, 3) and (2, −3)"
+          },
+          {
+            "id": "b",
+            "text": "(2, 3) and (−2, −3)"
+          },
+          {
+            "id": "c",
+            "text": "(2, 3) and (−2, 3)"
+          },
+          {
+            "id": "d",
+            "text": "(2, 3) and (3, 2)"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Swapping the two numbers of a point mirrors it in the slanted line y = x, not in an axis. That pair is out."
+        ],
+        "itemHints": [
+          "Swapping the two numbers of a point mirrors it in the slanted line y = x, not in an axis. That pair is out."
+        ],
+        "explanation": "y-axis symmetry flips x only: (2,3) ↔ (−2,3). (2, 3) and (2, −3) is tempting if you set y = 0 (the x-axis) instead of x = 0.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "Which pair of points are symmetric about the y-axis?",
+        "options": [
+          {
+            "id": "a",
+            "text": "(2, 3) and (2, −3)"
+          },
+          {
+            "id": "b",
+            "text": "(2, 3) and (−2, −3)"
+          },
+          {
+            "id": "c",
+            "text": "(2, 3) and (−2, 3)"
+          },
+          {
+            "id": "d",
+            "text": "(2, 3) and (3, 2)"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Swapping the two numbers of a point mirrors it in the slanted line y = x, not in an axis. That pair is out."
+        ],
+        "itemHints": [
+          "Swapping the two numbers of a point mirrors it in the slanted line y = x, not in an axis. That pair is out."
+        ],
+        "explanation": "Symmetry about the y-axis flips the sign of x: (2, 3) and (−2, 3). (2, 3) and (2, −3) is tempting because that pair is symmetric about the x-axis, not the y-axis.",
+        "figure": null
+      }
+    },
+    "g9-maths-coord-b-q24": {
+      "before": {
+        "prompt": "The origin is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "in quadrant I only"
+          },
+          {
+            "id": "b",
+            "text": "not a point of the plane"
+          },
+          {
+            "id": "c",
+            "text": "only on the x-axis, not the y-axis"
+          },
+          {
+            "id": "d",
+            "text": "the intersection of the axes"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "The origin has its own pair of coordinates and can be marked like any other spot. Cross out the choice that denies this."
+        ],
+        "itemHints": [
+          "The origin has its own pair of coordinates and can be marked like any other spot. Cross out the choice that denies this."
+        ],
+        "explanation": "Origin is where both axes meet and belongs to both. in quadrant I only is tempting if you name a quadrant or an axis instead of the single point (0, 0) where the axes meet.",
+        "figure": null
+      },
+      "after": {
+        "prompt": "The origin is…",
+        "options": [
+          {
+            "id": "a",
+            "text": "in quadrant I only"
+          },
+          {
+            "id": "b",
+            "text": "not a point of the plane"
+          },
+          {
+            "id": "c",
+            "text": "only on the x-axis, not the y-axis"
+          },
+          {
+            "id": "d",
+            "text": "the intersection of the axes"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "The origin has its own pair of coordinates and can be marked like any other spot. Cross out the choice that denies this."
+        ],
+        "itemHints": [
+          "The origin has its own pair of coordinates and can be marked like any other spot. Cross out the choice that denies this."
+        ],
+        "explanation": "The origin is the intersection of the axes, so it lies on both axes. \"In quadrant I only\" is tempting if you think 0 counts as positive, so (0, 0) seems to have two positive coordinates.",
+        "figure": null
+      }
+    }
+  }
+}
