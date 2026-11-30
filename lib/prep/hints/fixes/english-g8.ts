@@ -70,7 +70,7 @@ export const G8_ENGLISH_HINT_FIXES: Record<string, HintOverlay> = {
   "g8-eng-ch01-a-q20": ["\"my roots run under every house\" comes just before this line.", "\"standing on my side\" can mean resting on the roots and also being on the tree's team."],
   "g8-eng-ch01-a-q21": ["\"they measure me in feet\" — what do the planners look at, and what do they ignore?", "Compare this with all the memories and shelter the tree has given the town."],
   "g8-eng-ch01-a-q22": ["Look at the last words of the four lines in each stanza: eye / sky / words / birds.", "Check whether lines 1 and 2 rhyme with each other, and lines 3 and 4 with each other."],
-  "g8-eng-ch01-a-q23": ["Sum up each text in one plain sentence of your own, then test every option against both summaries, not just one."],
+  "g8-eng-ch01-a-q23": ["Write one plain sentence of your own for the story and one for the poem. An idea counts only if both sentences support it."],
   "g8-eng-ch01-a-q24": ["Picture a single strand of hair lying near the camera.", "The scratch is so small that Tanvi still likes the phone — how wide is it?"],
   "g8-eng-ch01-b-q01": ["Find the line about \"The showroom in the mall\" in paragraph two.", "The showroom said \"not worth repairing\" and suggested something else."],
   "g8-eng-ch01-b-q02": ["Notice the words \"as thick as\" comparing the glasses to bottle bottoms.", "Ask what the comparison tells you about Hamid's lenses and his eyes."],
@@ -93,7 +93,7 @@ export const G8_ENGLISH_HINT_FIXES: Record<string, HintOverlay> = {
   "g8-eng-ch01-b-q20": ["Compare the first stanza's bullock carts with the third stanza's planning sheet.", "The poem keeps setting the old, slow world against today's quickly growing city."],
   "g8-eng-ch01-b-q21": ["\"before the tarmac\" is paired with \"before the signal's blinking eye\" — both are road things.", "The tree was there before the road was laid; what covers a modern road?"],
   "g8-eng-ch01-b-q22": ["Solder is found among \"coils of copper wire\" in a repair shop.", "Solder sits among wires in a repair shop and smells \"burnt\" — something is heated to fix parts."],
-  "g8-eng-ch01-b-q23": ["For each text, note one problem it describes and what causes it; then check each option against both texts."],
+  "g8-eng-ch01-b-q23": ["Jot down the main worry in each passage and what causes it. A shared feature must hold for the lamps and the tree alike."],
   "g8-eng-ch01-b-q24": ["The opening details are copper wire, the smell of solder and radios \"like old patients\".", "Ask what mood these details create and what they show about Hamid's work."],
   // g8-english-spoken — Speak Up: Dialogue & Debate
   "g8-eng-ch04-a-q10": ["Look at the speaker's own words just after the motion is stated.", "The speaker \"firmly support[s] this motion\" — which side of a debate supports the motion?"],
@@ -149,7 +149,7 @@ export const G8_ENGLISH_HINT_FIXES: Record<string, HintOverlay> = {
   "g8-eng-ch04-a-q08": ["Notice what Anya says right after \"Point taken\": \"Formal register it is.\""],
   "g8-eng-ch04-b-q16": ["One marker puts ideas in order; the other shows a turn against the point before."],
   "g8-eng-ch05-b-q10": ["Which detail gives the reader a real example of danger, with a time?"],
-  "g8-eng-ch05-b-q22": ["Look at what each text asks its reader to do or feel, and judge every option against both the notice and the article."],
+  "g8-eng-ch05-b-q22": ["Note how each text is laid out and whom it speaks to, then name the main job of the notice and of the article separately."],
   "g8-eng-lrach-a-q04": ["All three root words, legal, literate and logical, start with the same letter.", "Look at the first letter of each root word; some not-prefixes change their spelling to suit it."],
   "g8-eng-ch03-a-q20": ["A noun names a thing or an idea, so it can follow \"a\" or \"the\".", "Which ending turns a doing word into a naming word, like divide → division?"],
   "g8-eng-ch02-a-q15": ["In reported speech someone else tells us what Rahul said. Who does \"I\" become when you talk about Rahul?", "After \"said that\", ask whether the verb stays in the present or moves one step back in time."],
@@ -160,5 +160,5 @@ export const G8_ENGLISH_HINT_FIXES: Record<string, HintOverlay> = {
   "g8-eng-ch05-b-q17": ["Is the email mainly entertaining, announcing, editorialising, or requesting?"],
   "g8-eng-ch04-b-q08": ["Underline the line where each speech asks the house to vote, then hold every option up against those two lines."],
   "g8-eng-ch05-b-q14": ["Meera's article reports no audition date or hall; think about what she adds that Kabir Sen's notice never tries to do."],
-  "g8-eng-ch05-b-q16": ["List the two groups you must reach, the traffic police and the public, then check how far each option reaches."],
+  "g8-eng-ch05-b-q16": ["Name the two audiences in the task, the traffic police and the public. A good pair of formats reaches both of them."],
 };
