@@ -58,7 +58,7 @@ const SET_A: PrepQuestion[] = [
   },
   {
     id: "g10-sci-light-a-q05",
-    prompt: "Look at the concave mirror and the object. A concave mirror can form a real image when the object is —",
+    prompt: "A concave mirror can form a real image when the object is —",
     options: [
       { id: "a", text: "inside the mirror material" },
       { id: "b", text: "beyond the focus" },
@@ -67,8 +67,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "b",
     explanation: "A concave mirror forms a real image when the object is beyond the focus. “between pole and focus only” is tempting because the mirror gives a large, clear image there, as in a make-up mirror, and a large image is easily mistaken for a real one, but that image is virtual and erect and cannot be caught on a screen.",
-    hints: ["A concave mirror forms real images only for objects on one side of F. Which side: nearer the pole or farther?"],
-    figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 220\" role=\"img\" aria-label=\"A concave mirror faces left with P, F and C marked on the principal axis. An upright object stands at F, and a two-way arrow shows it can slide along the axis.\">\n  <rect x=\"0\" y=\"0\" width=\"320\" height=\"220\" fill=\"#ffffff\"/>\n<text x=\"160\" y=\"18\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"600\" fill=\"#111\">A concave mirror and an object</text>\n  <line x1=\"16\" y1=\"110\" x2=\"304\" y2=\"110\" stroke=\"#334155\" stroke-width=\"1\" fill=\"none\"/>\n  <path d=\"M 230.9 51.2 A 100.0 100.0 0 0 1 230.9 168.8\" fill=\"none\" stroke=\"#1e3a8a\" stroke-width=\"3\"/>  <line x1=\"234.8048096156426\" y1=\"57.00807357667951\" x2=\"242.8048096156426\" y2=\"63.00807357667951\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <line x1=\"241.35454576426008\" y1=\"69.32633569241997\" x2=\"249.35454576426008\" y2=\"75.32633569241997\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <line x1=\"246.1261695938319\" y1=\"82.43626441830008\" x2=\"254.1261695938319\" y2=\"88.43626441830008\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <line x1=\"249.02680687415705\" y1=\"96.08268990399345\" x2=\"257.02680687415705\" y2=\"102.08268990399345\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <line x1=\"250.0\" y1=\"110.0\" x2=\"258.0\" y2=\"116.0\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <line x1=\"249.02680687415705\" y1=\"123.91731009600655\" x2=\"257.02680687415705\" y2=\"129.91731009600653\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <line x1=\"246.1261695938319\" y1=\"137.56373558169992\" x2=\"254.1261695938319\" y2=\"143.56373558169992\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <line x1=\"241.35454576426008\" y1=\"150.67366430758003\" x2=\"249.35454576426008\" y2=\"156.67366430758003\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <line x1=\"234.8048096156426\" y1=\"162.99192642332048\" x2=\"242.8048096156426\" y2=\"168.99192642332048\" stroke=\"#1e3a8a\" stroke-width=\"1.2\" fill=\"none\"/>\n  <circle cx=\"250\" cy=\"110\" r=\"2.4\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1\"/>  <text x=\"262\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">P</text>\n  <circle cx=\"200.0\" cy=\"110\" r=\"2.4\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1\"/>  <text x=\"200.0\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">F</text>\n  <circle cx=\"150\" cy=\"110\" r=\"2.4\" fill=\"#111\" stroke=\"#111\" stroke-width=\"1\"/>  <text x=\"150\" y=\"128\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"11\" font-weight=\"400\" fill=\"#222\">C</text>\n  <line x1=\"200\" y1=\"110\" x2=\"200\" y2=\"74\" stroke=\"#111\" stroke-width=\"2.5\" fill=\"none\"/>  <polyline points=\"195,82 200,74 205,82\" stroke=\"#111\" stroke-width=\"2.5\" fill=\"none\"/>\n  <text x=\"200\" y=\"68\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"10\" font-weight=\"400\" fill=\"#222\">object</text>\n  <line x1=\"40\" y1=\"150\" x2=\"236\" y2=\"150\" stroke=\"#64748b\" stroke-width=\"1.5\" fill=\"none\"/>  <polyline points=\"48,146 40,150 48,154\" stroke=\"#64748b\" stroke-width=\"1.5\" fill=\"none\"/>  <polyline points=\"228,146 236,150 228,154\" stroke=\"#64748b\" stroke-width=\"1.5\" fill=\"none\"/>\n</svg>", "alt": "A concave mirror faces left with P, F and C marked on the principal axis. An upright object stands at F, and a two-way arrow shows it can slide along the axis."}
+    hints: ["A concave mirror forms real images only for objects on one side of F. Which side: nearer the pole or farther?"]
   },
   {
     id: "g10-sci-light-a-q06",
@@ -621,12 +620,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "Which phenomenon does NOT need a change of medium?",
     options: [
       { id: "a", text: "splitting of white light by a glass prism" },
-      { id: "b", text: "twinkling of stars" },
-      { id: "c", text: "reflection at a mirror in one medium" },
-      { id: "d", text: "refraction" }
+      { id: "b", text: "light passing through a clear window pane" },
+      { id: "c", text: "reflection from a polished metal surface" },
+      { id: "d", text: "the eye focusing light onto the retina" }
     ],
     answerId: "c",
-    explanation: "Reflection at a mirror sends light back into the medium it came from, so it needs no change of medium. Twinkling of stars is tempting because starlight seems to travel only through air, but warmer and cooler air layers have different optical densities, so the light refracts again and again as it crosses them. Prism splitting and refraction also need light to pass from one medium into another.",
+    explanation: "Reflection from a polished metal surface sends light back into the air it came from, so no new medium is involved. Light passing through a clear window pane is tempting because transparent glass seems to let light through as if nothing were there, but the light still goes from air into glass and then back out into air. A glass prism splits white light only because the light enters the glass, and the eye can focus only because light enters it from the air.",
     hints: ["Refraction needs two media."]
   },
   {
