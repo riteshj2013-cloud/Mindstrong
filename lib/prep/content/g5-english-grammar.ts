@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Simple future" }
     ],
     answerId: "a",
-    explanation: "\"Is + squeezing\" (am/is/are + -ing) shows an action happening at this moment. \"Right now\" is a helpful clue.",
+    explanation: "\"Is squeezing\" shows an action happening at this moment, and \"Right now\" confirms it. 'Simple present' tempts because 'is' is a present word, but the -ing form makes it continuous.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"I am counting paper cups.\"" }
     ],
     answerId: "c",
-    explanation: "\"Will + bring\" and the time word \"tomorrow\" show an action that has not happened yet.",
+    explanation: "\"Will bring\" and \"tomorrow\" show an action that has not happened yet. '\"I am counting paper cups.\"' tempts because it is going on, but it is happening now.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It is not an adjective." }
     ],
     answerId: "b",
-    explanation: "The superlative (-est or \"most\") compares three or more things. Here, his stall is compared with every stall at the mela.",
+    explanation: "\"Busiest\" compares his stall with every stall at the mela, so it is superlative. 'Comparative' tempts because it compares, but comparatives compare only two, using -er.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Zoya" }
     ],
     answerId: "d",
-    explanation: "A proper noun is the special name of a particular person, place or thing, and it begins with a capital letter.",
+    explanation: "Zoya is the special name of one person and begins with a capital letter. 'colony' tempts because it is a place, but it names no particular colony.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "How many herons hunt" }
     ],
     answerId: "a",
-    explanation: "\"Patiently\" is an adverb of manner. It answers \"How?\" They hunt by waiting calmly.",
+    explanation: "\"Patiently\" answers How?: herons hunt by waiting calmly. 'When herons hunt' tempts because hunting takes time, but the word describes the manner, not the time.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The bicycle" }
     ],
     answerId: "d",
-    explanation: "Look back at the noun just before. Grandpa says \"This bicycle took me to my first job,\" then continues talking about the same bicycle.",
+    explanation: "Grandpa has just said \"This bicycle took me to my first job,\" so \"It\" is the bicycle. 'The first job' tempts because it comes just before, but a job cannot carry anyone.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Mumbai" }
     ],
     answerId: "b",
-    explanation: "A collective noun names a group as one unit, like a flock of birds, a team of players or a bunch of keys.",
+    explanation: "A collective noun names a group as one unit, like a flock of birds. 'river' tempts because a river holds lots of water, but it is a single thing, not a group.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "honesty" }
     ],
     answerId: "d",
-    explanation: "An abstract noun names a quality or feeling you cannot touch or see, like honesty, courage or joy.",
+    explanation: "An abstract noun names a quality you cannot touch, like honesty. 'crowd' tempts because you cannot hold a crowd, but you can see it, so it is a collective noun.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "highest" }
     ],
     answerId: "d",
-    explanation: "\"The ___ in the world\" compares one thing with all others, so we need the superlative: highest.",
+    explanation: "\"In the world\" compares Everest with all others, so we need highest. 'higher' tempts because it compares, but it compares only two things.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "beautifullest" }
     ],
     answerId: "c",
-    explanation: "Long adjectives use \"more\" and \"most\" instead of -er and -est. \"Than\" tells us two things are compared.",
+    explanation: "Long adjectives use \"more\", and \"than\" compares two things. 'most beautiful' tempts because it uses the long-word pattern, but 'most' is for three or more.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "do" }
     ],
     answerId: "a",
-    explanation: "The past continuous (was/were + -ing) shows an action in progress when something else happened in the past.",
+    explanation: "\"Was doing\" shows an action in progress when the lights went out. 'did' tempts because it is past, but it shows a finished action, not one in progress.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "is going to" }
     ],
     answerId: "d",
-    explanation: "Use \"going to\" when you can see clues that something is about to happen. The dark clouds are the clue.",
+    explanation: "We use \"going to\" when clues show something is about to happen; the dark clouds are the clue. 'rains' tempts because it is about rain, but it shows a habit, not a prediction.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "were have" }
     ],
     answerId: "b",
-    explanation: "The subject is \"Each,\" which means every single one. It is singular and takes \"has,\" even though \"students\" comes just before the verb.",
+    explanation: "\"Each\" means every single one, so it takes has. 'have' tempts because students comes just before the verb, but the subject is each.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "has go" }
     ],
     answerId: "c",
-    explanation: "Two subjects joined by \"and\" make a plural subject, so the verb has no -s: they go.",
+    explanation: "Two subjects joined by \"and\" make a plural, so the verb is go. 'goes' tempts because sister sits next to the verb, but brother and sister together are plural.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "frequency" }
     ],
     answerId: "a",
-    explanation: "Adverbs of time answer \"When?\" Tomorrow, today, yesterday and soon are all adverbs of time.",
+    explanation: "Adverbs of time answer When?, and tomorrow says when. 'place' tempts because the sentence also says at the gate, but that phrase gives the place, not tomorrow.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The dog wags its tail happily." }
     ],
     answerId: "d",
-    explanation: "Singular subjects take does/has/was, and plural subjects take were. Only \"The dog wags its tail happily.\" matches its subject and verb: \"She don't\" should be \"She doesn't\", \"He have\" should be \"He has\", and \"They was\" should be \"They were\".",
+    explanation: "Each subject must match its verb, and only the dog sentence does. 'She don't like spicy food.' tempts because people say it, but she needs doesn't.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The mint leaves" }
     ],
     answerId: "d",
-    explanation: "The sentence before says Zoya will bring mint leaves. \"Them\" replaces that noun so it isn't repeated.",
+    explanation: "The sentence before says Zoya will bring mint leaves, so \"them\" means the mint leaves. 'The pots' tempts because pots are in the same sentence, but you grow plants, not pots.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Someone walking somewhere right now" }
     ],
     answerId: "a",
-    explanation: "\"Are going to + verb\" shows a future plan. It does not mean anyone is walking; the trying will happen at the mela.",
+    explanation: "\"Are going to\" with a verb shows a plan for the future. 'Someone walking somewhere right now' tempts because of the word going, but here it means will, not moving.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "are beginning" }
     ],
     answerId: "c",
-    explanation: "\"The mela\" is one thing, a singular subject. In the simple present, singular subjects take a verb ending in -s.",
+    explanation: "\"The mela\" is one thing, so the simple present verb ends in -s. 'are beginning' tempts because a mela has many people, but the subject is one mela.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "noise" }
     ],
     answerId: "a",
-    explanation: "The comparative compares two things, often with \"than.\" \"The ducks are noisier than the heron.\" Y changes to i before -er.",
+    explanation: "The comparative compares two things: the ducks are noisier than the heron. 'noisiest' tempts because it is also a comparing form, but it compares three or more.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The geese" }
     ],
     answerId: "d",
-    explanation: "The guide has just been talking about the geese honking. Neha's \"them\" points back to those birds.",
+    explanation: "The guide has just talked about the geese honking, so \"them\" means the geese. 'The children' tempts because they are also in the dialogue, but Neha is asking about birds.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Past continuous" }
     ],
     answerId: "b",
-    explanation: "\"Will + base verb\" forms the simple future. \"Tonight\" confirms the drawing hasn't happened yet.",
+    explanation: "\"Will\" with a base verb forms the simple future, and \"tonight\" confirms it. 'Present continuous' tempts because the plan is being made now, but no -ing form is used.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "is" }
     ],
     answerId: "c",
-    explanation: "\"Yesterday, Grandpa and I cleaned it.\" Regular verbs add -ed for the simple past. The others are present or future.",
+    explanation: "\"Yesterday, Grandpa and I cleaned it\" uses -ed for the past. 'stands' tempts because it describes the bicycle too, but it is present tense.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "knifs" }
     ],
     answerId: "c",
-    explanation: "Many nouns ending in -f or -fe change to -ves in the plural: knife to knives, leaf to leaves, wolf to wolves.",
+    explanation: "Many nouns ending in -fe change to -ves: knife becomes knives. 'knifes' tempts because most plurals just add -s, but -fe words usually change.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "lionest" }
     ],
     answerId: "b",
-    explanation: "Add \"-ess\" to \"lion\" to make \"lioness,\" with one n before -ess. The same pattern gives host to hostess.",
+    explanation: "Add -ess to lion with one n: lioness. 'lionness' tempts because it keeps all of lion, but the extra n is a spelling mistake.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "myself" }
     ],
     answerId: "c",
-    explanation: "Remove \"Arjun and\" to test it: \"Mother gave the sweets to me.\" After words like \"to,\" use object pronouns (me, him, her).",
+    explanation: "Remove \"Arjun and\": Mother gave the sweets to me. 'I' tempts because \"Arjun and I\" sounds polite, but after to we need the object pronoun.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "will eat" }
     ],
     answerId: "b",
-    explanation: "Dinner was in progress when the bell rang, and both happened in the past. The past continuous \"were eating\" shows the longer action.",
+    explanation: "Dinner was in progress when the bell rang, so we need were eating. 'eat' tempts because it is the base verb, but it does not show the past or an ongoing action.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "am" }
     ],
     answerId: "a",
-    explanation: "Use \"will\" for a decision or offer made at the moment of speaking. The speaker decides to help right then.",
+    explanation: "\"Will\" shows an offer decided while speaking. 'am' tempts because the offer happens now, but 'I am get' is not correct English.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "is" }
     ],
     answerId: "d",
-    explanation: "The real subject is \"bunch,\" one group, not \"bananas.\" A singular subject takes \"is.\"",
+    explanation: "The subject is \"bunch\", one group, so it takes is. 'are' tempts because bananas sits next to the verb, but bananas is not the subject.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "usually" }
     ],
     answerId: "c",
-    explanation: "The second sentence is the clue. A very careful boy would not forget things, so \"never\" is the right adverb of frequency.",
+    explanation: "A very careful boy would not forget things, so never fits. 'often' tempts because forgetting lunch is common, but it clashes with \"He is very careful.\"",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The childs are singing." }
     ],
     answerId: "b",
-    explanation: "\"Children\" is already plural, so never add -s. A plural subject takes \"are.\"",
+    explanation: "\"Children\" is already plural and takes are. 'The childrens are singing.' tempts because plurals often add -s, but children never takes an extra -s.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

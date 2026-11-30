@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Shopping malls are dishonest with their customers." }
     ],
     answerId: "a",
-    explanation: "A theme must fit the whole text. The sign, Hamid's words and Tanvi's final feeling all point to valuing patience and repair over replacement.",
+    explanation: "The sign, Hamid's words and Tanvi's final feeling all value patience and repair. 'Shopping malls are dishonest with their customers.' tempts because the showroom refuses, but it is never called dishonest.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Hyperbole" }
     ],
     answerId: "c",
-    explanation: "A simile compares using \"like\" or \"as.\" The radios waiting to be fixed are compared to patients waiting for a doctor.",
+    explanation: "\"Like\" compares the waiting radios to patients, so it is a simile. 'Metaphor' tempts because the radios are compared to patients, but a metaphor would not use like.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "was mocking Tanvi for believing the showroom" }
     ],
     answerId: "b",
-    explanation: "Tasting something strange means testing an unfamiliar thing slowly. The idea that something isn't worth repairing is foreign to him. \"Softly\" rules out anger or mockery.",
+    explanation: "Tasting something strange means slowly testing an unfamiliar idea, and \"softly\" rules out anger. 'was mocking Tanvi for believing the showroom' tempts because he repeats the phrase, but softly shows quiet disbelief.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She was becoming genuinely interested in his craft but was reluctant to say so." }
     ],
     answerId: "d",
-    explanation: "\"At first\" checking her phone, \"then\" watching him work: her reason for visiting changed. \"Without quite admitting it\" shows a growing fascination she kept to herself.",
+    explanation: "Her reason for visiting changed, and \"without quite admitting it\" hides a growing interest in his craft. 'She did not trust Hamid with her phone.' tempts because she first checked her phone, but she stayed to watch him.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Repairmen are more valuable than the objects they fix." }
     ],
     answerId: "c",
-    explanation: "He shifts the question from the object to people. Things can almost always be fixed. What's in doubt is whether we will give them the time and care.",
+    explanation: "Hamid moves the question from the object to people: will we give things time and care? 'Repairmen are more valuable than the objects they fix.' tempts because people matter in his line, but he speaks of everyone's patience.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Sarcastic" }
     ],
     answerId: "a",
-    explanation: "The phone has a scratch, yet Tanvi \"liked it better that way.\" The calm, simple sentences show she has accepted it happily.",
+    explanation: "Despite the scratch, Tanvi \"liked it better that way\", told in calm, simple sentences. 'Anxious and uncertain' tempts because a flaw remains, but she has happily accepted it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Though the shop looks worn, Hamid's commitment to his work is as strong as ever." }
     ],
     answerId: "d",
-    explanation: "The sentence sets the outer surface (faded paint) against the inner value (the promise). Time has aged the sign but not Hamid's dedication.",
+    explanation: "Faded paint is set against an unfaded promise: the sign has aged, not Hamid's dedication. 'The shop is dirty and badly maintained.' tempts because the paint is worn, but the sentence praises the promise.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To advertise a brand of shielded street lamps" }
     ],
     answerId: "b",
-    explanation: "The essay explains a problem and its effects, then offers solutions and ends with a call to value darkness. That is informing and persuading together.",
+    explanation: "The essay explains a problem and its effects, then offers solutions and a call to value darkness. 'To entertain readers with a story about grandparents' tempts because of the opening, but grandparents only begin the case.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Rivers once reflected the stars more clearly." }
     ],
     answerId: "b",
-    explanation: "Spilled salt is countless bright white grains, and a river is long and winding. Together they picture the crowded band of stars.",
+    explanation: "Spilled salt is countless white grains, and a river is long and winding: a dense band of stars. 'The night air tasted of salt.' tempts if salt is read literally, but it is a picture of the sky.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "the cause of a problem" }
     ],
     answerId: "d",
-    explanation: "A culprit is literally a wrongdoer. Here it names what is responsible for the missing stars, which the next sentence reveals is light.",
+    explanation: "A culprit is a wrongdoer; here it names what causes the missing stars, which is light. 'the victim of a problem' tempts because both words belong to crime stories, but the victim suffers rather than causes.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Disturbed human sleep" }
     ],
     answerId: "a",
-    explanation: "Check each option against the text. Birds, hatchlings and sleep are all named. Sea temperature is never mentioned, so it can't be an answer drawn from the passage.",
+    explanation: "Birds, hatchlings and sleep are all named, but sea temperature never is. 'Turtle hatchlings heading the wrong way' tempts because turtles link to the sea, but the passage does mention them.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Scientists have only just discovered it." }
     ],
     answerId: "c",
-    explanation: "The writer contrasts it with \"many forms of pollution\" that take years to undo. Switching off or shielding lights works almost at once.",
+    explanation: "Unlike pollution that takes years to undo, switching off or shielding lights works almost at once. 'It affects only large cities.' tempts because cities are the main source, but that limit is never the reason given.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Concerned but hopeful" }
     ],
     answerId: "d",
-    explanation: "The writer is worried about harm to birds, turtles and people (concerned) but stresses easy solutions and \"encouraging news\" (hopeful).",
+    explanation: "The writer worries about birds, turtles and people, yet stresses easy solutions and \"encouraging news\". 'Angry and hopeless' tempts because harm is described, but the fixes make it hopeful.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "moving slowly and gently" }
     ],
     answerId: "b",
-    explanation: "\"Pouring\" suggests a heavy, uncontrolled flow. Combined with \"whether anyone needs them or not,\" it stresses waste.",
+    explanation: "\"Pouring\" suggests a heavy, uncontrolled flow, and \"whether anyone needs them or not\" stresses waste. 'falling like rain' tempts because rain pours, but this light goes upward.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A bird nesting in the tree" }
     ],
     answerId: "c",
-    explanation: "The speaker has branches, roots and is measured \"in feet\" for a road plan. The title confirms it is the banyan speaking.",
+    explanation: "The speaker has branches and roots and is measured \"in feet\"; the title confirms the banyan speaks. 'A bird nesting in the tree' tempts because birds fill its branches, but the speaker owns the branches.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Alliteration" }
     ],
     answerId: "a",
-    explanation: "The traffic light is given a human feature, an eye that blinks. Giving human qualities to a non-human thing is personification.",
+    explanation: "The traffic light gets a human feature, a blinking eye, which is personification. 'Simile' tempts because a comparison is made, but there is no like or as.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A single owl sitting quietly" }
     ],
     answerId: "a",
-    explanation: "A parliament is a crowded hall of chattering voices. The image captures many birds calling at once in the tree's branches.",
+    explanation: "A parliament is a crowded hall of chattering voices, like many birds calling at once. 'Birds voting on whether the road should be built' tempts because parliaments vote, but the image is about noise, not decisions.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Rapid development can overlook what nature and history quietly give us." }
     ],
     answerId: "d",
-    explanation: "The tree recalls everything it has given (shelter, memories, roots), and is now reduced to an \"obstacle\" on a plan. That is the poem's tension.",
+    explanation: "The tree recalls its shelter, memories and roots, yet is reduced to an \"obstacle\" on a plan. 'Old trees should make way for wider roads.' tempts because that is the planners' view, but the poem questions it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Confused and fearful" }
     ],
     answerId: "b",
-    explanation: "The tree calmly recounts its long service, then ends with a quiet warning. It is proud and firm without raging.",
+    explanation: "The tree calmly recounts its long service, then ends with a quiet warning: proud and firm. 'Furious and threatening' tempts because of the warning, but the tree never rages.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The tree is planning revenge against the planners." }
     ],
     answerId: "c",
-    explanation: "\"Standing on my side\" has two meanings: resting on its roots, and being its supporter. The tree's loss would weaken the town in ways planners don't see.",
+    explanation: "\"Standing on my side\" means both resting on its roots and being its ally. 'The tree will fall onto the houses if it is cut.' tempts if read literally, but the loss is support, not damage.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "They have already cut the tree down." }
     ],
     answerId: "c",
-    explanation: "Measuring \"in feet\" reduces a living, history-filled tree to numbers on a plan. The contrast with the earlier stanzas shows what they ignore.",
+    explanation: "Measuring \"in feet\" reduces a living, history-filled tree to numbers on a plan. 'They think the tree is too short to matter.' tempts because feet measure height, but they see it as something to remove.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "aaaa" }
     ],
     answerId: "a",
-    explanation: "The lines rhyme in pairs: eye/sky, words/birds. Two rhyming couplets give aabb.",
+    explanation: "The lines rhyme in pairs, eye/sky and words/birds, which gives aabb. 'abab' tempts because it also uses two rhymes, but there the rhymes alternate.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a scratch caused by hair" }
     ],
     answerId: "b",
-    explanation: "\"Hairline\" means as thin as a hair. It's a small flaw, which is why Tanvi can happily accept it.",
+    explanation: "\"Hairline\" means as thin as a hair, a small flaw Tanvi can accept. 'a scratch caused by hair' tempts if the word is split literally, but hair cannot scratch a phone.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Buy a screen protector" }
     ],
     answerId: "b",
-    explanation: "The showroom said the phone was \"not worth repairing\" and \"suggested a newer model.\" That is the throwaway attitude the story questions.",
+    explanation: "The showroom said the phone was \"not worth repairing\" and suggested a newer model. 'Pay for an expensive repair' tempts because repair is discussed, but the showroom refused to repair it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A simile stressing his very thick lenses and weak eyesight" }
     ],
     answerId: "d",
-    explanation: "\"As... as\" signals a simile. Thick lenses suggest poor eyesight, which makes his delicate repair work even more impressive.",
+    explanation: "\"As… as\" signals a simile, and thick lenses suggest weak eyesight. 'Hyperbole showing that he is completely blind' tempts because the image is exaggerated, but he can still see to repair.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Second person" }
     ],
     answerId: "a",
-    explanation: "The narrator uses \"she,\" \"he\" and the characters' names, never \"I.\" A narrator outside the story is third person.",
+    explanation: "The narrator uses \"she\", \"he\" and names, never \"I\", so the story is told in the third person. 'First person, by Tanvi' tempts because we follow her thoughts, but she never narrates.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "eager and restless" }
     ],
     answerId: "c",
-    explanation: "As an adjective, \"patient\" means calmly waiting. The writer also plays on the noun \"patients\" in the simile that follows.",
+    explanation: "As an adjective, patient means calmly waiting, with a play on \"patients\" in the simile. 'ill and needing treatment' tempts because of that pun, but it is the noun meaning, not this one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The showroom had been right all along." }
     ],
     answerId: "a",
-    explanation: "The third paragraph states it directly. Spotting such stated details is the first step before making deeper inferences.",
+    explanation: "The third paragraph says most broken things are one small fault from working again. 'New phones are cheaper than repairs.' tempts because the showroom pushed a new phone, but Tanvi learns the opposite.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The repair has given the phone a story, making it feel truly hers." }
     ],
     answerId: "d",
-    explanation: "The writer stresses \"it was hers.\" After three days with Hamid, the scratch is a reminder of what she learned, not a flaw. The text gives no hint about money or fashion.",
+    explanation: "After three days with Hamid, the scratch reminds Tanvi of what she learned, so the phone feels truly hers. 'She could not afford a new phone anyway.' tempts as a practical reason, but money is never mentioned.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Radios of the Past" }
     ],
     answerId: "b",
-    explanation: "A good title points to the theme. \"Worth the Patience\" echoes Hamid's key line and the story's message about care and repair.",
+    explanation: "\"Worth the Patience\" echoes Hamid's key line and the story's message about care and repair. 'Radios of the Past' tempts because radios fill the shop, but they are only a setting detail.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To prove that older people have better eyesight" }
     ],
     answerId: "c",
-    explanation: "The opening hook makes the issue personal and sets up a contrast between then (a crowded sky) and now (a few stars).",
+    explanation: "The opening makes the issue personal and contrasts a crowded sky then with a few stars now. 'To change the topic to family history' tempts because grandparents appear, but the essay stays on light.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Artificial light misleads them away from the moonlit sea." }
     ],
     answerId: "d",
-    explanation: "The writer contrasts \"bright roads\" with \"the moonlit sea.\" The hatchlings head for the brightest light, so artificial light sends them the wrong way.",
+    explanation: "\"Bright roads\" are set against \"the moonlit sea\"; hatchlings follow the brightest light. 'The roads are warmer than the sand.' tempts as a natural reason, but the passage blames light, not warmth.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Hunt for prey" }
     ],
     answerId: "a",
-    explanation: "To navigate is to plan and follow a route. The stars act as the birds' map.",
+    explanation: "To navigate is to find and follow a route, with the stars as a map. 'Sing at night' tempts because birds and night appear together, but navigation is about direction.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Darkness is dangerous and should be avoided." }
     ],
     answerId: "c",
-    explanation: "The writer suggests shielded lamps and timers, not total darkness, so A goes too far. The effects reach \"far beyond astronomy,\" which rules out B.",
+    explanation: "The writer suggests shielded lamps and timers to protect wildlife and people. 'Cities should switch off all lights at night.' tempts because switching off helps, but the writer never asks for total darkness.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "It warns readers about crime at night." }
     ],
     answerId: "b",
-    explanation: "We usually see darkness as something to remove. \"It turns out\" signals a surprising reversal that the essay's evidence has earned.",
+    explanation: "We usually see darkness as something to remove; \"it turns out\" signals an earned reversal. 'It warns readers about crime at night.' tempts because darkness is linked with danger, but the line praises darkness.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Buildings are only lit at night." }
     ],
     answerId: "a",
-    explanation: "\"Whether anyone needs them or not\" points to lights left on without purpose, which is waste. This supports the later advice to switch them off.",
+    explanation: "\"Whether anyone needs them or not\" points to purposeless, wasteful lighting. 'People need more light at night.' tempts because need is mentioned, but the phrase says the light is not needed.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To describe what grandparents remember" }
     ],
     answerId: "c",
-    explanation: "Paragraph 1 introduces the problem, paragraph 2 gives its cause (our light) and effects (birds, turtles, sleep), and paragraph 3 offers solutions.",
+    explanation: "Paragraph 2 gives the cause, our light, and the effects on birds, turtles and sleep. 'To offer solutions to the problem' tempts because solutions are in the essay, but they come in paragraph 3.",
     hints: ["Paragraph two names \"the culprit\" and then lists birds, turtles and sleep.", "Compare paragraphs two and three of the passage: which lists harms, and which lists fixes?"]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Wishes on threads of red and gold" }
     ],
     answerId: "d",
-    explanation: "\"They hung their wishes on my branches, threads of red and gold.\" Tying threads to sacred trees with a wish is a familiar custom across India.",
+    explanation: "\"They hung their wishes on my branches, threads of red and gold\", a familiar Indian custom. 'Lanterns for festivals' tempts because red and gold suggest festivals, but the poem names wishes on threads.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "sweet and peaceful" }
     ],
     answerId: "b",
-    explanation: "A hive hums with ceaseless movement. \"Never sleeps\" adds that the city is busy day and night.",
+    explanation: "A hive hums with ceaseless movement, and \"never sleeps\" adds day-and-night busyness. 'full of bees' tempts if the simile is read literally, but the city is only compared to a hive.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"I have been a home to monkeys\"" }
     ],
     answerId: "c",
-    explanation: "Alliteration repeats the same opening sound in nearby words. The hard \"c\" in concrete, climbs and creeps mimics the steady, grinding advance of construction.",
+    explanation: "The hard 'c' in concrete, climbs and creeps repeats an opening sound, mimicking construction's advance. '\"I have been a home to monkeys\"' tempts because of the repeated h, but those sounds are not close together.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The tree has been officially protected." }
     ],
     answerId: "b",
-    explanation: "On a planning sheet, a line drawn through something shows where a road will go. Coming right after \"obstacle,\" it means the tree is set to be cut.",
+    explanation: "A line drawn through something on a planning sheet shows where a road will go; after \"obstacle\" it marks the tree for cutting. 'The tree marks the town's boundary.' tempts because lines mark borders, but this line crosses the tree.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "It wants to reveal the secrets." }
     ],
     answerId: "a",
-    explanation: "People confided in the tree as if it were a friend. This adds to the sense of shared history the planners ignore.",
+    explanation: "People confided in the tree like a friend, so it is a silent, trusted witness. 'It wants to reveal the secrets.' tempts because it mentions them, but it only remembers, adding to the shared history.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A slow, rooted past versus a fast-expanding present" }
     ],
     answerId: "d",
-    explanation: "Bullock carts and sheltered vendors give way to tarmac, a never-sleeping city and widening roads. The tree's rootedness stands against hurried growth.",
+    explanation: "Bullock carts and vendors give way to tarmac and a never-sleeping city: rooted past against hurried growth. 'Summer versus winter' tempts because summer is mentioned, but no winter contrast runs through the poem.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The hard surface of a road" }
     ],
     answerId: "d",
-    explanation: "Tarmac is the black material used to surface roads. The tree existed before the road was built, which shows its age.",
+    explanation: "Tarmac is the black surface used on roads; the tree is older than the road. 'The bark of a tree' tempts because the speaker is a tree, but tarmac is something laid around it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A cleaning liquid for screens" }
     ],
     answerId: "c",
-    explanation: "The setting (copper wire, radios, repairs) is the clue. Don't confuse \"solder\" with its near-homophone \"soldier.\"",
+    explanation: "Copper wire, radios and repairs show solder is a metal melted to join parts. 'A uniformed member of the army' tempts because solder sounds like soldier, but a smell in a repair shop is not a person.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To teach readers how to repair radios" }
     ],
     answerId: "a",
-    explanation: "Sensory details build atmosphere. \"Sweet\" and \"patient\" make the shop feel lived-in and caring, which prepares us for Hamid's philosophy.",
+    explanation: "Sensory details like \"sweet\" and \"patient\" make the shop warm, preparing us for Hamid's philosophy. 'To criticise how untidy the shop is' tempts because the shop is crowded, but the words are affectionate.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

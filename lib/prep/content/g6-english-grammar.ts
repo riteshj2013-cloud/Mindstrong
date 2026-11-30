@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "No article" }
     ],
     answerId: "c",
-    explanation: "Mountain ranges take the: the Himalayas.",
+    explanation: "Mountain ranges take 'the': the Himalayas. 'No article' tempts because names of single mountains drop it, but a range like the Himalayas needs 'the'.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "wrote" }
     ],
     answerId: "d",
-    explanation: "Write → wrote (past) → written (past participle).",
+    explanation: "Write becomes wrote in the past, written as the past participle. 'writed' tempts because many verbs add -ed, but write is irregular.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "myself" }
     ],
     answerId: "c",
-    explanation: "Subject position needs I: Ravi and I.",
+    explanation: "The subject position needs I: Ravi and I are partners. 'me' tempts because 'Ravi and me' is common in speech, but me is an object pronoun.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She is walking home." }
     ],
     answerId: "a",
-    explanation: "Will walk marks future time.",
+    explanation: "\"Will walk\" marks future time. 'She is walking home.' tempts because the continuous can describe plans, but on its own it shows an action happening now.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "be" }
     ],
     answerId: "b",
-    explanation: "Neither is singular → is.",
+    explanation: "\"Neither\" means not either one, so it is singular: is. 'are' tempts because answers sits next to the verb, but the subject is neither.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "on" }
     ],
     answerId: "d",
-    explanation: "On the table is the usual preposition for surface contact.",
+    explanation: "\"On\" shows contact with a surface: on the table. 'in' tempts because the book is placed somewhere, but in means inside, as in a drawer.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Stopping the rain." }
     ],
     answerId: "a",
-    explanation: "The rain stopped has a subject and a finite verb.",
+    explanation: "\"The rain stopped\" has a subject and a finite verb. 'When the rain stopped.' tempts because it has both too, but 'when' leaves it waiting for a main clause.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "or" }
     ],
     answerId: "a",
-    explanation: "Because shows reason.",
+    explanation: "\"Because\" gives the reason for staying home. 'but' tempts because it joins two clauses, but it signals contrast, not reason.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "be" }
     ],
     answerId: "c",
-    explanation: "Treated as one dish → singular is.",
+    explanation: "Bread and butter is treated as one dish, so it takes is. 'are' tempts because 'and' usually makes a plural, but here the pair names a single meal.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "team" }
     ],
     answerId: "d",
-    explanation: "Team names a group — a collective noun.",
+    explanation: "\"Team\" names a group as one unit. 'player' tempts because it is linked to teams, but it names just one person.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "have" }
     ],
     answerId: "a",
-    explanation: "News is singular in agreement → is.",
+    explanation: "\"News\" takes a singular verb: is. 'are' tempts because news ends in -s, but it is not a plural noun.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "brilliant" }
     ],
     answerId: "b",
-    explanation: "Wow! expresses sudden feeling — an interjection.",
+    explanation: "\"Wow!\" expresses sudden feeling, so it is an interjection. 'brilliant' tempts because it shows strong feeling too, but it is an adjective describing the catch.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "will finish" }
     ],
     answerId: "c",
-    explanation: "Yesterday marks past → finished.",
+    explanation: "\"Yesterday\" marks the past, so finished. 'will finish' tempts because 'before dinner' sounds like a plan, but yesterday is already over.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "This book is hers." }
     ],
     answerId: "d",
-    explanation: "Hers is the possessive pronoun form.",
+    explanation: "\"Hers\" is the possessive pronoun that can stand alone. 'This book is her.' tempts because her shows ownership before a noun, but alone it needs hers.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "is living" }
     ],
     answerId: "a",
-    explanation: "Friends is plural → live.",
+    explanation: "\"Friends\" is plural, so the verb is live. 'lives' tempts because most present verbs with -s look right, but -s is for one person.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "be" }
     ],
     answerId: "b",
-    explanation: "With either…or, the verb agrees with the nearer subject: brothers → are.",
+    explanation: "With either…or, the verb agrees with the nearer subject, brothers: are. 'is' tempts because Rina is singular, but she is not nearest the verb.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "myself" }
     ],
     answerId: "b",
-    explanation: "After let, use object form me.",
+    explanation: "After let, use the object form: let me. 'I' tempts because the speaker is the one helping, but let takes an object pronoun.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "She will write a letter." }
     ],
     answerId: "c",
-    explanation: "Is writing shows an action in progress.",
+    explanation: "\"Is writing\" shows an action in progress. 'She writes a letter.' tempts because it is present too, but it shows a habit, not an ongoing action.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "bus" }
     ],
     answerId: "a",
-    explanation: "Or joins alternatives — a conjunction.",
+    explanation: "\"Or\" joins the two choices: hurry, or miss the bus. 'Hurry' tempts because it opens the sentence, but it is a verb, not a joining word.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "more heavier" }
     ],
     answerId: "b",
-    explanation: "Comparing two materials → heavier.",
+    explanation: "\"Than\" compares two materials, so we need heavier. 'more heavier' tempts because 'more' also compares, but heavier already includes it, so using both is wrong.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The child are sleeping." }
     ],
     answerId: "c",
-    explanation: "Child → children; verb becomes are.",
+    explanation: "Child becomes children, and the verb becomes are. 'The childrens is sleeping.' tempts because plurals often add -s, but children is already plural.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Where is my bat?" }
     ],
     answerId: "d",
-    explanation: "Where is my bat? asks a question.",
+    explanation: "\"Where is my bat?\" asks a question. 'What a catch!' tempts because it starts with a question word, but it is an exclamation, not a question.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "writing" }
     ],
     answerId: "a",
-    explanation: "Has takes the past participle written.",
+    explanation: "\"Has\" takes the past participle: written. 'wrote' tempts because it is a past form, but it cannot follow has.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "None" }
     ],
     answerId: "b",
-    explanation: "A magazine receives the action — the object.",
+    explanation: "A magazine receives the action of borrowing, so it is the object. 'Kabir' tempts because he is the important noun, but he does the borrowing, so he is the subject.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "several" }
     ],
     answerId: "c",
-    explanation: "Milk is uncountable → much.",
+    explanation: "Milk is uncountable, so it takes much. 'many' tempts because it also means a large amount, but it goes with countable nouns like bottles.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Please return the books in ten days." }
     ],
     answerId: "d",
-    explanation: "Please return… gives a polite command/request.",
+    explanation: "\"Please return…\" gives a polite command, so it is imperative. 'Are the books new?' tempts because it is about the same books, but it asks a question.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "what" }
     ],
     answerId: "a",
-    explanation: "Who refers to people.",
+    explanation: "\"Who\" refers to people, like the girl. 'which' tempts because it is also a relative pronoun, but it refers to things and animals.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "were" }
     ],
     answerId: "c",
-    explanation: "Committee as one body → has.",
+    explanation: "The committee acts as one body, so it takes has. 'have' tempts because a committee has many members, but here they decide as one unit.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "practising" }
     ],
     answerId: "a",
-    explanation: "First conditional: if + present, will + verb.",
+    explanation: "First conditional: if with the present, then will with a verb. 'practise' tempts because it matches the present 'rains', but the result clause needs will.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "therefore" }
     ],
     answerId: "b",
-    explanation: "However introduces a contrast, like but.",
+    explanation: "\"However\" introduces a contrast, like but. 'therefore' tempts because it is also a linking word, but it shows a result, not a contrast.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a-c-b" }
     ],
     answerId: "c",
-    explanation: "She bought a red ribbon.",
+    explanation: "She bought a red ribbon: subject and verb, then the article and adjective, then the noun. 'a-b-c' tempts because it keeps the given order, but it opens with 'a red'.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Wow! That catch was brilliant." }
     ],
     answerId: "d",
-    explanation: "Interjection takes ! and the next sentence starts with a capital.",
+    explanation: "An interjection takes '!', and the next sentence starts with a capital. 'Wow. that catch was brilliant' tempts because it separates Wow, but it uses a full stop and a small letter.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   }
 ];

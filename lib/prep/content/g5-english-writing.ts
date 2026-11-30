@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A lost geometry box" }
     ],
     answerId: "a",
-    explanation: "The heading and body announce Library Week events and how to join.",
+    explanation: "The heading and body announce Library Week events. 'A lost geometry box' tempts because notices often report lost items, but this one is about Library Week.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Dev from Lotus Lane" }
     ],
     answerId: "b",
-    explanation: "Notices end with the writer's name and role \u2014 here, Meera Iyer, Librarian.",
+    explanation: "Notices end with the writer's name and role: Meera Iyer, Librarian. 'The class monitor' tempts because monitors collect names, but the librarian signed it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "14 October" }
     ],
     answerId: "c",
-    explanation: "The notice says give names to the class monitor by 7 October.",
+    explanation: "The notice says give names to the class monitor by 7 October. '3 October' tempts because it is another date in the notice, but it is not the deadline.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "One old storybook in good condition" }
     ],
     answerId: "d",
-    explanation: "The notice asks for one old storybook in good condition if they wish to exchange.",
+    explanation: "The notice asks for one old storybook in good condition. 'Cash for the librarian' tempts because fairs often need money, but this is an exchange.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Who should give names to the monitor" }
     ],
     answerId: "a",
-    explanation: "Dates, place and how to join are listed; bookmark prices are not mentioned.",
+    explanation: "Dates, place and how to join are listed, but bookmark prices are not. 'Who should give names to the monitor' tempts if you skim, but the notice says who.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Anvi's house" }
     ],
     answerId: "b",
-    explanation: "An informal letter begins with the sender's address \u2014 42 Lotus Lane, Pune.",
+    explanation: "An informal letter begins with the sender's address: 42 Lotus Lane, Pune. 'Anvi's house' tempts because the letter goes there, but Anvi is the reader, not the writer.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The planetarium" }
     ],
     answerId: "d",
-    explanation: "Dev writes that his favourite part was the planetarium.",
+    explanation: "Dev writes that his favourite part was the planetarium. 'Fancy Dress Day' tempts because Dev mentions it, but he asks about Anvi's Fancy Dress Day.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "NOTICE \u2014 Librarian" }
     ],
     answerId: "a",
-    explanation: "Informal letters to friends often close with \"Your friend,\" plus the name.",
+    explanation: "Letters to friends often close with \"Your friend,\" and the name. 'Yours faithfully, Dev' tempts because it is a real closing, but it is for formal letters.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To apply for a transfer certificate" }
     ],
     answerId: "b",
-    explanation: "Friendly letters share news and ask questions back \u2014 that keeps the conversation alive.",
+    explanation: "Friendly letters share news and ask questions back to keep the chat going. 'To scold Anvi' tempts if the question sounds pushy, but Dev is showing interest.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Zara" }
     ],
     answerId: "c",
-    explanation: "Messages end with the writer's name \u2014 Kabir.",
+    explanation: "Messages end with the writer's name: Kabir. 'Amma' tempts because her name opens the message, but she is the reader.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The time moved from 9:00 a.m. to 11:30 a.m." }
     ],
     answerId: "d",
-    explanation: "The message states the PTM shifted from 9:00 a.m. to 11:30 a.m.",
+    explanation: "The message says the PTM shifted from 9:00 a.m. to 11:30 a.m. 'It was cancelled forever' tempts because plans changed, but it still takes place.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Messages replace all school notices" }
     ],
     answerId: "b",
-    explanation: "A message passes on important facts quickly when the reader is not free to talk.",
+    explanation: "A message passes on key facts quickly to someone who is away. 'Messages replace all school notices' tempts because both give information, but notices reach many readers.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Tuesday, 7 October" }
     ],
     answerId: "c",
-    explanation: "Diary entries often start with the day and date \u2014 Sunday, 8 October.",
+    explanation: "Diary entries start with the day and date: Sunday, 8 October. 'Tuesday, 7 October' tempts because 7 October is a notice deadline, but Zara wrote on the 8th.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Afraid of plants" }
     ],
     answerId: "a",
-    explanation: "She says she was tired by evening, yet proud.",
+    explanation: "She says she was tired by evening, yet proud. 'Bored of lemonade' tempts because lemonade is mentioned, but she enjoyed it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a printed newspaper" }
     ],
     answerId: "b",
-    explanation: "A diary is personal \u2014 Zara writes about her day and feelings for herself.",
+    explanation: "A diary is personal: Zara writes about her day and feelings for herself. 'the whole school notice board' tempts because she writes about a public event, but the diary is private.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A rhyme with no purpose" }
     ],
     answerId: "c",
-    explanation: "Notices need a clear heading, date, factual body, and the writer's name with role.",
+    explanation: "Notices need a heading, date, factual body, and the writer's name and role. 'Dear Diary and Good night only' tempts because diaries are dated, but that is diary style.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "at the top before the date" }
     ],
     answerId: "d",
-    explanation: "Friendly letters start with the sender's address, then the date, then \"Dear\u2026\".",
+    explanation: "Friendly letters start with the sender's address, then the date, then \"Dear…\". 'nowhere at all' tempts because friends know where you live, but the address still goes on top.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A letter sealed for the Principal alone with no notice" }
     ],
     answerId: "a",
-    explanation: "A notice informs many readers at once about a school event or duty.",
+    explanation: "A notice informs many readers at once. 'A letter sealed for the Principal alone with no notice' tempts because the Principal may approve it, but it reaches only one reader.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A poem about stars" }
     ],
     answerId: "b",
-    explanation: "Messages carry key facts for one reader who missed the call.",
+    explanation: "A message carries key facts for one reader who missed the call. 'A Library Week notice for the board' tempts because notices give times, but this is for Amma alone.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Yours faithfully,\" without any news" }
     ],
     answerId: "c",
-    explanation: "Informal letters sound friendly and share personal news.",
+    explanation: "Informal letters sound friendly and share personal news. '\"This is to inform all students…\"' tempts because it shares news too, but it is notice language.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Yours faithfully" }
     ],
     answerId: "d",
-    explanation: "When the reader is not a personal friend, \"Yours faithfully\" is the formal closing.",
+    explanation: "When the reader is not a personal friend, \"Yours faithfully\" is the formal closing. 'Your buddy' tempts because it is a closing, but it is far too casual.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "It shows when the notice was issued" }
     ],
     answerId: "d",
-    explanation: "The issue date helps readers know how recent the information is.",
+    explanation: "The issue date shows how recent the notice is. 'It is only decoration' tempts because dates sit neatly at the top, but they give real information.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "About Zara's lemonade recipe only" }
     ],
     answerId: "b",
-    explanation: "He asks about her picnic and whether she has chosen a Fancy Dress costume.",
+    explanation: "He asks about her picnic and her Fancy Dress costume. 'About Library Week bookmark prices' tempts because bookmarks are in the notice, but Dev never mentions them.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a message time stamp" }
     ],
     answerId: "c",
-    explanation: "Friendly letters often send regards to family before the closing.",
+    explanation: "Friendly letters often send regards to family before the closing. 'a formal notice heading' tempts because it is a set phrase, but notices do not greet families.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "It uses \"Dear Anvi\" and personal news" }
     ],
     answerId: "d",
-    explanation: "A personal salutation and shared news mark an informal letter.",
+    explanation: "A personal salutation and shared news mark an informal letter. 'It is pinned with no personal greeting' tempts because it sounds like a feature, but it describes a notice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ananya" }
     ],
     answerId: "a",
-    explanation: "It begins \"Dear Amma,\" so Amma is the reader.",
+    explanation: "It begins \"Dear Amma,\" so Amma is the reader. 'Ms. D'Souza' tempts because she is mentioned in the message, but she made the call.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Kabir's favourite colour" }
     ],
     answerId: "d",
-    explanation: "Favourite colour does not help Amma act; time, notebook and return time do.",
+    explanation: "His favourite colour does not help Amma act. 'When Kabir will be home' tempts if it seems personal, but Amma needs it to plan.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ms. D'Souza" }
     ],
     answerId: "a",
-    explanation: "Zara writes that Mrs. Rao brought lemonade for everyone.",
+    explanation: "Zara writes that Mrs. Rao brought lemonade. 'Appa' tempts because family members help at drives, but the diary names Mrs. Rao.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Cancel the clean-up drive" }
     ],
     answerId: "b",
-    explanation: "She plans to finish her English paragraph before cricket.",
+    explanation: "She plans to finish her English paragraph before cricket. 'Cancel the clean-up drive' tempts because the drive is in the diary, but it already happened.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To print a public notice" }
     ],
     answerId: "c",
-    explanation: "\"Dear Diary\" addresses the journal itself \u2014 a personal writing habit.",
+    explanation: "\"Dear Diary\" addresses the journal itself, a private page. 'To print a public notice' tempts because 'Dear' starts letters, but a diary is not public.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "date/time, greeting, key facts, writer's name" }
     ],
     answerId: "d",
-    explanation: "Those four pieces let the reader know when, what and who.",
+    explanation: "Date and time, greeting, key facts and the writer's name tell when, what and who. 'Yours faithfully and a school stamp always' tempts because it sounds official, but messages are informal.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Body with no greeting or name" }
     ],
     answerId: "a",
-    explanation: "That is the usual friendly-letter pattern.",
+    explanation: "A friendly letter runs address, date, greeting, body, closing, name. 'Body with no greeting or name' tempts because the body is the main part, but a letter needs its greeting and name.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A PTM message for Amma" }
     ],
     answerId: "b",
-    explanation: "Diaries store personal feelings and daily events.",
+    explanation: "Diaries keep personal feelings and daily events. 'A PTM message for Amma' tempts because it is short and personal, but a message passes on facts, not your feelings.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A one-line gate pass" }
     ],
     answerId: "c",
-    explanation: "Sharing personal news with a friend suits an informal letter.",
+    explanation: "Sharing personal news with a friend suits an informal letter. 'A formal notice with designation' tempts because the trip is school news, but a notice is not for one friend.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A notice on the board" }
     ],
     answerId: "d",
-    explanation: "Notices broadcast facts to many readers in school.",
+    explanation: "Notices give facts to many readers in school. 'A private message to one cousin' tempts because messages pass on news, but it reaches only one person.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Yo, Principal!\"" }
     ],
     answerId: "a",
-    explanation: "Formal letters use a respectful salutation such as Respected Sir/Madam.",
+    explanation: "Formal letters use a respectful salutation such as Respected Sir/Madam. '\"Dear Diary,\"' tempts because it starts with 'Dear', but it is for a diary.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Dear Diary, today was long.\"" }
     ],
     answerId: "b",
-    explanation: "Notices give clear instructions to groups; diaries share private feelings.",
+    explanation: "Notices give clear instructions to groups. '\"Give my regards to Uncle.\"' tempts because it is a polite line, but it belongs in a friendly letter.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Formal letters may never mention taps" }
     ],
     answerId: "c",
-    explanation: "Formal letters stay polite and clear; commands with extra exclamation marks sound rude.",
+    explanation: "Formal letters stay polite; commands with extra exclamation marks sound rude. 'Formal letters may never mention taps' tempts if repairs seem too small, but the problem is the tone.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "With the name at the end" }
     ],
     answerId: "d",
-    explanation: "After the body, notices show the name and role (for example, Librarian).",
+    explanation: "After the body, notices show the writer's name and role. 'Before the school's name as \"Dear\"' tempts because letters open with Dear, but notices have no greeting.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

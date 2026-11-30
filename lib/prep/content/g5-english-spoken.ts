@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She tells him to sit somewhere else." }
     ],
     answerId: "a",
-    explanation: "Meera opens with \"Good morning!\" and asks if he is new \u2014 a warm, clear greeting.",
+    explanation: "Meera opens with \"Good morning!\" and asks if he is new. 'She tells him to sit somewhere else.' tempts because seating comes up, but she invites him to sit with her.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Ms. Kapoor.\"" }
     ],
     answerId: "b",
-    explanation: "\"Would you like\u2026?\" is a polite offer. It gives Arjun a choice instead of ordering him.",
+    explanation: "\"Would you like…?\" politely offers a choice. '\"My name is Arjun.\"' tempts because introductions are friendly, but it offers no help.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "refusing Meera's help" }
     ],
     answerId: "c",
-    explanation: "\"Could you\u2026?\" is a polite request for information, not a command or complaint.",
+    explanation: "\"Could you…?\" is a polite request for information. 'giving an order' tempts because he asks for something, but 'could you' asks, not orders.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To explain a classroom rule kindly" }
     ],
     answerId: "d",
-    explanation: "She shares what Ms. Kapoor likes so Arjun knows the class habit \u2014 a helpful tip for a new student.",
+    explanation: "She shares Ms. Kapoor's habit so Arjun knows the rule. 'To scare Arjun away from class' tempts because rules can sound strict, but she says it kindly.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Are you new here?\"" }
     ],
     answerId: "a",
-    explanation: "He thanks Meera again and shares that he feels better \u2014 clear gratitude.",
+    explanation: "He thanks Meera again and says he feels better. '\"I don't want to get lost.\"' tempts because it shows he needs help, but it does not thank her.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He asks Riya to call later without listening." }
     ],
     answerId: "b",
-    explanation: "\"Speaking. Hi, Riya!\" confirms it is Kabir and greets her politely.",
+    explanation: "\"Speaking. Hi, Riya!\" confirms it is Kabir and greets her. 'He shouts \"Who is this?\"' tempts because callers can be unknown, but Kabir recognises Riya.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She is ending the call" }
     ],
     answerId: "c",
-    explanation: "Apologising for calling at dinner shows she knows the timing may be inconvenient.",
+    explanation: "Apologising for calling at dinner shows she cares about the timing. 'She is ending the call' tempts because sorry often comes at the end, but she says it at the start.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Could you please tell me what homework Ms. Fernandes gave?\"" }
     ],
     answerId: "d",
-    explanation: "Her purpose for calling is to learn the homework; \"Could you please\u2026?\" is the polite ask.",
+    explanation: "She calls to learn the homework, and \"Could you please…?\" is the polite ask. '\"Feel better soon.\"' tempts because it is kind, but Kabir says it, and it asks nothing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "He is angry about dinner" }
     ],
     answerId: "a",
-    explanation: "Offering notes and a photo gives Riya what she missed \u2014 practical help.",
+    explanation: "Offering notes and a photo gives Riya what she missed. 'He is angry about dinner' tempts because the call interrupts dinner, but he helps cheerfully.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "They shout about dinner." }
     ],
     answerId: "b",
-    explanation: "Riya says goodbye and wishes Kabir a good evening; Kabir says bye and hopes she feels better.",
+    explanation: "Riya says goodbye and wishes Kabir well; he hopes she feels better. 'They argue about Maths.' tempts because homework is discussed, but they never argue.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A seat in Class 5B" }
     ],
     answerId: "c",
-    explanation: "She says she is looking for the office to collect a transfer certificate.",
+    explanation: "She is looking for the office to collect a transfer certificate. 'A seat in Class 5B' tempts because she is new to the school, but she needs the office.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Go straight past the playground, then turn left at the mango tree" }
     ],
     answerId: "d",
-    explanation: "The guard's clear path is: straight past the playground, left at the mango tree.",
+    explanation: "The guard says straight past the playground, then left at the mango tree. 'Climb to the terrace, then turn right' tempts as a two-step path, but it is the wrong route.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a joke about mangoes" }
     ],
     answerId: "a",
-    explanation: "\"Would you like\u2026?\" offers extra help without forcing it.",
+    explanation: "\"Would you like…?\" offers extra help without forcing it. 'a rude order' tempts because it is about calling someone, but it is a question giving her a choice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "She asks for a cricket score" }
     ],
     answerId: "b",
-    explanation: "Repeating directions is a smart way to confirm you heard them correctly.",
+    explanation: "Repeating directions confirms she heard them right. 'She walks away silently' tempts because she sets off, but first she repeats the route.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A visitor at the gate" }
     ],
     answerId: "c",
-    explanation: "The announcement begins: \"This is your Head Girl, Ananya speaking.\"",
+    explanation: "It begins, \"This is your Head Girl, Ananya speaking.\" 'A Class 3 student with no name' tempts because students speak at assembly, but the speaker names herself.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "At 8:15 a.m. on the ground" }
     ],
     answerId: "d",
-    explanation: "The announcement says assemble on the ground at 8:15 a.m.",
+    explanation: "The announcement says assemble on the ground at 8:15 a.m. 'After lunch in the canteen only' tempts as a gathering time, but the time is in the morning.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "return to classrooms after practice" }
     ],
     answerId: "a",
-    explanation: "The announcement clearly says: \"Do not bring bags to the ground.\"",
+    explanation: "It clearly says, \"Do not bring bags to the ground.\" 'carry a water bottle' tempts because some things are banned, but water bottles are allowed.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Say nothing and walk away." }
     ],
     answerId: "b",
-    explanation: "A good apology names the mistake and offers to make it right.",
+    explanation: "A good apology names the mistake and offers to fix it. '\"Watch where you stand!\"' tempts because accidents can be shared, but it blames her.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Grab it without speaking." }
     ],
     answerId: "c",
-    explanation: "\"Could I\u2026 please?\" asks permission politely instead of demanding.",
+    explanation: "\"Could I… please?\" asks permission instead of demanding. '\"Give me that eraser now.\"' tempts because it is clear about what you need, but it is an order.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"She's busy right now. May I take a message?\"" }
     ],
     answerId: "d",
-    explanation: "You explain briefly and offer to take a message \u2014 helpful and polite.",
+    explanation: "Explain briefly and offer to take a message. '\"Why are you calling?\"' tempts because you want to help with the reason, but it sounds rude and offers nothing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Picnics are boring.\"" }
     ],
     answerId: "a",
-    explanation: "A clear invitation includes the event, day and time, and asks with \"Would you like\u2026?\"",
+    explanation: "A clear invitation gives the event, day and time and asks with \"Would you like…?\" '\"You must come or I'll be angry.\"' tempts because it shows you want your friend there, but it threatens.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Leave the group forever without speaking." }
     ],
     answerId: "b",
-    explanation: "\"Excuse me\" plus a polite request to finish keeps the talk respectful.",
+    explanation: "\"Excuse me\" plus a polite request to finish keeps the talk respectful. 'Shout louder than them.' tempts because it gets you heard, but it adds to the noise and rudeness.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"What do you want?\"" }
     ],
     answerId: "c",
-    explanation: "A respectful morning greeting uses \"Good morning\" and a proper title.",
+    explanation: "A respectful morning greeting uses \"Good morning\" and a proper title. '\"Hey, teach!\"' tempts because it is friendly, but it is too casual for a teacher.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"Thanks for studying with me. See you at school!\"" }
     ],
     answerId: "d",
-    explanation: "Thank the host and say a friendly goodbye \u2014 good spoken manners.",
+    explanation: "Thank your host and say a friendly goodbye. 'Walk out without a word' tempts if you are shy, but leaving silently ignores your host.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Where is the canteen?\"" }
     ],
     answerId: "a",
-    explanation: "He accepts the welcome with thanks \u2014 warm and polite.",
+    explanation: "He accepts the welcome with thanks. '\"Where is the canteen?\"' tempts because new students need to know, but it skips thanking Meera.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "He refuses Meera's help" }
     ],
     answerId: "b",
-    explanation: "As a new student, he is unsure of places, so he accepts Meera's offer to show him around.",
+    explanation: "As a new student, he is unsure of places and accepts Meera's offer. 'He refuses Meera's help' tempts because he mentions getting lost, but he says it to accept help.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "complaining to Ms. Kapoor" }
     ],
     answerId: "c",
-    explanation: "\"May I\u2026?\" asks permission; it is softer than \"I will show you whether you like it or not.\"",
+    explanation: "\"May I…?\" asks permission to help. 'ordering Arjun' tempts because Meera leads the way, but asking 'may I' leaves the choice to him.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Raise hands before speaking" }
     ],
     answerId: "d",
-    explanation: "She explains that Ms. Kapoor likes students to raise hands before they speak.",
+    explanation: "Ms. Kapoor likes students to raise hands before speaking. 'Never speak in class' tempts because the rule is about speaking, but students may speak after raising hands.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To cancel Sports Day" }
     ],
     answerId: "a",
-    explanation: "She missed Maths due to fever and asks what homework was given.",
+    explanation: "She missed Maths due to fever and asks what homework was given. 'To invite him to a movie only' tempts because friends call to chat, but she calls about homework.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "a spelling test question" }
     ],
     answerId: "b",
-    explanation: "\"Shall I\u2026?\" gently offers to do something helpful.",
+    explanation: "\"Shall I…?\" gently offers to do something helpful. 'an angry command' tempts because 'shall' can sound formal, but as a question it offers help.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Nothing at all" }
     ],
     answerId: "c",
-    explanation: "Kabir says they must bring geometry boxes tomorrow.",
+    explanation: "Kabir says they must bring geometry boxes tomorrow. 'Nothing at all' tempts because Riya is unwell, but Kabir names the geometry box.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "care and kindness" }
     ],
     answerId: "d",
-    explanation: "Wishing someone a quick recovery is a kind closing line.",
+    explanation: "Wishing someone a quick recovery shows care. 'that the call failed' tempts because it comes at the end of the call, but it is a kind goodbye.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Across the public road outside" }
     ],
     answerId: "a",
-    explanation: "The guard says the office is the blue door next to the Principal's room.",
+    explanation: "The guard says the office is the blue door next to the Principal's room. 'Inside the sports store only' tempts because the school has many rooms, but the guard names the blue door.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"I am busy.\"" }
     ],
     answerId: "b",
-    explanation: "A polite service greeting offers help right away.",
+    explanation: "A polite service greeting offers help at once. '\"I am busy.\"' tempts because guards have work, but he greets her and offers help.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "against school rules" }
     ],
     answerId: "c",
-    explanation: "\"Thoughtful\" praises kindness; she still chooses to go alone.",
+    explanation: "\"Thoughtful\" praises kindness, even though she chooses to go alone. 'a waste of time' tempts because she says no to the offer, but she thanks him for it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ask any teacher" }
     ],
     answerId: "d",
-    explanation: "The guard says: if confused, ask any teacher.",
+    explanation: "The guard says: if confused, ask any teacher. 'Shout at the guard' tempts because the guard gave the directions, but he advises asking a teacher.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A holiday with no assembly" }
     ],
     answerId: "a",
-    explanation: "Ananya announces Sports Day practice for the next day.",
+    explanation: "Ananya announces Sports Day practice for the next day. 'A holiday with no assembly' tempts because normal classes change, but there is practice, not a holiday.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "bring bags onto the field" }
     ],
     answerId: "b",
-    explanation: "The announcement says return quietly to classrooms after practice.",
+    explanation: "The announcement says return quietly to classrooms after practice. 'stay on the ground all day' tempts because practice is outdoors, but students go back to class.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To ask for money" }
     ],
     answerId: "c",
-    explanation: "A clear thank-you and kind wish is a polite way to end a public announcement.",
+    explanation: "A thank-you and kind wish close a public announcement politely. 'To cancel Sports Day' tempts because it is the last line, but it only says goodbye.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Traffic was bad \u2014 I'm sorry I'm late. Happy birthday!\"" }
     ],
     answerId: "d",
-    explanation: "Apologise briefly, give a simple reason, and greet the birthday child.",
+    explanation: "Apologise briefly, give a simple reason and greet the birthday child. '\"You started without me? Rude!\"' tempts because you feel left out, but you were the one late.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Whisper to a friend instead." }
     ],
     answerId: "a",
-    explanation: "\"Excuse me\" plus \"could you please\u2026?\" is respectful classroom speech.",
+    explanation: "\"Excuse me\" plus \"could you please…?\" is respectful classroom speech. '\"Huh?\"' tempts because it shows you missed it, but it is too casual.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Take items and leave without paying" }
     ],
     answerId: "b",
-    explanation: "Waiting your turn and using \"Excuse me\" shows patience and manners.",
+    explanation: "Waiting your turn and saying \"Excuse me\" shows patience. 'Shout your order across the counter' tempts because the shopkeeper is busy, but it pushes ahead of others.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Fine. Whatever.\"" }
     ],
     answerId: "c",
-    explanation: "Decline politely, give a short reason, and thank them for inviting you.",
+    explanation: "Decline politely, give a short reason and thank them. '\"Fine. Whatever.\"' tempts because it accepts that you cannot go, but it sounds uncaring.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"I'm sorry \u2014 I think I have the wrong number. Goodbye.\"" }
     ],
     answerId: "d",
-    explanation: "Apologise, explain it was a wrong number, and end politely.",
+    explanation: "Apologise, explain it is a wrong number and end politely. 'Stay silent for five minutes.' tempts if you feel embarrassed, but silence confuses the person.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Tear the drawing up." }
     ],
     answerId: "a",
-    explanation: "A simple thank-you is warm and humble.",
+    explanation: "A simple thank-you is warm and humble. '\"Obviously. I'm the best.\"' tempts because it accepts the praise, but it boasts.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Laugh loudly and walk out." }
     ],
     answerId: "b",
-    explanation: "Acknowledge their idea, then share yours calmly \u2014 good discussion manners.",
+    explanation: "Acknowledge their idea, then share yours calmly. '\"That's stupid.\"' tempts because you disagree, but it insults your friend.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Go away.\"" }
     ],
     answerId: "c",
-    explanation: "Greet politely and offer help \u2014 clear door manners.",
+    explanation: "Greet the postman politely and offer help. '\"What?\"' tempts because you want to know why he came, but it sounds rude.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\"Thank you for the meeting, ma'am. Good afternoon!\"" }
     ],
     answerId: "d",
-    explanation: "Thank the teacher and say a polite goodbye before you leave.",
+    explanation: "Thank the teacher and say a polite goodbye. 'Leave without looking back' tempts because the meeting is over, but leaving silently is rude.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

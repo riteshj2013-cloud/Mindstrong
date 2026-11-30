@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A bus route change" }
     ],
     answerId: "a",
-    explanation: "The heading and body both focus on the Book Fair details.",
+    explanation: "The heading and body are about the Book Fair. 'A holiday list' tempts because notices often list holidays, but this one never does.",
     hints: ["Read the bold heading first.", "The body supports the heading."],
   },
 {
@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The shopkeeper" }
     ],
     answerId: "b",
-    explanation: "Notices end with the issuer's name and role. Here it is Ananya Deshmukh.",
+    explanation: "Notices end with the issuer's name and role: Ananya Deshmukh. 'The Head Boy' tempts because he sometimes announces things, but his name is not at the end.",
     hints: ["The person who issues a notice signs at the bottom.", "Look at the name and the role written under it at the end of the notice."],
   },
 {
@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "1 October 2026" }
     ],
     answerId: "c",
-    explanation: "10 October is the notice date. The fair itself is on 18 October.",
+    explanation: "The fair is on 18 October. '10 October 2026' tempts because it is the date at the top, but that is when the notice was written.",
     hints: ["The notice has two dates: the day it was written and the day of the event.", "The date at the top is when the notice was written; find the date in the body."],
   },
 {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Bring a cloth bag." }
     ],
     answerId: "d",
-    explanation: "The notice asks students to bring a cloth bag — a clear action point.",
+    explanation: "The notice asks students to bring a cloth bag. 'Sell old shoes.' tempts because fairs can have stalls, but the notice asks for no selling.",
     hints: ["Find the line in the notice that tells students to do something.", "Look for the sentence that begins with \"Please\" in the notice."],
   },
 {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Secret codes only friends know" }
     ],
     answerId: "a",
-    explanation: "A clear notice needs school name, heading, date, facts, and who wrote it.",
+    explanation: "A clear notice needs school name, heading, date, details and the issuer's name. 'A long story with no date' tempts because notices give details, but notices are short and dated.",
     hints: ["The notice above is a good model — what parts does it have?", "A notice must tell readers who, what, when and where, and who wrote it."],
   },
 {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A newspaper report" }
     ],
     answerId: "b",
-    explanation: "\"Dear Sana\" and \"Yours lovingly\" show a friendly informal letter.",
+    explanation: "\"Dear Sana\" and \"Yours lovingly\" show a friendly informal letter. 'A school notice' tempts because school news may come up, but notices have no greeting.",
     hints: ["Dear + first name often means informal.", "Yours lovingly fits friends/family."],
   },
 {
@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Nowhere — letters need no address" }
     ],
     answerId: "c",
-    explanation: "In a personal letter, the sender's address and date usually sit at the top.",
+    explanation: "In a personal letter, the sender's address and date sit at the top. 'Only after the signature' tempts because the name ends the letter, but the address opens it.",
     hints: ["Look at the top lines before Dear…", "Address + date come first."],
   },
 {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Yours lovingly," }
     ],
     answerId: "d",
-    explanation: "Aisha already uses \"Yours lovingly,\" which suits a letter to a friend.",
+    explanation: "\"Yours lovingly\" suits a letter to a friend. 'Yours faithfully,' tempts because it is a real closing, but it is for formal letters to strangers.",
     hints: ["Informal letters use warm closings.", "Yours faithfully is more formal."],
   },
 {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "It lists every classmate's address." }
     ],
     answerId: "a",
-    explanation: "A good subject line is short and clear so readers know why to open the mail.",
+    explanation: "A short, clear subject line tells readers why to open the mail. 'It lists every classmate's address.' tempts because emails go to classmates, but addresses go in the To line.",
     hints: ["Subject = purpose in brief.", "This one reminds about crayons for art."],
   },
 {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A formal stamp" }
     ],
     answerId: "b",
-    explanation: "Kabir asks for a crayon box and an old newspaper to cover the desk.",
+    explanation: "Kabir asks for a crayon box and an old newspaper to cover the desk. 'Nothing at all' tempts if you skim, but the email lists two things.",
     hints: ["Scan the body for bring/please bring.", "Two items are listed."],
   },
 {
@@ -143,7 +143,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "An unknown stranger" }
     ],
     answerId: "c",
-    explanation: "The email ends with Kabir, Class Monitor — the sender's name and role.",
+    explanation: "The email ends with Kabir, Class Monitor, the sender's name and role. 'Mrs. Iyer' tempts because the teacher is mentioned, but she is not the sender.",
     hints: ["The writer of an email signs at the end, after \"Thank you!\"", "Look at the name and the role under it at the bottom of the email."],
   },
 {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Amma" }
     ],
     answerId: "d",
-    explanation: "The \"For:\" line names Amma as the person who should receive the message.",
+    explanation: "The \"For:\" line names Amma as the receiver. 'Arjun' tempts because his name is on the slip, but he took the message.",
     hints: ["Read the For: field.", "Taken by is the writer, not the receiver."],
   },
 {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The weather report." }
     ],
     answerId: "a",
-    explanation: "A phone message must keep the caller's main facts: what, when, where, and any ask.",
+    explanation: "A phone message keeps the caller's main facts: what, when, where and the request. 'Arjun's homework page number.' tempts because Arjun wrote it, but it is not the call's point.",
     hints: ["Find the \"Message:\" line in the message.", "The key information tells what changed, the new day and time, the place, and what Amma must do."],
   },
 {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Messages never need time." }
     ],
     answerId: "b",
-    explanation: "Date and time help Amma know how fresh the information is.",
+    explanation: "Date and time tell Amma when the call came. 'To decorate the page.' tempts because slips have neat boxes, but each box gives useful facts.",
     hints: ["Time stamps help busy readers.", "7 October, 5:15 p.m. is when it arrived."],
   },
 {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "2, 1, 3" }
     ],
     answerId: "c",
-    explanation: "First → Then → Finally shows clear time order: pack, walk, share food.",
+    explanation: "First, then, finally: pack, walk, share. '1, 2, 3' tempts because it keeps the given order, but 'Finally' cannot come first.",
     hints: ["Use First / Then / Finally as clues.", "Packing comes before walking."],
   },
 {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Meera wrote a postcard to her cousin." }
     ],
     answerId: "d",
-    explanation: "English order is usually who + action + what + to whom.",
+    explanation: "English order is who, action, what, to whom. 'Wrote Meera a postcard cousin her to.' tempts by starting with the action, but the doer must come first.",
     hints: ["Start with the person doing the action.", "Who → wrote → what → to whom."],
   },
 {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Secret: I dislike broccoli." }
     ],
     answerId: "a",
-    explanation: "Notices give clear facts for many readers. Diaries hold private feelings.",
+    explanation: "Notices give clear facts for many readers. 'Today I dreamt of flying kites.' tempts because it mentions today, but private dreams belong in a diary.",
     hints: ["Notices = public facts.", "Diaries = personal feelings."],
   },
 {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "NOTICE: Book Fair" }
     ],
     answerId: "b",
-    explanation: "A leave note to a teacher stays respectful and states the reason clearly.",
+    explanation: "A leave note stays respectful and gives the reason. 'Hey teacher, skipping school, ok?' tempts because it says you will be away, but it is rude and gives no reason.",
     hints: ["Teachers get Respected Ma'am / Sir.", "State leave days + reason."],
   },
 {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Emails never have subjects" }
     ],
     answerId: "c",
-    explanation: "The Subject field sits at the top so readers see the purpose first.",
+    explanation: "The Subject line sits above the body so readers see the purpose first. 'Hidden inside the last sentence' tempts if the point seems to come last, but it goes first.",
     hints: ["Subject is a top field.", "Body comes after Dear…"],
   },
 {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "LOST — BLUE WATER BOTTLE" }
     ],
     answerId: "d",
-    explanation: "Notice headings are short and factual so readers know the topic at a glance.",
+    explanation: "Notice headings are short and factual. 'My feelings today' tempts because losing a bottle feels sad, but notices give facts, not feelings.",
     hints: ["Headings stay short and clear.", "LOST + item names the topic."],
   },
 {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Q, S, R, P" }
     ],
     answerId: "a",
-    explanation: "Address and subject come first, then the body, then your name.",
+    explanation: "Address and subject come first, then the body, then your name. 'P, R, S, Q' tempts because the thank-you is the main part, but the address opens the letter.",
     hints: ["Fill To + Subject before the body.", "Sign off at the end."],
   },
 {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "NOTICE ENDS" }
     ],
     answerId: "b",
-    explanation: "School formal letters often close with Yours obediently or Yours sincerely.",
+    explanation: "School letters to the Principal often close with Yours obediently. 'Yours lovingly buddy,' tempts because it is a closing, but it is far too friendly for a principal.",
     hints: ["Formal letters need formal closings.", "Lovingly fits friends, not Principal."],
   },
 {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "The main point of the call" }
     ],
     answerId: "c",
-    explanation: "Messages stay short and true. Invented stories do not belong on a message slip.",
+    explanation: "Messages stay short and true, so made-up stories do not belong. 'The time of the call' tempts if you think it is extra, but it is a needed detail.",
     hints: ["Messages = facts only.", "Skip fantasy stories."],
   },
 {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "4, 2, 3, 1" }
     ],
     answerId: "d",
-    explanation: "Address/date → greeting → body → closing and name.",
+    explanation: "Address and date, greeting, body, then closing and name. '2, 4, 1, 3' tempts because letters start with Dear, but the address and date come above the greeting.",
     hints: ["Top: address and date.", "End: closing + name."],
   }
 ];
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A bus picnic every day" }
     ],
     answerId: "a",
-    explanation: "The heading and body announce Sports Day practice for Class 4.",
+    explanation: "The heading and body announce Sports Day practice for Class 4. 'A bus picnic every day' tempts because practice is on set days, but there is no picnic.",
     hints: ["Read the bold heading under NOTICE in the notice.", "The body says what Class 4 must attend and where."],
   },
 {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Every day at night" }
     ],
     answerId: "b",
-    explanation: "The notice says every Tuesday and Thursday at 7:30 a.m.",
+    explanation: "The notice says every Tuesday and Thursday at 7:30 a.m. 'Monday and Saturday' tempts as two school days, but the notice names Tuesday and Thursday.",
     hints: ["Find the weekday names in the body of the notice.", "The days come right after the words \"every\"."],
   },
 {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Nothing special is said" }
     ],
     answerId: "c",
-    explanation: "The notice clearly asks students to wear PT shoes.",
+    explanation: "The notice asks students to wear PT shoes. 'Nothing special is said' tempts if you skim, but the notice clearly asks for PT shoes.",
     hints: ["Scan for Wear / bring lines.", "PT shoes are sports shoes."],
   },
 {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Bring a note from home" }
     ],
     answerId: "d",
-    explanation: "The notice says those who are unwell should bring a note from home.",
+    explanation: "Students who are unwell should bring a note from home. 'Call the shopkeeper' tempts because a call is a way to tell someone, but the notice asks for a note.",
     hints: ["Find the unwell / note sentence.", "Home note explains absence."],
   },
 {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The bus driver" }
     ],
     answerId: "a",
-    explanation: "The issuer's name and designation at the end are Rohit Sharma, Sports Teacher.",
+    explanation: "The name and role at the end are Rohit Sharma, Sports Teacher. 'The Class Monitor only' tempts because monitors share news, but the notice is signed by the teacher.",
     hints: ["Look at the last two lines of the notice.", "The name and role at the bottom tell who signed it."],
   },
 {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Where last year, no what" }
     ],
     answerId: "b",
-    explanation: "Readers need what the event is, then when and where — a clear order.",
+    explanation: "Readers need what the event is, then when and where. 'C, B, secret code' tempts because it starts with the date, but it drops the place.",
     hints: ["What first, then when/where.", "Don't skip the event name."],
   },
 {
@@ -406,7 +406,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To sell squirrel food" }
     ],
     answerId: "c",
-    explanation: "The body shares news about the park visit and asks Sana to come in the holidays.",
+    explanation: "Aisha shares her park visit and invites Sana for the holidays. 'To complain about Cubbon Park' tempts because the park is mentioned, but she enjoyed it.",
     hints: ["Find the main purpose in the body.", "Invite + news = friendly letter."],
   },
 {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A poem with no facts" }
     ],
     answerId: "a",
-    explanation: "Kabir reminds classmates politely and lists exactly what to bring.",
+    explanation: "Kabir reminds classmates politely and lists what to bring. 'Secret and confusing' tempts if you find lists hard, but each item is stated clearly.",
     hints: ["Tone = how it sounds to readers.", "Reminder + please/thank you = polite."],
   },
 {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Food menu" }
     ],
     answerId: "b",
-    explanation: "The subject states leave date and the missed test — specific and useful.",
+    explanation: "The subject gives the leave date and the missed test. 'Hi!!!!!!' tempts because it is friendly, but it says nothing about the reason.",
     hints: ["Subject needs purpose + key date.", "Avoid empty or emoji-only subjects."],
   },
 {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The PTA" }
     ],
     answerId: "c",
-    explanation: "\"Taken by: Arjun\" names the person who wrote the slip.",
+    explanation: "\"Taken by: Arjun\" names the person who wrote the slip. 'Amma' tempts because her name is on it, but the message is for her.",
     hints: ["The message has \"From:\", \"For:\" and \"Taken by:\" lines.", "\"Taken by:\" names the person who wrote the message down."],
   },
 {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The caller's name and the main point of the call" }
     ],
     answerId: "d",
-    explanation: "Without the caller's name and main point, the message cannot help the reader act.",
+    explanation: "Without the caller's name and point, the message cannot help. 'Yesterday's cricket score with no caller name' tempts because it is real news, but it is not the call's point.",
     hints: ["Who called + what they said.", "Extras can wait."],
   },
 {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Was the on notice board pinned the." }
     ],
     answerId: "a",
-    explanation: "Subject (The notice) + was pinned + place (on the board).",
+    explanation: "Subject, then was pinned, then the place. 'Pinned the was notice board on the.' tempts by starting with the action, but the subject must come first.",
     hints: ["Start with The notice.", "Was pinned is the verb group."],
   },
 {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "1, 2, 3" }
     ],
     answerId: "b",
-    explanation: "Enter → read → thank and leave is natural time order.",
+    explanation: "Enter, read, then thank and leave. '1, 2, 3' tempts because it keeps the given order, but leaving cannot come first.",
     hints: ["Enter the place first.", "Thanking comes when leaving."],
   },
 {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A notice heading with no greeting" }
     ],
     answerId: "c",
-    explanation: "The body carries your news and questions; greeting and closing sit around it.",
+    explanation: "The body carries your news, feelings and questions. 'A notice heading with no greeting' tempts because both have text, but it belongs on a notice, not in a letter.",
     hints: ["Body = main message.", "Greeting/closing are separate parts."],
   },
 {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "2, 3, 1, 4" }
     ],
     answerId: "d",
-    explanation: "Address the teacher, state the subject, explain in the body, then close with your name.",
+    explanation: "Address the teacher, give the subject, explain, then close with your name. '3, 4, 2, 1' tempts because the subject is key, but the receiver comes first.",
     hints: ["Receiver and subject before the story.", "Name at the end."],
   },
 {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Nothing useful" }
     ],
     answerId: "a",
-    explanation: "It is a clear timing rule for parents — an essential notice detail.",
+    explanation: "It is a clear timing rule for parents. 'The price of books only' tempts because book fairs sell books, but the line gives a time, not a price.",
     hints: ["After 11:00 a.m. is a time rule.", "Welcome = they may attend then."],
   },
 {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The end." }
     ],
     answerId: "b",
-    explanation: "\"First\" belongs before \"Next\" and \"Finally\" in a how-to order.",
+    explanation: "\"First\" comes before \"Next\" and \"Finally\". 'The end.' tempts because the gap is a separate line, but the missing step is the first one.",
     hints: ["First pairs with Next / Finally.", "Prepare the desk before painting."],
   },
 {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Call the moon." }
     ],
     answerId: "c",
-    explanation: "Name, time, and purpose give Papa enough to call back usefully.",
+    explanation: "Name, time and purpose help Papa call back. 'Someone called. Bye.' tempts because it is short, but it leaves out who called and why.",
     hints: ["Include who + when + why.", "Ask/action (call back) helps."],
   },
 {
@@ -588,7 +588,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Cloth bag a bring please." }
     ],
     answerId: "a",
-    explanation: "Polite imperative: Please + verb + object.",
+    explanation: "A polite instruction starts with Please, then the verb, then the object. 'Cloth bag a bring please.' tempts because it uses every word, but the order is jumbled.",
     hints: ["Please often starts a polite instruction.", "Bring is the action."],
   },
 {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "2, 4, 3, omit details" }
     ],
     answerId: "c",
-    explanation: "School name/date → NOTICE + heading → details → signature.",
+    explanation: "School name and date, NOTICE and heading, details, then signature. '2, 4, 3, omit details' tempts because NOTICE is big, but details cannot be dropped.",
     hints: ["Header first, signature last.", "Details sit in the middle."],
   },
 {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Thank you! See you in art class.\nRiya\nClass 4B" }
     ],
     answerId: "d",
-    explanation: "A friendly thank-you plus your name (and class) closes a classmate email well.",
+    explanation: "A friendly thank-you and your name close a classmate email. 'Yours faithfully to the Municipal Office,' tempts because it is a closing, but it is formal and for an office.",
     hints: ["Emails end with thanks + name.", "Don't switch to notice format suddenly."],
   }
 ];
@@ -707,7 +707,7 @@ const lesson: ChapterDef["lesson"] = [
         { id: "d", text: "Never written" },
       ],
       answerId: "a",
-      explanation: "The Subject field sits at the top so readers see the purpose first.",
+      explanation: "The Subject line sits above the body so readers see the purpose first. 'Only after the signature' tempts because the sign-off ends mail, but the subject goes first.",
       hints: ["Subject is a top field.", "Body comes after Dear…"],
     },
   },
