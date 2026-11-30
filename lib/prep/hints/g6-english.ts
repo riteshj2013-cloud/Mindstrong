@@ -19,7 +19,7 @@ export const G6_ENGLISH_HINTS: Record<string, HintOverlay> = {
   "g6-eng-comp-a-q14": ["Match Ananya to her claim."],
   "g6-eng-comp-a-q15": ["Find Rohan’s point about plastic."],
   "g6-eng-comp-a-q16": ["Locate the teacher’s request."],
-  "g6-eng-comp-a-q17": ["Find Ananya’s suggestion."],
+  "g6-eng-comp-a-q17": ["List each club member's idea for the annual fair beside their name, then check Ananya's against the options."],
   "g6-eng-comp-a-q18": ["Read the last sentence of the passage, about the annual fair.", "Everyone clapped when Mr Das decided about the two stalls — what did he say?"],
   "g6-eng-comp-a-q19": ["Find the monsoon detail."],
   "g6-eng-comp-a-q20": ["Locate the indoor practice sentence."],
