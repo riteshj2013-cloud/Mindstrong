@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "no article" }
     ],
     answerId: "a",
-    explanation: "Honest begins with a vowel sound → an.",
+    explanation: "The h in honest is silent, so the word begins with a vowel sound and takes 'an'. 'a' tempts because honest is spelt with a consonant, but sound, not spelling, decides.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "since" }
     ],
     answerId: "d",
-    explanation: "Since + starting point; for + duration.",
+    explanation: "Since marks a starting point, such as 2019; for marks a length of time. 'for' tempts because the sentence is about time spent working, but 2019 is a point, not a length.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "English are spoken here." }
     ],
     answerId: "b",
-    explanation: "Present simple passive: is/are + past participle; English is singular mass → is spoken.",
+    explanation: "A present simple passive uses is with the past participle, so we write that English is spoken here. 'English are spoken here.' tempts because people are many, but the new subject, English, is singular.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "can" }
     ],
     answerId: "c",
-    explanation: "Will → would; tomorrow → the next day.",
+    explanation: "In reported speech will steps back to would, and tomorrow becomes the next day. 'will' tempts because the speaker said will, but the past reporting verb shifts it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The road is being repaired." }
     ],
     answerId: "d",
-    explanation: "Present continuous passive: is/are being + past participle.",
+    explanation: "A present continuous passive uses is being with the past participle, as in the road is being repaired. 'The road was being repair.' tempts because it has being, but it uses was and drops the -ed.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

@@ -75,10 +75,10 @@ const SET_A: PrepQuestion[] = [
       { id: "a", text: "He has addressed the reader as \"Sir/Madam,\" not by name." },
       { id: "b", text: "\"Yours faithfully\" is used only in informal letters." },
       { id: "c", text: "He is writing to a close friend." },
-      { id: "d", text: "\"Yours sincerely\" is never used in emails." }
+      { id: "d", text: "\"Yours faithfully\" is the closing for all formal emails." }
     ],
     answerId: "a",
-    explanation: "An unnamed salutation like \"Dear Sir/Madam\" pairs with \"Yours faithfully\". '\"Yours sincerely\" is never used in emails.' tempts because emails differ from letters, but sincerely suits a named reader.",
+    explanation: "An unnamed salutation like \"Dear Sir/Madam\" pairs with \"Yours faithfully\". '\"Yours faithfully\" is the closing for all formal emails.' tempts because this is a formal email, but a named reader would take sincerely.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Listening eagerly" }
     ],
     answerId: "d",
-    explanation: "'All ears' means listening with full attention. 'Hard of hearing' is also about ears, but it means the opposite of keen listening.",
+    explanation: "'All ears' means listening with full attention. 'Hard of hearing' tempts because the idiom mentions ears, but it means unable to hear well.",
     hints: ["Imagine Rohan leaning forward as Grandpa's story begins.", "The idiom is not about the size of ears; how does Rohan pay attention?"]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The problem and its effects, then a request for action" }
     ],
     answerId: "d",
-    explanation: "Paragraph 1 states the problem and its consequences (darkness, safety, accidents). Paragraph 2 makes the request. This is the classic structure of a formal complaint.",
+    explanation: "Paragraph one gives the problem and its effects; paragraph two makes the request. 'A request, then the problem, then a warning' tempts because both parts appear, but the request comes last and there is no warning.",
     hints: ["Find where Arjun first mentions the dark road and where he first says \"I request\".", "Is the request in the email made before or after the reasons are explained?"]
   },
   {
@@ -479,12 +479,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "**Kiara:** We have to hand in the report on the cleanliness drive by Friday, and I haven't even started.\n**Dev:** Relax. Let's break it down. You write the introduction; I'll put together the photos.\n**Kiara:** Fine, but Mrs. Rao said a report shouldn't sound like a diary. No \"I felt so happy\" stuff.\n**Dev:** Right. It needs a heading, the writer's name, the date and place, what happened, and the outcome. Formal and to the point.\n**Kiara:** I keep mixing up \"affect\" and \"effect,\" too. Did the drive have a good effect, or did it affect things well?\n**Dev:** \"Effect\" is usually the noun, meaning the result. \"Affect\" is usually the verb, meaning to influence. The drive had a positive effect.\n**Kiara:** You're a lifesaver. Oh, and Mrs. Rao wants us to mention that the municipal team turned up late.\n**Dev:** Let's put it tactfully: \"The municipal team joined the volunteers at 11 a.m.\"\n**Kiara:** Ha! You really know how to beat around the bush.\n**Dev:** That's not beating around the bush. That's being diplomatic. Now, let's get cracking.\n\nRead the dialogue. \"That's being diplomatic.\" Here, \"diplomatic\" means —",
     options: [
       { id: "a", text: "tactful and sensitive in handling people" },
-      { id: "b", text: "related only to embassies and ambassadors" },
+      { id: "b", text: "vague and indirect" },
       { id: "c", text: "dishonest and secretive" },
       { id: "d", text: "rude but truthful" }
     ],
     answerId: "a",
-    explanation: "Here diplomatic describes Dev's careful, polite wording that avoids offence. 'related only to embassies and ambassadors' tempts as the dictionary meaning, but no embassy is involved.",
+    explanation: "Here diplomatic describes Dev's careful, polite wording that states the fact without offence. 'vague and indirect' tempts because Kiara calls it beating around the bush, but the time is still clearly given.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

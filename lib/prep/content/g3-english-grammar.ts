@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "many" }
     ],
     answerId: "c",
-    explanation: "\"Ice\" begins with a vowel sound, so we say an ice cream.",
+    explanation: "\"Ice\" begins with a vowel sound, so we say an ice cream. 'a' tempts because we say a cake, but a goes before consonant sounds.",
     hints: ["Check the first sound of ice.", "Ice starts with i \u2014 a vowel sound."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "rising" }
     ],
     answerId: "b",
-    explanation: "'Every day' shows a habit, and the sun is one thing, so we say rises. 'rose' tempts because sunrise sounds like a story, but rose is past, not every day.",
+    explanation: "'Every day' shows a habit, and the sun is one thing, so we say rises. 'rise' tempts because it is the present form, but one sun needs the -s: rises.",
     hints: ["Every day = present habit.", "Rose is past; rising needs a helping verb."]
   },
   {
@@ -247,7 +247,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "I will play cricket." }
     ],
     answerId: "c",
-    explanation: "'Played' shows the action already happened. 'I am playing cricket.' tempts because it has a verb with -ing, but it is happening now, so it is present.",
+    explanation: "'Played' shows the action already happened. 'I play cricket.' tempts because it is the same action, but \"Yesterday, I play cricket\" sounds wrong.",
     hints: ["Past tense means the action already happened.", "Look for the -ed form or a past word like played."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "is sleeping" }
     ],
     answerId: "d",
-    explanation: "'Right now' needs an action going on at this moment: is sleeping. 'sleeps' tempts because it is present, but it shows a habit, not this moment.",
+    explanation: "'Right now' needs an action going on at this moment: is sleeping. 'sleeps' tempts because it is present, but it tells what the baby does every day, not now.",
     hints: ["Right now = happening at this moment.", "Is + verb-ing shows an action in progress."]
   },
   {
@@ -497,7 +497,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Them" }
     ],
     answerId: "b",
-    explanation: "Dog begins with a consonant sound, so we use 'a'. 'An' tempts because it is also an article, but 'an' goes before vowel sounds, like 'an owl'.",
+    explanation: "Dog begins with a consonant sound, so we use 'a'. 'An' tempts because it is an article too, but it goes before vowel sounds, as in 'an egg'.",
     hints: ["Dog begins with d \u2014 a consonant.", "Use a before consonant sounds."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "many" }
     ],
     answerId: "c",
-    explanation: "Orange begins with a vowel sound, so we say an orange.",
+    explanation: "Orange begins with a vowel sound, so we say an orange. 'a' tempts because it is the usual word for one thing, but before the o sound we need an.",
     hints: ["Orange starts with o \u2014 a vowel sound.", "Use an before vowel sounds."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "making" }
     ],
     answerId: "b",
-    explanation: "'Every morning' shows a habit, and Appa is one person, so we say makes. 'made' tempts because Appa's tea sounds like a story, but made is past, not every morning.",
+    explanation: "'Every morning' shows a habit, so Appa makes tea. 'make' tempts because it is the plain present form, but with one person like Appa we add -s.",
     hints: ["Every morning = present habit.", "Made is past."]
   },
   {
@@ -575,7 +575,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "is raining" }
     ],
     answerId: "d",
-    explanation: "'Look!' means it is happening right now, so we use is raining. 'rains' tempts because it is present, but it shows a habit, not this moment.",
+    explanation: "'Look!' means it is happening right now, so we use is raining. 'rains' tempts because it is present, but it fits sentences like \"It rains in July.\"",
     hints: ["Look! points to something happening now.", "Is + verb-ing = action in progress."]
   },
   {

@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "are leaving" }
     ],
     answerId: "a",
-    explanation: "Timetable facts use the simple present, and 'the train' is singular, so 'leaves'. 'leave' would need a plural subject.",
+    explanation: "Timetable facts use the simple present, and 'the train' is singular, so 'leaves'. 'leave' tempts because it is present too, but it fits a plural subject such as trains.",
     hints: ["A fixed timetable is a repeated fact, told in the simple present.", "\"The train\" is singular, so the verb needs its he/she/it form."]
   },
   {
@@ -335,13 +335,13 @@ const SET_B: PrepQuestion[] = [
     id: "g7-eng-grammar-b-q02",
     prompt: "Identify the clause type: \u201cwhen the bell rang\u201d in \u201cWe left when the bell rang.\u201d",
     options: [
-      { id: "a", text: "Noun only" },
+      { id: "a", text: "Noun clause" },
       { id: "b", text: "Adverb clause" },
       { id: "c", text: "Adjective phrase only" },
       { id: "d", text: "Interjection" }
     ],
     answerId: "b",
-    explanation: "\"When the bell rang\" tells when we left, so it is an adverb clause. 'Noun only' tempts because bell is a noun inside it, but the whole clause works like an adverb.",
+    explanation: "\"When the bell rang\" tells when we left, so it is an adverb clause. 'Noun clause' tempts because it is a full clause with a subject and verb, but it describes the verb left.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

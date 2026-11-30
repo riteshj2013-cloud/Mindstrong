@@ -49,10 +49,10 @@ const SET_A: PrepQuestion[] = [
       { id: "a", text: "simile" },
       { id: "b", text: "alliteration" },
       { id: "c", text: "pun" },
-      { id: "d", text: "metaphor only without as/like" }
+      { id: "d", text: "metaphor" }
     ],
     answerId: "a",
-    explanation: "\"As if\" introduces a comparison of the opening sky to a ripped seam, so it is a simile. 'metaphor only without as/like' tempts because sky and seam are compared, but the 'as if' marker makes it a simile.",
+    explanation: "\"As if\" introduces a comparison of the opening sky to a ripped seam, so it is a simile. 'metaphor' tempts because sky and seam are compared, but the 'as if' marker makes it a simile.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {

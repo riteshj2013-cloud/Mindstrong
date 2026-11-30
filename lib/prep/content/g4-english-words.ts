@@ -280,7 +280,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "An apostrophe (')" }
     ],
     answerId: "c",
-    explanation: "\"How are you\" asks something, so it needs a question mark. 'A full stop (.)' tempts because most lines end with one, but a question needs a question mark.",
+    explanation: "\"How are you\" is a question, so line 2 needs a question mark. 'A full stop (.)' tempts because most lines end with one, but questions never do.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."],
     figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" role=\"img\" aria-label=\"A postcard with a short message on four numbered lines, and a stamp and address on the right.\"><title>A postcard to Nani</title><desc>A postcard with a short four-line message on the left, numbered 1 to 4, and a stamp and address on the right.</desc><rect x=\"0\" y=\"0\" width=\"400\" height=\"260\" rx=\"0\" fill=\"#fffaf0\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"10\" y=\"15\" width=\"380\" height=\"230\" rx=\"8\" fill=\"#fffdf5\" stroke=\"#8d6e63\" stroke-width=\"2\"/><line x1=\"232\" y1=\"35\" x2=\"232\" y2=\"225\" stroke=\"#bcaaa4\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"36\" cy=\"60\" r=\"13\" fill=\"#2d2d2d\" stroke=\"none\" stroke-width=\"2\"/><text x=\"36\" y=\"66\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#ffffff\">1</text><text x=\"58\" y=\"66\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#2d2d2d\">Dear Nani,</text><circle cx=\"36\" cy=\"105\" r=\"13\" fill=\"#2d2d2d\" stroke=\"none\" stroke-width=\"2\"/><text x=\"36\" y=\"111\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#ffffff\">2</text><text x=\"58\" y=\"111\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#2d2d2d\">How are you</text><circle cx=\"36\" cy=\"150\" r=\"13\" fill=\"#2d2d2d\" stroke=\"none\" stroke-width=\"2\"/><text x=\"36\" y=\"156\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#ffffff\">3</text><text x=\"58\" y=\"156\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#2d2d2d\">I am having fun in Goa.</text><circle cx=\"36\" cy=\"195\" r=\"13\" fill=\"#2d2d2d\" stroke=\"none\" stroke-width=\"2\"/><text x=\"36\" y=\"201\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#ffffff\">4</text><text x=\"58\" y=\"201\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#2d2d2d\">Love, Arjun</text><rect x=\"315\" y=\"30\" width=\"60\" height=\"70\" rx=\"4\" fill=\"#a8dadc\" stroke=\"#457b9d\" stroke-width=\"2\"/><line x1=\"361.0\" y1=\"62.0\" x2=\"367.0\" y2=\"62.0\" stroke=\"#f4a261\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"356.3\" y1=\"73.3\" x2=\"360.5\" y2=\"77.5\" stroke=\"#f4a261\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"345.0\" y1=\"78.0\" x2=\"345.0\" y2=\"84.0\" stroke=\"#f4a261\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"333.6\" y1=\"73.3\" x2=\"329.4\" y2=\"77.5\" stroke=\"#f4a261\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"329.0\" y1=\"62.0\" x2=\"323.0\" y2=\"62.0\" stroke=\"#f4a261\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"333.6\" y1=\"50.6\" x2=\"329.4\" y2=\"46.4\" stroke=\"#f4a261\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"345.0\" y1=\"46.0\" x2=\"345.0\" y2=\"40.0\" stroke=\"#f4a261\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"356.3\" y1=\"50.6\" x2=\"360.5\" y2=\"46.4\" stroke=\"#f4a261\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"345\" cy=\"62\" r=\"12\" fill=\"#f4a261\" stroke=\"none\" stroke-width=\"2\"/><text x=\"245\" y=\"140\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#2d2d2d\">To:</text><text x=\"245\" y=\"165\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#2d2d2d\">Mrs. Kamala Iyer</text><text x=\"245\" y=\"190\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"normal\" fill=\"#2d2d2d\">Pune</text><line x1=\"245\" y1=\"147\" x2=\"378\" y2=\"147\" stroke=\"#d7ccc8\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"245\" y1=\"172\" x2=\"378\" y2=\"172\" stroke=\"#d7ccc8\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"245\" y1=\"197\" x2=\"378\" y2=\"197\" stroke=\"#d7ccc8\" stroke-width=\"1\" stroke-linecap=\"round\"/></svg>", "alt": "A postcard with a short message on four numbered lines, and a stamp and address on the right."}
   },
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "full" }
     ],
     answerId: "d",
-    explanation: "When hungry, we need food; after eating enough, we feel full. 'thirsty' tempts because it is also a need, but it is about water, not the opposite.",
+    explanation: "When hungry, we need food; after eating enough, we feel full. 'thirsty' tempts because it is a need like hunger, but thirst is about water.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "birthday" }
     ],
     answerId: "b",
-    explanation: "-ful means full of, so thankful fits. 'helpless' tempts because it has an ending too, but -less means without, the opposite.",
+    explanation: "The ending -ful means full of, so thankful fits. 'helpless' tempts because it has an ending as well, but -less means without.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -511,7 +511,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "wide" }
     ],
     answerId: "c",
-    explanation: "Tiny and little both mean very small. \"Huge\" is tempting because it is about size too, but it means the opposite.",
+    explanation: "Tiny and little both mean very small. 'huge' tempts because it is a size word you know well, but huge means very big, like an elephant.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -551,7 +551,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "eaten" }
     ],
     answerId: "c",
-    explanation: "\"Eight\" is the number 8. \"Ate\" is the past of eat. They sound the same.",
+    explanation: "\"Eight\" is a number and tells how many pencils Rina has. 'ate' tempts because it sounds just like eight, but ate is the past of eat.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

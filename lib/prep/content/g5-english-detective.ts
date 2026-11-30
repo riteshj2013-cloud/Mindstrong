@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "mine" }
     ],
     answerId: "b",
-    explanation: "Try removing \"Priya and.\" You would say \"I made the labels,\" not \"me made.\" So the subject pronoun \"I\" is correct.",
+    explanation: "Remove \"Priya and\": you would say \"I made the labels\", so \"I\" is right. 'me' tempts because it sounds natural after and, but \"me made the labels\" is wrong.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "has flown" }
     ],
     answerId: "c",
-    explanation: "\"Look!\" shows it is happening now, so we use are flying. 'fly' tempts because it is present, but it shows a habit, not this moment.",
+    explanation: "\"Look!\" shows it is happening now, so we use are flying. 'fly' tempts because it is plain present, but it tells what the children usually do, like a weekend habit.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "or" }
     ],
     answerId: "b",
-    explanation: "\"But\" joins two ideas that go against each other. He wanted to play, but the rain stopped him.",
+    explanation: "But joins two ideas that go against each other: Rohan wanted to play, yet the rain began. 'because' tempts since rain often explains stopping, but it would make the rain his reason for wanting to play.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -468,10 +468,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "Brand-new books" },
       { id: "b", text: "Books with torn pages" },
       { id: "c", text: "Books that had been ignored earlier" },
-      { id: "d", text: "Books that were lost forever" }
+      { id: "d", text: "Books that had gone missing from the library" }
     ],
     answerId: "c",
-    explanation: "\"Once\" means at an earlier time; the books sat unused before. 'Books that were lost forever' tempts because forgotten sounds lost, but they were found and read.",
+    explanation: "\"Once\" means earlier, and the forgotten books had sat unread on the shelves. 'Books that had gone missing from the library' tempts because forgotten sounds like lost, but the books were there, only ignored.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ms. Fernandes" }
     ],
     answerId: "c",
-    explanation: "The writer's name and role usually appear at the end of a notice. Here it is Anita Rao, Club Secretary.",
+    explanation: "The name and role at the end are Anita Rao, Club Secretary. 'The class monitor' tempts because the notice mentions the class monitor, but that person only collects names.",
     hints: ["Look, Link, Decide — find clues in the passage.","Eliminate answers the text does not support."]
   },
   {

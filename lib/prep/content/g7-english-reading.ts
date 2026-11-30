@@ -78,20 +78,20 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Missing libraries" }
     ],
     answerId: "b",
-    explanation: "The passage focuses on light pollution and its effects.",
+    explanation: "The volunteers tackle light aimed upward, which wastes energy and harms wildlife. 'Too many bridges' tempts because it sounds like a city problem, but the passage never mentions bridges.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
     id: "g7-eng-reading-a-q07",
     prompt: "Light pollution is not only an astronomer\u2019s problem. Streetlights that shine upward waste electricity and confuse migrating birds. In several Indian cities, volunteers have begun mapping the brightest blocks and asking shops to tilt or shield outdoor lamps. The change is often simple: aim light at the pavement, not the sky. Within weeks, residents reported seeing more stars from rooftops that once looked washed out. Small habits, multiplied across a neighbourhood, can reopen a window to the night.\n\nWhat simple fix do volunteers suggest?",
     options: [
-      { id: "a", text: "Turn off all electricity forever" },
+      { id: "a", text: "Switch off streetlights for the whole night" },
       { id: "b", text: "Ban bicycles" },
       { id: "c", text: "Aim outdoor lamps at the pavement, not the sky" },
       { id: "d", text: "Plant only spinach" }
     ],
     answerId: "c",
-    explanation: "Volunteers suggest aiming outdoor lamps at the pavement, not the sky. 'Turn off all electricity forever' tempts as the extreme fix, but the passage stresses simple adjustments.",
+    explanation: "Volunteers suggest aiming outdoor lamps at the pavement, not the sky. 'Switch off streetlights for the whole night' tempts because darkness is the goal, but the fix keeps lamps on and points them down.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -189,13 +189,13 @@ const SET_A: PrepQuestion[] = [
     id: "g7-eng-reading-a-q15",
     prompt: "The old ferry still crossed the river at dawn, though a new bridge stood nearby. Fishermen preferred the ferry because it left them closer to their nets. School children preferred the bridge because it was faster. Captain Leela never argued with either group. She simply kept the timetable, polished the railings, and told stories about the river\u2019s moods. \u201cA bridge is a line,\u201d she liked to say. \u201cA ferry is a conversation with water.\u201d\n\nWhat does the contrast between bridge and ferry mainly highlight?",
     options: [
-      { id: "a", text: "That bridges are useless" },
+      { id: "a", text: "That ferries are faster than bridges" },
       { id: "b", text: "That ferries are unsafe" },
       { id: "c", text: "Speed versus a slower, relational journey" },
       { id: "d", text: "That children dislike water" }
     ],
     answerId: "c",
-    explanation: "The bridge stands for speed, the ferry for a slower, relational journey. 'That bridges are useless' tempts because the ferry is praised, but children rightly prefer the faster bridge.",
+    explanation: "The bridge stands for speed and the ferry for a slower, relational journey. 'That ferries are faster than bridges' tempts because the ferry is praised, but children choose the bridge because it is faster.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -217,11 +217,11 @@ const SET_A: PrepQuestion[] = [
     options: [
       { id: "a", text: "Volunteers" },
       { id: "b", text: "Migrating birds" },
-      { id: "c", text: "Only astronomers abroad" },
+      { id: "c", text: "Shopkeepers" },
       { id: "d", text: "Ferry captains" }
     ],
     answerId: "a",
-    explanation: "Volunteers map the brightest blocks and ask shops to adjust lamps. 'Only astronomers abroad' tempts because stars are the goal, but local volunteers do the mapping.",
+    explanation: "Volunteers map the brightest blocks and then ask shops to adjust their lamps. 'Shopkeepers' tempts because they are asked to change their lamps, but the volunteers do the mapping.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -280,13 +280,13 @@ const SET_A: PrepQuestion[] = [
     id: "g7-eng-reading-a-q22",
     prompt: "Every Saturday morning, Ananya wheeled her bicycle to the community garden behind the library. The soil there was dark and soft after the night\u2019s rain. She planted tomato seedlings in neat rows while her neighbour, Mr. Fernandes, watered the spinach beds. \u201cPlants teach patience,\u201d he said. \u201cYou cannot hurry a root.\u201d When the sun climbed higher, they shared chai from a steel flask and watched sparrows hop between the bean poles. Ananya left with muddy shoes and a quiet feeling that the city still had pockets of green worth protecting.\n\nWhat did Ananya plant?",
     options: [
-      { id: "a", text: "Only spinach" },
+      { id: "a", text: "Spinach" },
       { id: "b", text: "Tomato seedlings" },
       { id: "c", text: "Bean poles made of steel" },
       { id: "d", text: "Sparrows" }
     ],
     answerId: "b",
-    explanation: "She planted tomato seedlings in neat rows. 'Only spinach' tempts because spinach is in the garden, but Mr. Fernandes waters it; Ananya plants tomatoes.",
+    explanation: "She planted tomato seedlings in neat rows. 'Spinach' tempts because spinach grows in the garden, but Mr. Fernandes waters it; Ananya plants tomatoes.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -306,13 +306,13 @@ const SET_A: PrepQuestion[] = [
     id: "g7-eng-reading-a-q24",
     prompt: "The old ferry still crossed the river at dawn, though a new bridge stood nearby. Fishermen preferred the ferry because it left them closer to their nets. School children preferred the bridge because it was faster. Captain Leela never argued with either group. She simply kept the timetable, polished the railings, and told stories about the river\u2019s moods. \u201cA bridge is a line,\u201d she liked to say. \u201cA ferry is a conversation with water.\u201d\n\nWhich theme fits best?",
     options: [
-      { id: "a", text: "Speed is the only value" },
+      { id: "a", text: "Old ways are better than new ones" },
       { id: "b", text: "Stories are useless" },
       { id: "c", text: "Bridges erase rivers" },
       { id: "d", text: "Different journeys can serve different needs" }
     ],
     answerId: "d",
-    explanation: "Fishermen and children choose differently, and both needs are met. 'Speed is the only value' tempts because children want speed, but the fishermen value the ferry.",
+    explanation: "Fishermen and children choose differently, and both needs are met. 'Old ways are better than new ones' tempts because the old ferry still runs, but the children rightly use the new bridge.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -376,11 +376,11 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "Become confused by upward light" },
       { id: "b", text: "Prefer chai" },
-      { id: "c", text: "Avoid all cities forever by law" },
+      { id: "c", text: "Are blinded by the bright light" },
       { id: "d", text: "Eat steel" }
     ],
     answerId: "a",
-    explanation: "Upward light confuses birds that navigate by night cues. 'Avoid all cities forever by law' tempts because birds are protected, but the passage describes confusion, not laws.",
+    explanation: "The passage says upward light confuses migrating birds. 'Are blinded by the bright light' tempts because the light is strong, but the passage describes confusion, not blindness.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -389,11 +389,11 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "Stars cannot return" },
       { id: "b", text: "Fixes are often simple and local" },
-      { id: "c", text: "Only new laws abroad work" },
+      { id: "c", text: "Cities must switch off every light" },
       { id: "d", text: "Mapping is impossible" }
     ],
     answerId: "b",
-    explanation: "Simple lamp adjustments across a neighbourhood make a difference. 'Only new laws abroad work' tempts because big change sounds legal, but the passage stresses local fixes.",
+    explanation: "Simple lamp adjustments across a neighbourhood made a difference within weeks. 'Cities must switch off every light' tempts because darkness helps the stars, but the passage asks only for small changes.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "At dawn" }
     ],
     answerId: "d",
-    explanation: "The old ferry still crossed the river at dawn.",
+    explanation: "The first sentence says the ferry crossed the river at dawn. 'Only at midnight' tempts because it also names a time of day, but the passage gives dawn.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Submarine" }
     ],
     answerId: "b",
-    explanation: "She wheeled her bicycle to the garden.",
+    explanation: "She wheeled her bicycle to the garden. 'Ferry' tempts because it is also a way to travel, but wheeled shows she pushed a bicycle.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Reclaiming the Night Sky" }
     ],
     answerId: "d",
-    explanation: "The focus is reducing light pollution to see stars again.",
+    explanation: "The passage is about cutting light pollution so stars can be seen again. 'How to Build a Bridge' tempts because the passage gives a how-to fix, but the fix is for lamps, not bridges.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -533,10 +533,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "The river\u2019s moods" },
       { id: "b", text: "Library rules" },
       { id: "c", text: "Tomato prices" },
-      { id: "d", text: "Star maps only" }
+      { id: "d", text: "The fishermen's nets" }
     ],
     answerId: "a",
-    explanation: "She told stories about the river’s moods. 'Star maps only' tempts because stars appear in the light passage, but the captain's stories are about the river.",
+    explanation: "She told stories about the river’s moods. 'The fishermen's nets' tempts because fishermen ride her ferry to reach their nets, but her stories are about the river.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Closing the night sky" }
     ],
     answerId: "b",
-    explanation: "Volunteers working with local shops is community action. 'Ignoring the problem' tempts only if you miss who acts, but asking shops to shield lamps tackles the problem directly.",
+    explanation: "Volunteers working with local shops is community action. 'Increasing glare' tempts because the action is about lamps, but shielding them points light down and cuts glare.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Rain vs chai" }
     ],
     answerId: "c",
-    explanation: "The passage turns on two ways of crossing the river.",
+    explanation: "The passage keeps comparing the ferry with the bridge. 'Stars vs sparrows' tempts because it is also a pair of things, but the passage compares two ways to cross the river.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Ananya and a neighbour tend a city garden and value patient green spaces" }
     ],
     answerId: "d",
-    explanation: "Summary must cover garden work and the protective feeling.",
+    explanation: "The best summary covers the garden work and Ananya's feeling about green spaces. 'Ananya builds a bridge' tempts because it names Ananya, but she tends a garden, not a bridge.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

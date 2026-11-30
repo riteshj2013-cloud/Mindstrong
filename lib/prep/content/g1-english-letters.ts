@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "E" }
     ],
     answerId: "b",
-    explanation: "A, B, C: C comes right after B. A is tempting because it is next to B, but A comes before B, not after.",
+    explanation: "In the alphabet, C comes right after B. 'A' tempts because it sits next to B, but it comes before B, not after.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "10" }
     ],
     answerId: "b",
-    explanation: "A is a letter of the alphabet. 10 is tempting because it is written with signs too, but it is a number, not a letter.",
+    explanation: "'A' is a letter of the alphabet. '10' tempts because it looks like writing, but it is a number, not a letter.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "1" }
     ],
     answerId: "a",
-    explanation: "S-U-N has 3 letters. 2 is tempting if you miss the middle letter U, but count each one: S, U, N.",
+    explanation: "S-U-N has 3 letters. '2' tempts if you miss the middle letter U, but count each one: S, U, N.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -130,7 +130,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "A" }
     ],
     answerId: "b",
-    explanation: "INDIA starts with I. N is tempting because it is the next letter, but the first letter is I.",
+    explanation: "INDIA starts with I. 'N' tempts because it is the next letter, but the first letter is I.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "6" }
     ],
     answerId: "a",
-    explanation: "A, E, I, O, U: there are 5 vowels in the list. 4 is tempting if you miss one, so count them one by one.",
+    explanation: "The list AEIOU has 5 vowels. '4' tempts if you miss one, so count them one by one.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -224,7 +224,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "F" }
     ],
     answerId: "b",
-    explanation: "C comes just before D. B is tempting because it is also before D, but it is two places before; C is right before.",
+    explanation: "C comes just before D. 'B' tempts because it is also before D, but it is two places before; C is right before.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -263,7 +263,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "a",
-    explanation: "D-O-G has 3 letters. 2 is tempting if you miss the middle letter O, but count each one: D, O, G.",
+    explanation: "D-O-G has 3 letters. '2' tempts if you miss the middle letter O, but count each one: D, O, G.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -289,7 +289,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "P" }
     ],
     answerId: "a",
-    explanation: "The capital of b is B. D is tempting because the small b and capital D look alike, but the capital of b is B.",
+    explanation: "The capital of 'b' is 'B'. 'D' tempts because 'b' and 'D' look alike, but the capital of 'b' is 'B'.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "E" }
     ],
     answerId: "b",
-    explanation: "APPLE starts with A. P is tempting because it comes twice in the word, but the first letter is A.",
+    explanation: "APPLE starts with 'A'. 'P' tempts because it comes twice in the word, but the first letter is 'A'.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "K" }
     ],
     answerId: "c",
-    explanation: "7 is a number, not a letter. Z is tempting because it is at the very end of the alphabet and looks a bit like a 7, but it is still a letter.",
+    explanation: "'7' is a number, not a letter. 'Z' tempts because it looks a bit like a 7, but it is still a letter.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "3" }
     ],
     answerId: "d",
-    explanation: "Y-E-S has 3 letters. 2 is tempting because the word is short, but count each one: Y, E, S.",
+    explanation: "Y-E-S has 3 letters. '2' tempts because the word is short, but count each one: Y, E, S.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {

@@ -99,12 +99,12 @@ const SET_A: PrepQuestion[] = [
     prompt: "On market day, Amma buys vegetables from the same stall each week. The vendor, Uncle Raju, always weighs the tomatoes carefully and never rushes. Yesterday Amma asked for two kilos of tomatoes and a bunch of coriander. Uncle Raju smiled and said the coriander was fresh from his brother’s farm. Amma paid ₹90 and thanked him. On the walk home, she told her son that honest traders make shopping a pleasure.\n\nWhat quality of Uncle Raju is highlighted?",
     options: [
       { id: "a", text: "He rushes customers" },
-      { id: "b", text: "He sells only fruit" },
+      { id: "b", text: "He offers the lowest prices in the market" },
       { id: "c", text: "He ignores Amma" },
       { id: "d", text: "He weighs carefully and never rushes" }
     ],
     answerId: "d",
-    explanation: "He weighs tomatoes carefully and never rushes. 'He sells only fruit' tempts because a stall could sell fruit, but he sells vegetables and coriander.",
+    explanation: "He weighs the tomatoes carefully and never rushes. 'He offers the lowest prices in the market' tempts because Amma calls him an honest trader, but prices are never compared.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -166,10 +166,10 @@ const SET_A: PrepQuestion[] = [
       { id: "a", text: "After lunch" },
       { id: "b", text: "Before breakfast" },
       { id: "c", text: "At midnight" },
-      { id: "d", text: "On Sunday only" }
+      { id: "d", text: "After school" }
     ],
     answerId: "a",
-    explanation: "The club met after lunch. 'On Sunday only' tempts because the library visit was on Sunday, but the club met at school after lunch.",
+    explanation: "The first sentence says the club met after lunch. 'After school' tempts because it also starts with after, but the passage says lunch, not school.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -195,7 +195,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "buys tomatoes" }
     ],
     answerId: "c",
-    explanation: "Rohan said sorting plastic keeps drains cleaner.",
+    explanation: "Rohan said sorting plastic from kitchen waste keeps drains cleaner. 'grows mangroves' tempts because Ananya links recycling with saving trees, but that is her point about paper.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -216,12 +216,12 @@ const SET_A: PrepQuestion[] = [
     prompt: "The school science club met after lunch. Ananya explained that recycling paper saves trees, and Rohan added that sorting plastic from kitchen waste keeps drains cleaner. Their teacher, Mr Das, asked each member to bring one idea for the annual fair. Ananya suggested a stall that shows how to make seed balls. Rohan wanted a demo on composting. Everyone clapped when Mr Das said both ideas could share one corner of the hall.\n\nAnanya’s fair idea was a stall about —",
     options: [
       { id: "a", text: "Making seed balls" },
-      { id: "b", text: "Composting only" },
+      { id: "b", text: "A demo on composting" },
       { id: "c", text: "Selling tomatoes" },
       { id: "d", text: "Indoor cricket" }
     ],
     answerId: "a",
-    explanation: "Ananya suggested a stall showing how to make seed balls. 'Composting only' tempts because composting is also a fair idea, but it was Rohan's, not Ananya's.",
+    explanation: "Ananya suggested a stall showing how to make seed balls. 'A demo on composting' tempts because it is also a fair idea, but it was Rohan's, not Ananya's.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "To the indoor hall" }
     ],
     answerId: "d",
-    explanation: "Practice moves to the indoor hall.",
+    explanation: "The coach moves practice to the indoor hall on rainy evenings. 'To the library' tempts because it is also an indoor room, but the passage names the indoor hall.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -335,13 +335,13 @@ const SET_B: PrepQuestion[] = [
     id: "g6-eng-comp-b-q02",
     prompt: "Every Sunday, Kabir and his sister Meera visit the neighbourhood library. Kabir chooses science magazines, while Meera looks for folk tales. Last week, the librarian, Mrs Rao, showed them a new shelf of books written by Indian authors. Meera borrowed a story about a girl who plants trees along a dry river. Kabir found an article on how mangroves protect the coast during storms. Before leaving, they promised to return the books in ten days.\n\nThe new shelf held books by —",
     options: [
-      { id: "a", text: "only foreign authors" },
+      { id: "a", text: "Meera and Kabir" },
       { id: "b", text: "Indian authors" },
       { id: "c", text: "Mrs Rao alone" },
       { id: "d", text: "scientists only" }
     ],
     answerId: "b",
-    explanation: "Mrs Rao showed a shelf of books by Indian authors. 'only foreign authors' tempts if you think new shelves bring imported books, but the passage says Indian authors.",
+    explanation: "Mrs Rao showed a new shelf of books by Indian authors. 'Meera and Kabir' tempts because they borrow from the library, but they are readers, not writers.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -403,10 +403,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "once a year" },
       { id: "b", text: "never" },
       { id: "c", text: "each week" },
-      { id: "d", text: "only in the monsoon" }
+      { id: "d", text: "every day" }
     ],
     answerId: "c",
-    explanation: "She buys from the same stall each week. 'only in the monsoon' tempts because the monsoon comes up in a later passage, but her shopping is weekly.",
+    explanation: "The first sentence says she buys from the same stall each week. 'every day' tempts because it is also a regular habit, but the passage names a week.",
     hints: ["Read the first sentence of the passage for how often Amma visits.", "Look at the time phrase right after \"from the same stall\"."]
   },
   {
@@ -429,10 +429,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "friendly" },
       { id: "b", text: "rude" },
       { id: "c", text: "afraid" },
-      { id: "d", text: "silent always" }
+      { id: "d", text: "busy" }
     ],
     answerId: "a",
-    explanation: "Smiling while talking about fresh coriander suggests friendliness. 'silent always' tempts because he works carefully, but he chats with Amma.",
+    explanation: "Smiling while chatting with Amma about fresh coriander suggests he is friendly. 'busy' tempts because he works carefully at his stall, but a smile shows warmth, not hurry.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -543,13 +543,13 @@ const SET_B: PrepQuestion[] = [
     id: "g6-eng-comp-b-q18",
     prompt: "The school science club met after lunch. Ananya explained that recycling paper saves trees, and Rohan added that sorting plastic from kitchen waste keeps drains cleaner. Their teacher, Mr Das, asked each member to bring one idea for the annual fair. Ananya suggested a stall that shows how to make seed balls. Rohan wanted a demo on composting. Everyone clapped when Mr Das said both ideas could share one corner of the hall.\n\nWhich statement is true?",
     options: [
-      { id: "a", text: "Only Ananya may present" },
+      { id: "a", text: "Rohan's idea needs a separate corner" },
       { id: "b", text: "Both ideas can share one corner" },
       { id: "c", text: "Mr Das forbade recycling talk" },
       { id: "d", text: "The club met before breakfast" }
     ],
     answerId: "b",
-    explanation: "Mr Das said both ideas could share one corner. 'Only Ananya may present' tempts because her idea came first, but both ideas were accepted.",
+    explanation: "Mr Das said both ideas could share one corner. 'Rohan's idea needs a separate corner' tempts because the two ideas are different, but Mr Das put them together.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -588,20 +588,20 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "A mangrove fact" }
     ],
     answerId: "a",
-    explanation: "Priya told her friend that idea.",
+    explanation: "Priya tells her friend this idea as her own view, so it is her belief. 'Mrs Rao’s library rule' tempts because the sentence sounds like advice, but no rule is given; Priya is speaking.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
     id: "g6-eng-comp-b-q22",
     prompt: "During the monsoon, the cricket ground near Priya’s house turns muddy. Priya’s coach moves practice to the indoor hall on rainy evenings. Last Tuesday, lightning flashed and practice was cut short. Priya used the extra time to mend her bat grip. She told her friend that patience is part of becoming a better player. On Wednesday the sun returned, and the team practised fielding until dusk.\n\nOn Wednesday the team practised —",
     options: [
-      { id: "a", text: "batting only for one minute" },
+      { id: "a", text: "batting in the rain" },
       { id: "b", text: "fielding until dusk" },
       { id: "c", text: "sewing" },
       { id: "d", text: "recycling paper" }
     ],
     answerId: "b",
-    explanation: "They practised fielding until dusk. 'batting only for one minute' tempts because batting is part of cricket, but Wednesday was for fielding.",
+    explanation: "On Wednesday the sun returned and the team practised fielding until dusk. 'batting in the rain' tempts because rain cut practice short earlier, but Wednesday was sunny.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Rain, Practice and Patience" }
     ],
     answerId: "d",
-    explanation: "The focus is rainy practice, patience and returning to the ground. 'Library Sundays' tempts because it names an earlier passage, but it does not fit this one.",
+    explanation: "The passage is about rainy practice, patience and the team's return to the ground. 'Mangroves at War' tempts because the passage has a stormy, wet setting, but it is about cricket practice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
