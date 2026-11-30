@@ -85,7 +85,7 @@ export const G7_SCIENCE_HINT_FIXES: Record<string, HintOverlay> = {
   "g7-sci-heat-b-q11": ["Mercury in a thermometer is heated. What happens to the size of most liquids when they warm up?"],
   "g7-sci-heat-b-q12": ["Look at the highest number on a clinical thermometer scale. Is it above or below 100 °C?"],
   "g7-sci-heat-b-q13": ["Insulation in buildings keeps rooms cool in summer and warm in winter. What does it do to heat moving through the walls?"],
-  "g7-sci-heat-b-q20": ["In a clinical thermometer the kink does not sit at the top tip, so drop the top tip."],
+  "g7-sci-heat-b-q20": ["The kink must stop mercury running back to where it is stored. Where in a clinical thermometer is the mercury stored?"],
   "g7-sci-heat-b-q22": ["In convection, a heated fluid spreads out into more space. What happens to how heavy each cupful of it is?"],
   "g7-sci-heat-b-q23": ["A flame heats only a small spot. What could the wire gauze do with that heat before it reaches the glass beaker?"],
   "g7-sci-acids-a-q07": ["Pure water reads exactly 7 on this scale, and pure water is not an acid, so drop that reading."],

@@ -584,7 +584,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Bulb" }
     ],
     answerId: "d",
-    explanation: "In a mercury clinical thermometer the kink is a narrowing just above the bulb, below every reading on the scale. “Top tip only” is tempting because readings are taken higher up the stem, but a kink at the far end would sit above them all and do nothing. A digital screen and a battery belong to digital thermometers, which have no kink.",
+    explanation: "Constriction is just above the bulb.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
