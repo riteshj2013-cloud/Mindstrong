@@ -183,7 +183,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "−6" }
     ],
     answerId: "b",
-    explanation: "The term 5x has coefficient 5. 3 is tempting if you factor by grouping but pair the wrong terms.",
+    explanation: "The x term is 5x, the term with x to the power 1, so its coefficient is 5. 3 is tempting if you read the first number in the expression, but 3 belongs to x³.",
     hints: ["Find the term with x to the power 1 (no square or cube) and read the number in front of it."]
   },
   {
@@ -196,7 +196,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "x − 3" }
     ],
     answerId: "c",
-    explanation: "(x + 2)(x + 3) = x² + 5x + 6. x + 2 is tempting if you divide and forget there may be a remainder.",
+    explanation: "Factorise: x² + 5x + 6 = (x + 2)(x + 3), since 2 + 3 = 5 and 2 × 3 = 6. So dividing by x + 2 leaves x + 3. x + 5 is tempting if you divide term by term, x² ÷ x = x and 5x ÷ x = 5, and ignore the 6.",
     hints: ["Factorise x² + 5x + 6 into two brackets, one of which is (x + 2)."]
   },
   {
@@ -368,7 +368,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "2(ab + bc + ca)" }
     ],
     answerId: "d",
-    explanation: "Expand (a+b+c)² = a²+b²+c² + 2(ab+bc+ca). ab + bc + ca is tempting if you factor by grouping but pair the wrong terms.",
+    explanation: "Expanding gives (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca. Taking away a² + b² + c² leaves 2ab + 2bc + 2ca = 2(ab + bc + ca). ab + bc + ca is tempting if you forget that each cross term appears twice.",
     hints: ["Expand (a + b + c)² fully, then take away the a², b² and c² terms."]
   },
   {
@@ -615,7 +615,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "c",
-    explanation: "Leading coefficient belongs to the highest-degree term: −7. −1 is tempting if you divide and forget there may be a remainder.",
+    explanation: "The leading term is the one with the highest power, −7x⁵. Its coefficient, sign included, is −7. 5 is tempting if you give the power of x, which is the degree, instead of the number in front.",
     hints: ["Find the term with the highest power of x and read the number in front of it, with its sign."]
   },
   {

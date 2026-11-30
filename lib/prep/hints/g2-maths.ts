@@ -21,7 +21,7 @@ export const G2_MATHS_HINTS: Record<string, HintOverlay> = {
   "g2-maths-place-b-q01": ["Left digit."],
   "g2-maths-place-b-q02": ["Right digit."],
   "g2-maths-place-b-q03": ["7 bundles of ten."],
-  "g2-maths-place-b-q04": ["Re-check number, ones against every clue, then drop options that fail one of them."],
+  "g2-maths-place-b-q04": ["Each ten is a bundle of 10 sticks. Even 4 tens fall short of a hundred sticks, so cross out the choice in the hundreds."],
   "g2-maths-place-b-q05": ["Place values."],
   "g2-maths-place-b-q06": ["Compare tens."],
   "g2-maths-place-b-q07": ["Right digit."],

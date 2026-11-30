@@ -196,7 +196,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "−2" }
     ],
     answerId: "c",
-    explanation: "Difference of squares: 7 − 5 = 2. −2 is tempting if you square only one side of an equation with square roots.",
+    explanation: "Use (a − b)(a + b) = a² − b²: (√7)² − (√5)² = 7 − 5 = 2. 12 is tempting if you add the squares, 7 + 5 = 12, instead of taking one from the other.",
     hints: ["Use (a − b)(a + b) = a² − b² with a = √7 and b = √5."]
   },
   {
@@ -524,7 +524,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "1/(√5 − 2)" }
     ],
     answerId: "a",
-    explanation: "Adding 2 − √5 cancels: (√5 − 2) + (2 − √5) = 0. √5 + 2 is tempting if you square only one side of an equation with square roots.",
+    explanation: "The additive inverse is what you add to get 0, so both terms change sign: −(√5 − 2) = 2 − √5. Check: (√5 − 2) + (2 − √5) = 0. −√5 − 2 is tempting if you change the sign of √5 but keep the −2 as it is.",
     hints: ["The additive inverse is −(√5 − 2). Multiply each term inside the bracket by −1."]
   },
   {

@@ -68,7 +68,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Shape D" }
     ],
     answerId: "a",
-    explanation: "A triangle has exactly 3 straight sides, and Shape A is the only shape with 3. Shape B is tempting if you skip one side while counting the square's 4 sides, since 4 − 1 = 3.",
+    explanation: "A triangle has exactly 3 straight sides, and Shape A is the only shape with 3. Shape B is a square tipped onto one corner, so it looks like a diamond, but it still has 4 sides. Shape B is tempting if you miss one of those sides and count 4 − 1 = 3.",
     hints: ["Count the straight sides on each shape; a triangle has 3."],
     figure: {"type": "svg", "markup": "<svg viewBox=\"0 0 470 190\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" role=\"img\" aria-label=\"Four polygons labelled A to D\">\n  <rect class=\"bg\" x=\"0\" y=\"0\" width=\"470\" height=\"190\" fill=\"#fff\"/>\n  <text class=\"title\" x=\"240\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#333\">Count the sides</text>\n  <polygon class=\"part poly\" points=\"70.0,58.0 106.4,121.0 33.6,121.0\" fill=\"#e3f2fd\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label option-label\" x=\"70\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">A</text>\n  <polygon class=\"part poly\" points=\"180.0,58.0 222.0,100.0 180.0,142.0 138.0,100.0\" fill=\"#e8f5e9\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label option-label\" x=\"180\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">B</text>\n  <polygon class=\"part poly\" points=\"290.0,58.0 329.9,87.0 314.7,134.0 265.3,134.0 250.1,87.0\" fill=\"#fff8e1\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label option-label\" x=\"290\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">C</text>\n  <polygon class=\"part poly\" points=\"400.0,58.0 436.4,79.0 436.4,121.0 400.0,142.0 363.6,121.0 363.6,79.0\" fill=\"#fce4ec\" stroke=\"#333\" stroke-width=\"2\"/>\n  <text class=\"label option-label\" x=\"400\" y=\"158\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#1565c0\">D</text>\n  <text class=\"label small\" x=\"240\" y=\"178\" font-size=\"11\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#666\">All shapes are closed with straight sides.</text>\n</svg>", "alt": "Four shapes in a row. A is a triangle, B a square, C a pentagon and D a hexagon."}
   },
@@ -83,7 +83,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "A closed triangle has no gap and exactly 3 straight sides. Only Shape A has both. Shape C is tempting if you check only that the shape is closed. The circle has no gap, but it has no straight sides at all.",
-    hints: ["A closed shape has no gap — the pencil ends where it began."],
+    hints: ["Look at each shape in turn and test it against both bold words, one word at a time, before you decide."],
     figure: {"type": "svg", "markup": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" role=\"img\" aria-label=\"Four shapes A to D open or closed\">\n  <rect class=\"bg\" x=\"0\" y=\"0\" width=\"480\" height=\"240\" fill=\"#fff\"/>\n  <text class=\"title\" x=\"240\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#333\">Open or closed?</text>\n  <rect class=\"part panel\" x=\"10\" y=\"34\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"24\" y=\"56\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">A</text>\n  <polygon class=\"part\" points=\"122,50 162,110 82,110\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"2\"/>\n  <rect class=\"part panel\" x=\"245\" y=\"34\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"259\" y=\"56\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">B</text>\n  <path class=\"part\" d=\"M 410 70 A 35 35 0 1 0 410 108\" fill=\"none\" stroke=\"#333\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <rect class=\"part panel\" x=\"10\" y=\"134\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"24\" y=\"156\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">C</text>\n  <circle class=\"part\" cx=\"122\" cy=\"180\" r=\"32\" fill=\"#bbdefb\" stroke=\"#333\" stroke-width=\"2\"/>\n  <rect class=\"part panel\" x=\"245\" y=\"134\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"259\" y=\"156\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">D</text>\n  <path class=\"part\" d=\"M 280 180 Q 310 150 340 180 T 400 180\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n</svg>", "alt": "Four panels. A is a closed triangle. B is an open C-shaped curve. C is a closed circle. D is an open wavy line."}
   },
   {
@@ -323,7 +323,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "d",
     explanation: "The minute hand turns 360° in 60 minutes, so it turns 360 ÷ 60 = 6° each minute. In 20 minutes it turns 20 × 6 = 120°. 20° is tempting if you take one minute as one degree.",
-    hints: ["The minute hand turns 30° every 5 minutes. How far does it go from 2:00 to 2:20?"]
+    hints: ["A quarter hour turns the minute hand 90°. From 2:00 to 2:20 is more than a quarter hour, so cross out the choice below 90°."]
   }
 ];
 
@@ -418,7 +418,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The letter M" }
     ],
     answerId: "d",
-    explanation: "An open shape has ends that do not meet. The letter M starts at one point and finishes at another, so it is open; each of the other shapes joins up with no gap. A triangle is tempting if you think the shape with the fewest sides, just 3, must be the least closed.",
+    explanation: "An open shape has ends that do not meet. The letter M starts at one point and finishes at another, so it is open; each of the other shapes joins up with no gap. A triangle is tempting if you mistake its sharp corners for loose ends. At each corner two sides meet, so nothing is left open.",
     hints: ["An open shape does not end where it starts. Trace each one: which leaves a gap?"]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "Penta means 5, so a closed shape with 5 straight sides is a pentagon. Hexagon is tempting because the two names sound alike, but hexa means 6, one side too many for this border.",
-    hints: ["Shape names count sides: tri for 3, quad for 4, hexa for 6. Which name means 5 sides?"]
+    hints: ["Quad names belong to four-sided figures, like a square field. This rangoli border has one side more, so cross out the quad name."]
   },
   {
     id: "g5-maths-angles-b-q11",

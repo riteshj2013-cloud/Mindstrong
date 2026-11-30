@@ -79,7 +79,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "15" }
     ],
     answerId: "c",
-    explanation: "Substituting y = 3 gives 15 + 3 = 18, so LHS = RHS. 4 is tempting if you test only part of the equation or slip on arithmetic when substituting; only 3 makes LHS equal RHS.",
+    explanation: "Take 3 from both sides: 5y = 18 − 3 = 15. Then divide by 5: y = 15 ÷ 5 = 3. Check: 5 × 3 + 3 = 18. 15 is tempting if you stop at 5y = 15 and forget to divide by 5.",
     hints: ["Take the constant away from both sides of 5y + … = 18 so that only 5y is left, then divide by 5."]
   },
   {
@@ -209,7 +209,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "29 cm" }
     ],
     answerId: "a",
-    explanation: "2(b + 6 + b) = 64 gives 4b + 12 = 64, so b = 13 cm, while 19 cm is the length. 10 cm is tempting if you flip a sign once too often while collecting like terms; careful collection gives 13 cm.",
+    explanation: "Call the breadth b, so the length is b + 6. Then 2(b + b + 6) = 64, so 4b + 12 = 64, 4b = 52 and b = 13 cm. 19 cm is tempting if you give the length, 13 + 6 = 19, when the question asks for the breadth.",
     hints: ["Let the breadth be b, so the length is b + 6. Use perimeter = 2(length + breadth) = 64."]
   },
   {
@@ -248,7 +248,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "3x + 4 = \u22122" }
     ],
     answerId: "d",
-    explanation: "Substituting x = −2 gives 3(−2) + 4 = −2, so LHS = RHS, while every other equation is solved by x = 2. x/2 = 1 is tempting if you solve for the wrong variable letter or drop a term when expanding brackets; the solution is 3x + 4 = −2.",
+    explanation: "Put x = −2 into 3x + 4: 3 × (−2) + 4 = −6 + 4 = −2. Both sides match, so 3x + 4 = −2 is the one. 5 − x = 3 is tempting if you take away 2 instead of taking away −2: 5 − 2 = 3, but 5 − (−2) = 7.",
     hints: ["Put x = −2 into each equation and check whether the left side equals the right side."]
   },
   {
@@ -261,7 +261,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "17 years" }
     ],
     answerId: "b",
-    explanation: "Six years ago, (k + 5 − 6) = 2(k − 6), so k − 1 = 2k − 12 and k = 11, while 16 is Meera's age. 16 years is tempting if you substitute back incorrectly when checking; only 11 years satisfies the original equation.",
+    explanation: "Let Kabir be k, so Meera is k + 5. Six years ago, k − 1 = 2(k − 6), so k − 1 = 2k − 12 and k = 11 years. 16 years is tempting because it is Meera's age now, 11 + 5 = 16, but the question asks about Kabir.",
     hints: ["Let Kabir be k, so Meera is k + 5. Six years ago their ages were k − 6 and k − 1."]
   },
   {
@@ -274,7 +274,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "27" }
     ],
     answerId: "a",
-    explanation: "With t notes of ₹20, 10(36 − t) + 20t = 540 gives 360 + 10t = 540, so t = 18. 15 is tempting if you multiply both sides by the reciprocal of the wrong factor; the correct inverse operation gives 18.",
+    explanation: "Let t be the number of ₹20 notes, so 36 − t are ₹10 notes. Then 20t + 10(36 − t) = 540, so 10t + 360 = 540, 10t = 180 and t = 18. 27 is tempting if you share ₹540 into ₹20 notes only: 540 ÷ 20 = 27, forgetting the ₹10 notes.",
     hints: ["Let t be the number of ₹20 notes, so 36 − t are ₹10 notes. Their total value is ₹540."]
   },
   {
@@ -287,7 +287,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "3 hours" }
     ],
     answerId: "d",
-    explanation: "Moving towards each other, they close the gap at 50 + 60 = 110 km/h, so 110t = 330 gives t = 3 hours. 33 hours is tempting if you add a constant that should be subtracted when isolating the variable; balancing both sides gives 3 hours.",
+    explanation: "Moving towards each other, the gap shrinks by 50 + 60 = 110 km every hour. So the time is 330 ÷ 110 = 3 hours. 33 hours is tempting if you use the difference of the speeds, 60 − 50 = 10 km/h, as if one bus chased the other: 330 ÷ 10 = 33.",
     hints: ["Moving towards each other, the buses close the 330 km gap by 50 + 60 km every hour."]
   },
   {
@@ -329,7 +329,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5 = p/2" }
     ],
     answerId: "a",
-    explanation: "2a + 3 has no equals sign, so it is an expression and not an equation. 7y = 21 is tempting if you move a term across the equals sign without changing its sign; solving carefully gives 2a + 3.",
+    explanation: "An equation needs an equals sign. 2a + 3 has none, so it is an expression, not an equation. 5 = p/2 is tempting if you think the unknown must sit on the left, but it has an equals sign, so it is an equation.",
     hints: ["An equation must have an equals sign. Look for the one with no left and right sides."]
   },
   {
@@ -394,7 +394,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "4" }
     ],
     answerId: "a",
-    explanation: "Substituting m = 3 gives 6 − 6 = 0, so LHS = RHS. 4 is tempting if you test only part of the equation or slip on arithmetic when substituting; only 3 makes LHS equal RHS.",
+    explanation: "Add 2m to both sides: 6 = 2m, so m = 6 ÷ 2 = 3. Check: 6 − 2 × 3 = 0. −3 is tempting if you move the 6 across without changing its sign: −2m = 6 gives m = −3.",
     hints: ["Add 2m to both sides of 6 − 2m = 0, then divide by 2."]
   },
   {
@@ -407,7 +407,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "-27" }
     ],
     answerId: "b",
-    explanation: "Subtracting 15 from both sides gives x = 12 − 15 = −3. 3 is tempting if you add the constant instead of subtracting it from both sides; moving the constant correctly gives -3.",
+    explanation: "Take 15 from both sides: x = 12 − 15 = −3. Check: −3 + 15 = 12. 3 is tempting if you work out 15 − 12 = 3, taking the smaller number from the larger and losing the minus sign.",
     hints: ["Subtract 15 from both sides of 12 = x + 15."]
   },
   {
@@ -446,7 +446,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "-7" }
     ],
     answerId: "b",
-    explanation: "Subtracting 3x from both sides gives 5x = 35, so x = 7. 35/11 is tempting if you add the constant instead of subtracting it from both sides; moving the constant correctly gives 7.",
+    explanation: "Take 3x from both sides: 8x − 3x = 35, so x = 35 ÷ (8 − 3) = 7. Check: 8 × 7 = 56 and 3 × 7 + 35 = 56. 35/11 is tempting if you add 3x to 8x instead: 11x = 35 gives x = 35/11.",
     hints: ["Subtract 3x from both sides of 8x = 3x + 35, then divide by the new coefficient of x."]
   },
   {
@@ -498,7 +498,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "38" }
     ],
     answerId: "b",
-    explanation: "With n, n + 2 and n + 4, the equation 3n + 6 = 102 gives n = 32, so the largest is 36. 34 is tempting if you flip a sign once too often while collecting like terms; careful collection gives 36.",
+    explanation: "Call the numbers n, n + 2 and n + 4, so 3n + 6 = 102. Then 3n = 96 and n = 32, so the largest is n + 4 = 36. 32 is tempting if you stop at n, which is the smallest of the three.",
     hints: ["Call the even integers n, n + 2 and n + 4. Set their sum to 102, then find the largest."]
   },
   {
@@ -511,7 +511,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "17 years" }
     ],
     answerId: "a",
-    explanation: "With s + (s + 4) = 30 we get 2s = 26, so Sana is 13, while 17 is her brother's age. 11 years is tempting if you solve for the wrong variable letter or drop a term when expanding brackets; the solution is 13 years.",
+    explanation: "Let Sana be s years old, so her brother is s + 4. Then s + s + 4 = 30, so 2s = 26 and s = 13 years. 17 years is tempting if you find the brother's age, 13 + 4 = 17, instead of Sana's.",
     hints: ["Let Sana be s years old, so her brother is s + 4. Write s + (s + 4) = 30 and solve."]
   },
   {
@@ -524,7 +524,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "36 cm" }
     ],
     answerId: "c",
-    explanation: "2s + 14 = 50 gives 2s = 36, so each equal side is 18 cm, while 36 cm is the two sides together. 25 cm is tempting if you substitute back incorrectly when checking; only 18 cm satisfies the original equation.",
+    explanation: "The two equal sides share what is left after the base: 50 − 14 = 36 cm. So each equal side is 36 ÷ 2 = 18 cm. 36 cm is tempting because it is both equal sides together, not one side.",
     hints: ["The two equal sides plus the base of 14 cm make 50 cm. Write 2s + 14 = 50."]
   },
   {
@@ -563,7 +563,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "y \u2212 3/2 = 3" }
     ],
     answerId: "a",
-    explanation: "Substituting y = 3/2 gives 4 × 3/2 − 1 = 6 − 1 = 5, so LHS = RHS. 2y + 3 = 5 is tempting if you multiply both sides by the reciprocal of the wrong factor; the correct inverse operation gives 4y − 1 = 5.",
+    explanation: "Put y = 3/2 into 4y − 1: 4 × 3/2 − 1 = 6 − 1 = 5. So 4y − 1 = 5 is true. 6y = 4 is tempting if you use y = 2/3 by mistake. Then 6 × 2/3 = 4, but in fact 6 × 3/2 = 9.",
     hints: ["Put y = 3/2 into each equation and check whether the left side equals the right side."]
   },
   {
@@ -576,7 +576,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "35 years" }
     ],
     answerId: "b",
-    explanation: "In 4 years, s + 30 = 3(s + 4), so 2s = 18 and s = 9, while 13 is the son's age in 4 years. 11 years is tempting if you add a constant that should be subtracted when isolating the variable; balancing both sides gives 9 years.",
+    explanation: "Let the son be s now, so the father is s + 26. In 4 years, s + 30 = 3(s + 4) = 3s + 12, so 2s = 18 and s = 9 years. 13 years is tempting if you give the son's age in 4 years, 9 + 4 = 13, not his age now.",
     hints: ["Let the son be s, so the father is s + 26. In 4 years, the father's age is 3 times the son's."]
   },
   {
