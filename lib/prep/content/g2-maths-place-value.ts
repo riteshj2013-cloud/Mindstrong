@@ -264,7 +264,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "d",
     explanation: "4 tens is 40, and 0 ones adds nothing, so the number is 40. 4 is tempting, but that is 4 ones, not 4 tens.",
-    hints: ["Write 4 then 0."]
+    hints: ["Each ten is a bundle of 10 sticks. Even 4 tens fall short of a hundred sticks, so cross out the choice in the hundreds."]
   },
   {
     id: "g2-maths-place-b-q05",

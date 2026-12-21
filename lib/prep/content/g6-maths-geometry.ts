@@ -197,7 +197,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "c",
     explanation: "A protractor is the half-circle marked from 0° to 180°, and it measures angles in degrees. Compass is tempting because you use it to construct angles, but it only draws circles and arcs and has no degree marks.",
-    hints: ["Angles are measured in degrees. Which geometry-box instrument is a half-circle marked from 0° to 180°?"]
+    hints: ["Measuring a turn is not the same as measuring a length. Cross out the tool with a centimetre scale, which only measures length."]
   },
   {
     id: "g6-maths-geo-a-q16",

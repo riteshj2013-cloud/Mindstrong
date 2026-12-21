@@ -28,7 +28,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "b",
     explanation: "Seven hundredths is 7/100 = 0.07, with the 7 in the second place after the point. 0.7 is tempting if you put the 7 straight after the point, which makes it 7 tenths, 7/10.",
-    hints: ["Hundredths is the second place after the decimal point. Which decimal has 7 there and no tenths?"]
+    hints: ["A digit before the decimal point counts whole ones. Hundredths are tiny parts of one, so cross out the choice with 7 whole ones."]
   },
   {
     id: "g5-maths-dec-a-q03",
@@ -343,7 +343,7 @@ const SET_B: PrepQuestion[] = [
     ],
     answerId: "b",
     explanation: "Four hundredths is 4/100 = 0.04, so the 4 goes two places after the point. 0.004 is tempting if you go one place too far and put the 4 third after the point, which is 4 thousandths, 4/1000.",
-    hints: ["Hundredths is the second place after the decimal point. Which decimal has 4 there and no tenths?"]
+    hints: ["Cut ₹1 into 100 paise, so each paisa is one hundredth. Four whole rupees is far too much: cross out the choice worth 4 wholes."]
   },
   {
     id: "g5-maths-dec-b-q03",

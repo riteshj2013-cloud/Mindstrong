@@ -26,7 +26,7 @@ export const G5_MATHS_HINTS: Record<string, HintOverlay> = {
   "g5-maths-angles-a-q21": ["Classify by size: acute < right < obtuse < straight."],
   "g5-maths-angles-a-q22": ["Classify by size: acute < right < obtuse < straight."],
   "g5-maths-angles-a-q23": ["Classify by size: acute < right < obtuse < straight."],
-  "g5-maths-angles-a-q24": ["Classify by size: acute < right < obtuse < straight."],
+  "g5-maths-angles-a-q24": ["A quarter hour turns the minute hand 90°. From 2:00 to 2:20 is more than a quarter hour, so cross out the choice below 90°."],
   // Pictorial Set B slots (diagram-aware)
   "g5-maths-angles-b-q01": ["Compare the labelled measure with 90° and 180° to name the type."],
   "g5-maths-angles-b-q02": ["Is 170° between a right angle and a straight angle? What type sits in that gap?"],
@@ -37,7 +37,7 @@ export const G5_MATHS_HINTS: Record<string, HintOverlay> = {
   "g5-maths-angles-b-q07": ["Classify by size: acute < right < obtuse < straight."],
   "g5-maths-angles-b-q08": ["Classify by size: acute < right < obtuse < straight."],
   "g5-maths-angles-b-q09": ["A full turn is 360°. How many quarter turns make a full turn?"],
-  "g5-maths-angles-b-q10": ["A straight angle is a flat half-turn — 180°."],
+  "g5-maths-angles-b-q10": ["Quad names belong to four-sided figures, like a square field. This rangoli border has one side more, so cross out the quad name."],
   "g5-maths-angles-b-q11": ["Three angles are acute; find the one that is not (over 90°)."],
   "g5-maths-angles-b-q12": ["From South, turn a quarter-turn opposite to the clock hands. Sketch N-E-S-W if it helps."],
   "g5-maths-angles-b-q13": ["In Indrajit's class, count the hours the hour hand travels; each hour moves it one twelfth of a full turn."],
@@ -152,7 +152,7 @@ export const G5_MATHS_HINTS: Record<string, HintOverlay> = {
   "g5-maths-large-b-q24": ["Find what is added or taken each time, then do that again."],
   // Decimals Set A
   "g5-maths-dec-a-q01": ["Read the place just after the point: tenths, then hundredths, then thousandths."],
-  "g5-maths-dec-a-q02": ["Read the place just after the point: tenths, then hundredths, then thousandths."],
+  "g5-maths-dec-a-q02": ["A digit before the decimal point counts whole ones. Hundredths are tiny parts of one, so cross out the choice with 7 whole ones."],
   "g5-maths-dec-a-q03": ["Read the place just after the point: tenths, then hundredths, then thousandths."],
   "g5-maths-dec-a-q04": ["Tenths and hundredths match /10 and /100; simplify if needed."],
   "g5-maths-dec-a-q05": ["Compare amounts carefully — line up places or subtract to find the difference."],
@@ -177,7 +177,7 @@ export const G5_MATHS_HINTS: Record<string, HintOverlay> = {
   "g5-maths-dec-a-q24": ["×10 / ÷10 moves the point one place; ×100 / ÷100 moves it two places."],
   // Decimals Set B
   "g5-maths-dec-b-q01": ["Read the place just after the point: tenths, then hundredths, then thousandths."],
-  "g5-maths-dec-b-q02": ["Read the place just after the point: tenths, then hundredths, then thousandths."],
+  "g5-maths-dec-b-q02": ["Cut ₹1 into 100 paise, so each paisa is one hundredth. Four whole rupees is far too much: cross out the choice worth 4 wholes."],
   "g5-maths-dec-b-q03": ["Read the place just after the point: tenths, then hundredths, then thousandths."],
   "g5-maths-dec-b-q04": ["Tenths and hundredths match /10 and /100; simplify if needed."],
   "g5-maths-dec-b-q05": ["Compare amounts carefully — line up places or subtract to find the difference."],

@@ -248,7 +248,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "16" }
     ],
     answerId: "c",
-    explanation: "32 = 2⁵, so x = 5. 4 is tempting if you multiply the base by the exponent (or square instead of cubing); repeated multiplication of the base gives 5.",
+    explanation: "Five 2s multiplied give 2 × 2 × 2 × 2 × 2 = 32. So 2⁵ = 32 and x = 5. 16 is tempting if you work out 32 ÷ 2 = 16. That halves 32 instead of counting the 2s.",
     hints: ["Keep doubling: 2, 4, 8, 16, … Count how many 2s multiply together to make 32."]
   },
   {
@@ -563,7 +563,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "\u22125" }
     ],
     answerId: "c",
-    explanation: "1/125 = 5⁻³, so x = −3. 5 is tempting if you multiply the base by the exponent (or square instead of cubing); repeated multiplication of the base gives −3.",
+    explanation: "Write 125 as 5 × 5 × 5 = 5³. So 1/125 = 1/5³ = 5⁻³ and x = −3. 3 is tempting if you match 125 with 5³ but forget that 1 over a power makes the power negative.",
     hints: ["Write 125 as a power of 5, then use a negative exponent for the reciprocal 1/125."]
   },
   {

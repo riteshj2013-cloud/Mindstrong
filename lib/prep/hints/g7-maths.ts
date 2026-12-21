@@ -92,7 +92,7 @@ export const G7_MATHS_HINTS: Record<string, HintOverlay> = {
   "g7-maths-equations-b-q16": ["Subtract 7, then divide by 4."],
   "g7-maths-equations-b-q17": ["Translate phrase by phrase."],
   "g7-maths-equations-b-q18": ["Combine like terms first."],
-  "g7-maths-equations-b-q19": ["Substitute and compare both sides."],
+  "g7-maths-equations-b-q19": ["Three lots of −2 is still a minus amount. Carry that sign when you work out the left side for x = −2."],
   "g7-maths-equations-b-q20": ["Solve by undoing. The bracket is multiplied by a number, so undo that on both sides first. Then finish getting x by itself."],
   "g7-maths-equations-b-q21": ["Write the cost of three tickets and of one ticket using x. Decide which cost is bigger, then add to the smaller one to balance."],
   "g7-maths-equations-b-q22": ["There is an x on both sides. Take x away from both sides first, then share what is left among the remaining x's."],

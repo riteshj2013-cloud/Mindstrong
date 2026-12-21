@@ -115,7 +115,7 @@ export const G6_MATHS_HINTS: Record<string, HintOverlay> = {
   "g6-maths-geo-a-q12": ["⊥ means 90°."],
   "g6-maths-geo-a-q13": ["Half a diameter is a radius."],
   "g6-maths-geo-a-q14": ["Diameter runs all the way across through the centre. How does it relate to the radius?"],
-  "g6-maths-geo-a-q15": ["Which tool has a degree scale?"],
+  "g6-maths-geo-a-q15": ["Measuring a turn is not the same as measuring a length. Cross out the tool with a centimetre scale, which only measures length."],
   "g6-maths-geo-a-q16": ["Straight sides + closed = polygon."],
   "g6-maths-geo-a-q17": ["The three angles of △ABC together make a straight angle. Once ∠A and ∠B are in place, how much of that straight angle is still left for ∠C?"],
   "g6-maths-geo-a-q18": ["Every angle must be less than 90°."],

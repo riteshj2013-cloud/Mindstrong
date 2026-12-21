@@ -119,7 +119,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "b",
     explanation: "Three quarters is less than one whole, so -3/4 = -0.75 is less than one step left of 0. So -1 < -0.75 < 0, and it lies between -1 and 0. 0 and 1 is tempting if you drop the minus sign: 3/4 = 0.75 lies between 0 and 1, but -3/4 is left of 0.",
-    hints: ["A fraction's top and bottom numbers do not mark where it sits on the number line. Cross out the choice copying the digits of −3/4."]
+    hints: ["A fraction's top and bottom numbers do not mark where it sits on the number line. Cross out the choice copying the digits of -3/4."]
   },
   {
     id: "g8-maths-rational-a-q10",
@@ -170,7 +170,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "3/8" }
     ],
     answerId: "a",
-    explanation: "Dividing means multiplying by the reciprocal, so (-7/12) × (9/14) = -63/168 = -3/8, while -49/54 forgets to flip 14/9. -49/54 is tempting if you flip the wrong fraction or forget to multiply by the reciprocal; dividing by a rational means multiplying by its reciprocal, giving -3/8.",
+    explanation: "Dividing by 14/9 means multiplying by 9/14: (−7/12) × (9/14) = −63/168 = −3/8. −49/54 is tempting if you multiply straight across without flipping 14/9: (−7 × 14)/(12 × 9) = −98/108 = −49/54.",
     hints: ["Divide by multiplying by the reciprocal 9/14, then cancel 7 with 14 and 9 with 12."]
   },
   {
@@ -485,7 +485,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "4/3" }
     ],
     answerId: "b",
-    explanation: "(-9/16) × (-4/3) = 36/48 = 3/4, which is positive because there are two negatives. -3/4 is tempting if you flip the wrong fraction or forget to multiply by the reciprocal; dividing by a rational means multiplying by its reciprocal, giving 3/4.",
+    explanation: "Dividing by −3/4 means multiplying by −4/3: (−9/16) × (−4/3) = 36/48 = 3/4. Two negatives make a positive answer. −3/4 is tempting if you get the size right but keep a minus sign, as if only one number were negative.",
     hints: ["Multiply −9/16 by the reciprocal of the divisor. Two negatives give a positive."]
   },
   {

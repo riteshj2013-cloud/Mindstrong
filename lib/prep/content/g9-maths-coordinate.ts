@@ -524,7 +524,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "d",
-    explanation: "√[(2−(−1))² + (3−(−1))²] = √(9+16) = 5. 7 is tempting if you square only one difference in the distance formula.",
+    explanation: "The across gap is 2 − (−1) = 3 and the up gap is 3 − (−1) = 4. So the distance is √(3² + 4²) = 5. 25 is tempting if you stop at 9 + 16 = 25 and forget to take the square root.",
     hints: ["Going across and going up from (−1, −1) to (2, 3) take different gaps. A choice worked out as if both gaps matched is wrong."]
   },
   {

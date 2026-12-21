@@ -106,7 +106,7 @@ export const G8_MATHS_HINTS: Record<string, HintOverlay> = {
   "g8-maths-rational-a-q06": ["Same signs add; different signs subtract and keep the larger's sign."],
   "g8-maths-rational-a-q07": ["Try writing an integer such as 4 or −3 as a fraction. Then try writing 1/2 as an integer."],
   "g8-maths-rational-a-q08": ["Watch the signs; use a number line to check."],
-  "g8-maths-rational-a-q09": ["Positives right of 0, negatives left; equal jumps."],
+  "g8-maths-rational-a-q09": ["A fraction's top and bottom numbers do not mark where it sits on the number line. Cross out the choice copying the digits of -3/4."],
   "g8-maths-rational-a-q10": ["Watch the signs; use a number line to check."],
   "g8-maths-rational-a-q11": ["On the number line, numbers to the right are greater."],
   "g8-maths-rational-a-q12": ["Watch the signs; use a number line to check."],

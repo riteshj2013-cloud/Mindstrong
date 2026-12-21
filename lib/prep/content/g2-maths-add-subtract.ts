@@ -26,7 +26,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "15" }
     ],
     answerId: "b",
-    explanation: "20 − 4 = 16: start at 20 and count back 4. 24 is tempting if you count one object too many.",
+    explanation: "You have ₹20 and spend ₹4. Then ₹16 is left, so 20 − 4 = 16. 24 is tempting if you put the ₹4 with the ₹20 instead of spending it.",
     hints: ["Count back 4 from 20, one step at a time."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "10" }
     ],
     answerId: "d",
-    explanation: "18 − 8 = 10: start at 18 and count back 8. 26 is tempting if you count one object too few.",
+    explanation: "18 is 1 ten and 8 ones. Take away the 8 ones and 1 ten is left. So 18 − 8 = 10. 9 is tempting if you count back 9 steps from 18 instead of 8.",
     hints: ["Taking 8 away from 18 removes all the ones. What is left in the tens?"]
   },
   {
@@ -65,7 +65,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "13" }
     ],
     answerId: "a",
-    explanation: "9 + 6 = 15: start at 9 and count on 6. 14 is tempting if you count one object too few.",
+    explanation: "Make 10 first: 9 + 1 = 10. Then 6 has 5 left, and 10 + 5 = 15. So 9 + 6 = 15. 16 is tempting if you make 10 with the 1 but still add all 6: 10 + 6 = 16.",
     hints: ["Count on from 9."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "19" }
     ],
     answerId: "b",
-    explanation: "14 − 5 = 9: start at 14 and count back 5. 19 is tempting if you add when the question asks you to take away.",
+    explanation: "Take 5 away from 14 and 9 are left, so 14 − 5 = 9. Check: 9 + 5 = 14. 10 is tempting if you say 14 as your first step back, so you stop one step early.",
     hints: ["Take 4 from 14 to reach 10, then take 1 more."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "15" }
     ],
     answerId: "d",
-    explanation: "7 + 8 = 15: start at 8 and count on 7. 14 is tempting if you add when the question asks you to take away.",
+    explanation: "8 is one more than 7. Double 7 is 14, and one more makes 15. So 7 + 8 = 15. 14 is tempting if you stop at double 7 and forget the one extra.",
     hints: ["Use doubles: 7 + 7 = 14, so 7 + 8 is one more."]
   },
   {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "25" }
     ],
     answerId: "a",
-    explanation: "30 − 10 = 20: 3 tens take away 1 ten leaves 2 tens. 40 is tempting if you take away when the question asks you to add.",
+    explanation: "30 is 3 tens and 10 is 1 ten. 3 tens take away 1 ten leaves 2 tens. So 30 − 10 = 20. 40 is tempting if you join the tens: 30 + 10 = 40, which is adding, not taking away.",
     hints: ["30 is 3 tens. Take away 1 ten. How many tens are left?"]
   },
   {
@@ -156,7 +156,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "20" }
     ],
     answerId: "d",
-    explanation: "25 − 5 = 20: start at 25 and count back 5. 30 is tempting if you start the count from the wrong end of the row.",
+    explanation: "A tree has 25 mangoes and 5 are picked. So 25 − 5 = 20 mangoes are left. 30 is tempting if you add the picked mangoes back on: 25 + 5 = 30.",
     hints: ["Taking 5 from 25 removes the 5 ones. How many tens are left?"]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "11" }
     ],
     answerId: "b",
-    explanation: "19 − 9 = 10: start at 19 and count back 9. 28 is tempting if you double-count one of the groups.",
+    explanation: "19 is 1 ten and 9 ones. Take away the 9 ones and 1 ten is left. So 19 − 9 = 10. 11 is tempting if you count 19 as one of the steps back and land one too high.",
     hints: ["Taking 9 from 19 removes all the ones. What number is left?"]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "10 \u2212 3 = 7" }
     ],
     answerId: "d",
-    explanation: "Count back 3 from 10: 9, 8, 7, so 10 − 3 = 7. 10 − 3 = 13 is tempting if you count one object too many.",
+    explanation: "Take 3 away from 10. That leaves 7, because 7 + 3 = 10. So 10 − 3 = 7 is correct. 10 − 3 = 8 is tempting if you say 10 as your first step back.",
     hints: ["Work out 10 − 3 by counting back from 10.", "Start at 10 and say three numbers going down. Where do you stop?"]
   }
 ];
@@ -224,7 +224,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "15" }
     ],
     answerId: "a",
-    explanation: "14 + 5 = 19: start at 14 and count on 5. 18 is tempting if you start the count from the wrong end of the row.",
+    explanation: "14 is 1 ten and 4 ones. Add 5 ones: 4 + 5 = 9 ones. So 14 + 5 = 19. 20 is tempting if your count runs one number past the end.",
     hints: ["Add the ones: 4 + 5. Keep the 1 ten of 14."]
   },
   {
@@ -237,7 +237,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "12" }
     ],
     answerId: "b",
-    explanation: "22 − 2 = 20: start at 22 and count back 2. 24 is tempting if you count one object too few.",
+    explanation: "22 is 2 tens and 2 ones. Take away the 2 ones and 2 tens are left. So 22 − 2 = 20. 12 is tempting if the 2 ones are taken off as a whole ten: 22 − 10 = 12.",
     hints: ["Taking 2 from 22 removes the 2 ones. How many tens are left?"]
   },
   {
@@ -263,7 +263,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "10" }
     ],
     answerId: "d",
-    explanation: "17 − 7 = 10: start at 17 and count back 7. 24 is tempting if you add when the question asks you to take away.",
+    explanation: "17 is 1 ten and 7 ones. Take away the 7 ones and 1 ten is left, so 17 − 7 = 10. 24 is tempting if you add, 17 + 7 = 24, when the sign says take away.",
     hints: ["17 has 7 ones. Taking 7 away removes them all; what is left?"]
   },
   {
@@ -276,7 +276,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "20" }
     ],
     answerId: "a",
-    explanation: "21 + 4 = 25: start at 21 and count on 4. 24 is tempting if you count one object too many.",
+    explanation: "21 is 2 tens and 1 one. Add 4 ones: 1 + 4 = 5 ones. So 21 + 4 = 25. 24 is tempting if you begin counting on at 21 itself and land one short.",
     hints: ["Add the ones: 1 + 4. Keep the 2 tens of 21."]
   },
   {
@@ -289,7 +289,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "21" }
     ],
     answerId: "b",
-    explanation: "15 − 6 = 9: start at 15 and count back 6. 21 is tempting if you take away when the question asks you to add.",
+    explanation: "Take 5 from 15 to reach 10. Then take 1 more to reach 9. So 15 − 6 = 9. 10 is tempting if you take away only the 5 and forget the last 1.",
     hints: ["Take 5 from 15 to reach 10, then take 1 more."]
   },
   {
@@ -315,7 +315,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "13" }
     ],
     answerId: "d",
-    explanation: "6 + 7 = 13: start at 7 and count on 6. 12 is tempting if you count one object too few.",
+    explanation: "6 is one less than 7. Double 7 is 14, so 6 + 7 is one less: 13. 14 is tempting if you use double 7 and forget that 6 is one less than 7.",
     hints: ["Count on from 6."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "30" }
     ],
     answerId: "a",
-    explanation: "40 − 20 = 20: 4 tens take away 2 tens leaves 2 tens. 60 is tempting if you start the count from the wrong end of the row.",
+    explanation: "40 is 4 tens. Take away 2 tens and 2 tens are left, so 40 − 20 = 20. 30 is tempting if you take away only 1 ten instead of 2 tens.",
     hints: ["40 is 4 tens. Take away 2 tens. How many tens are left?"]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "20" }
     ],
     answerId: "d",
-    explanation: "28 − 8 = 20: start at 28 and count back 8. 36 is tempting if you double-count one of the groups.",
+    explanation: "28 is 2 tens and 8 ones. Take away the 8 ones and 2 tens are left. So 28 − 8 = 20. 36 is tempting if you see 28 and 8 and add them: 28 + 8 = 36.",
     hints: ["Taking 8 from 28 removes the 8 ones. How many tens are left?"]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "17" }
     ],
     answerId: "a",
-    explanation: "9 + 9 = 18: start at 9 and count on 9. 17 is tempting if you add when the question asks you to take away.",
+    explanation: "Double 9 is 18, so 9 + 9 = 18. 17 is tempting if your first finger lands on 9 itself, so you count one number short.",
     hints: ["9 + 10 is 19. So 9 + 9 is one less than that."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "12" }
     ],
     answerId: "b",
-    explanation: "16 − 6 = 10: start at 16 and count back 6. 22 is tempting if you count one object too many.",
+    explanation: "Meena had 16 bangles and 6 broke. So 16 − 6 = 10 bangles are left. 22 is tempting if you add the broken bangles, 16 + 6 = 22, instead of taking them away.",
     hints: ["16 has 6 ones. Taking all 6 away leaves only the tens; what number is that?"]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "12 + 3 = 15" }
     ],
     answerId: "d",
-    explanation: "Count on 3 from 12: 13, 14, 15, so 12 + 3 = 15. 12 + 3 = 14 is tempting if you add when the question asks you to take away.",
+    explanation: "12 and 3 more make 15, so 12 + 3 = 15 is correct. Adding makes the number bigger. 12 + 3 = 9 is tempting if you take 3 away instead: 12 − 3 = 9.",
     hints: ["Work out the addition 12 + 3 by counting on from 12.", "Say 12, then three more numbers. Which fact ends with the number you stopped on?"]
   }
 ];

@@ -90,7 +90,7 @@ export const G2_MATHS_HINT_FIXES: Record<string, HintOverlay> = {
   "g2-maths-place-a-q04": ["Ten ones put together are still something you can count. So cross out the choice that means nothing at all."],
   "g2-maths-place-a-q13": ["Each pack has 10 stickers, so one pack alone is 10. Cross out the total that is less than one pack."],
   "g2-maths-place-a-q14": ["Five bundles of ten stay below a hundred. Any number in the hundreds is far too big."],
-  "g2-maths-place-b-q04": ["Re-check number, ones against every clue, then drop options that fail one of them."],
+  "g2-maths-place-b-q04": ["Each ten is a bundle of 10 sticks. Even 4 tens fall short of a hundred sticks, so cross out the choice in the hundreds."],
   "g2-maths-place-b-q10": ["Two \u20b910 notes are more money than one \u20b910 note. So a total under \u20b910 is wrong. Cross it out."],
   "g2-maths-place-b-q16": ["Putting tens on top of 15 can only make it grow. A number smaller than 15 is wrong."],
   "g2-maths-addsub-b-q07": ["Spending makes Kabir's money go down, not up. So he cannot end with more than \u20b930. Cross that one out."],

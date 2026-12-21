@@ -92,7 +92,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "60 cm\u00b3" }
     ],
     answerId: "c",
-    explanation: "V = l × b × h = 5 × 3 × 2 = 30 cm³. 15 cm³ is tempting if you multiply only two dimensions or add them; volume = l × b × h gives 30 cm³.",
+    explanation: "Volume = length × breadth × height = 5 × 3 × 2 = 30 cm³. 15 cm³ is tempting if you multiply only 5 × 3, which is the area of the base, and leave out the height.",
     hints: ["Volume of a cuboid = length × breadth × height. Multiply 5, 3 and 2."]
   },
   {
@@ -407,7 +407,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "240 cm\u00b3" }
     ],
     answerId: "c",
-    explanation: "V = 10 × 4 × 3 = 120 cm³. 40 cm³ is tempting if you multiply only two dimensions or add them; volume = l × b × h gives 120 cm³.",
+    explanation: "Volume = 10 × 4 × 3 = 120 cm³: it counts the 1 cm cubes that fill the box. 17 cm³ is tempting if the three edges are summed, 10 + 4 + 3 = 17, rather than multiplied.",
     hints: ["Volume of a cuboid = length × breadth × height. Multiply 10, 4 and 3."]
   },
   {
