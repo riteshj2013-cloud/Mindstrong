@@ -909,29 +909,6 @@ export const G4_PICTORIAL_OVERLAYS: Record<string, PictorialOverlay> = {
       ]
     }
   },
-  "g4-sci-water-a-q15": {
-    "figure": {
-      "type": "table",
-      "headers": [
-        "Step",
-        "Name"
-      ],
-      "rows": [
-        [
-          "1",
-          "Evaporation"
-        ],
-        [
-          "2",
-          "Condensation"
-        ],
-        [
-          "3",
-          "Precipitation"
-        ]
-      ]
-    }
-  },
   "g4-sci-water-a-q18": {
     "figure": {
       "type": "labeled-diagram",
@@ -1014,25 +991,6 @@ export const G4_PICTORIAL_OVERLAYS: Record<string, PictorialOverlay> = {
       ]
     }
   },
-  "g4-eng-ch02-a-q03": {
-    "figure": {
-      "type": "table",
-      "headers": [
-        "Word",
-        "Type"
-      ],
-      "rows": [
-        [
-          "quickly",
-          "adverb?"
-        ],
-        [
-          "happy",
-          "adjective?"
-        ]
-      ]
-    }
-  },
   "g4-eng-ch02-a-q08": {
     "figure": {
       "type": "shapes",
@@ -1046,26 +1004,6 @@ export const G4_PICTORIAL_OVERLAYS: Record<string, PictorialOverlay> = {
           "label": "Verb",
           "highlight": true
         }
-      ]
-    }
-  },
-  "g4-eng-ch02-b-q04": {
-    "figure": {
-      "type": "table",
-      "headers": [
-        "Sentence part"
-      ],
-      "rows": [
-        [
-          "Subject"
-        ],
-        [
-          "Predicate"
-        ]
-      ],
-      "highlightCell": [
-        0,
-        0
       ]
     }
   },
@@ -1124,25 +1062,6 @@ export const G4_PICTORIAL_OVERLAYS: Record<string, PictorialOverlay> = {
       ]
     }
   },
-  "g4-eng-ch03-a-q09": {
-    "figure": {
-      "type": "table",
-      "headers": [
-        "Word",
-        "Meaning"
-      ],
-      "rows": [
-        [
-          "brave",
-          "?"
-        ],
-        [
-          "huge",
-          "very big"
-        ]
-      ]
-    }
-  },
   "g4-eng-ch03-b-q05": {
     "figure": {
       "type": "shapes",
@@ -1159,25 +1078,6 @@ export const G4_PICTORIAL_OVERLAYS: Record<string, PictorialOverlay> = {
       ]
     }
   },
-  "g4-eng-ch03-b-q11": {
-    "figure": {
-      "type": "table",
-      "headers": [
-        "Pair",
-        "Relation"
-      ],
-      "rows": [
-        [
-          "hot–cold",
-          "opposites"
-        ],
-        [
-          "big–large",
-          "same"
-        ]
-      ]
-    }
-  },
   "g4-eng-ch03-b-q16": {
     "figure": {
       "type": "shapes",
@@ -1187,29 +1087,6 @@ export const G4_PICTORIAL_OVERLAYS: Record<string, PictorialOverlay> = {
           "label": "compound?",
           "highlight": true
         }
-      ]
-    }
-  },
-  "g4-eng-ch01-a-q05": {
-    "figure": {
-      "type": "table",
-      "headers": [
-        "Strategy"
-      ],
-      "rows": [
-        [
-          "Look"
-        ],
-        [
-          "Link"
-        ],
-        [
-          "Decide"
-        ]
-      ],
-      "highlightCell": [
-        1,
-        0
       ]
     }
   },
@@ -1226,22 +1103,6 @@ export const G4_PICTORIAL_OVERLAYS: Record<string, PictorialOverlay> = {
           "label": "Opinion",
           "highlight": true
         }
-      ]
-    }
-  },
-  "g4-eng-ch01-b-q06": {
-    "figure": {
-      "type": "table",
-      "headers": [
-        "Clue type"
-      ],
-      "rows": [
-        [
-          "Word in sentence"
-        ],
-        [
-          "Picture in mind"
-        ]
       ]
     }
   },

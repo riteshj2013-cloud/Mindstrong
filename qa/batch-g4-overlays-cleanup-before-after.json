@@ -1,0 +1,599 @@
+{
+  "meta": {
+    "batch": "g4-overlays-cleanup",
+    "baseCommit": "9b0a698d9a22f1ae8d7781e639a825d333978e5a",
+    "servedVia": "applyHints(cleanQuestion(applyPictorial(q)))",
+    "source": "/workspace/mindstrong-qa-1221/g4-figure-mismatch.json",
+    "removedOverlayIds": [
+      "g4-eng-ch02-b-q04",
+      "g4-eng-ch02-a-q03",
+      "g4-eng-ch03-a-q09",
+      "g4-eng-ch03-b-q11",
+      "g4-sci-water-a-q15",
+      "g4-eng-ch01-a-q05",
+      "g4-eng-ch01-b-q06"
+    ],
+    "file": "lib/prep/pictorial/g4-overlays.ts",
+    "note": "Only the served figure changes on these 7 ids (overlay figure removed). Stem, options, hints and explanation are unchanged. The word \"table\" in g4-eng-ch03-a-q09 and g4-eng-ch03-b-q11 is furniture in the shared Bunty passage (\"a big box on the table\"), not a reference to the removed table overlay."
+  },
+  "items": {
+    "g4-eng-ch02-b-q04": {
+      "before": {
+        "prompt": "Last Sunday, Ravi and his aunt went to the zoo in Mysuru. They saw two elephants, three monkeys and a big tiger. The monkeys were jumping from branch to branch. A baby elephant was spraying water on its mother. Ravi laughed loudly. His aunt bought him an ice cream. At noon, they sat under a tree and ate their lunch. Today, Ravi has a new notebook. He is drawing the animals in it. He is very happy.\n\nRead the passage. Fill in the missing word: \"At noon, they sat ___ a tree and ate their lunch.\"",
+        "options": [
+          {
+            "id": "a",
+            "text": "on"
+          },
+          {
+            "id": "b",
+            "text": "over"
+          },
+          {
+            "id": "c",
+            "text": "into"
+          },
+          {
+            "id": "d",
+            "text": "under"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "Picture sitting in the shade of a tree at noon.",
+          "The preposition should show a place below the tree's branches."
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "People sit below a tree in its shade, so 'under' fits. 'on' tempts because we sit on things, but sitting on a tree means climbing it.",
+        "figure": {
+          "type": "table",
+          "headers": [
+            "Sentence part"
+          ],
+          "rows": [
+            [
+              "Subject"
+            ],
+            [
+              "Predicate"
+            ]
+          ],
+          "highlightCell": [
+            0,
+            0
+          ]
+        }
+      },
+      "after": {
+        "prompt": "Last Sunday, Ravi and his aunt went to the zoo in Mysuru. They saw two elephants, three monkeys and a big tiger. The monkeys were jumping from branch to branch. A baby elephant was spraying water on its mother. Ravi laughed loudly. His aunt bought him an ice cream. At noon, they sat under a tree and ate their lunch. Today, Ravi has a new notebook. He is drawing the animals in it. He is very happy.\n\nRead the passage. Fill in the missing word: \"At noon, they sat ___ a tree and ate their lunch.\"",
+        "options": [
+          {
+            "id": "a",
+            "text": "on"
+          },
+          {
+            "id": "b",
+            "text": "over"
+          },
+          {
+            "id": "c",
+            "text": "into"
+          },
+          {
+            "id": "d",
+            "text": "under"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "Picture sitting in the shade of a tree at noon.",
+          "The preposition should show a place below the tree's branches."
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "People sit below a tree in its shade, so 'under' fits. 'on' tempts because we sit on things, but sitting on a tree means climbing it.",
+        "figure": null
+      }
+    },
+    "g4-eng-ch02-a-q03": {
+      "before": {
+        "prompt": "Last Sunday, Ravi and his aunt went to the zoo in Mysuru. They saw two elephants, three monkeys and a big tiger. The monkeys were jumping from branch to branch. A baby elephant was spraying water on its mother. Ravi laughed loudly. His aunt bought him an ice cream. At noon, they sat under a tree and ate their lunch. Today, Ravi has a new notebook. He is drawing the animals in it. He is very happy.\n\nRead the passage. \"His aunt bought him an ice cream.\" Why do we use \"an\" before \"ice cream\"?",
+        "options": [
+          {
+            "id": "a",
+            "text": "\"Ice\" begins with a vowel sound."
+          },
+          {
+            "id": "b",
+            "text": "The ice cream was very big."
+          },
+          {
+            "id": "c",
+            "text": "There were many ice creams."
+          },
+          {
+            "id": "d",
+            "text": "We always use \"an\" before food."
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "Say \"ice cream\" aloud and listen to its very first sound.",
+          "Compare \"a banana\" with \"an ice cream\" — what is different about the first sound?"
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "We use 'an' before a vowel sound, and \"ice\" begins with one. 'The ice cream was very big.' tempts because an sounds bigger, but size never decides a or an.",
+        "figure": {
+          "type": "table",
+          "headers": [
+            "Word",
+            "Type"
+          ],
+          "rows": [
+            [
+              "quickly",
+              "adverb?"
+            ],
+            [
+              "happy",
+              "adjective?"
+            ]
+          ]
+        }
+      },
+      "after": {
+        "prompt": "Last Sunday, Ravi and his aunt went to the zoo in Mysuru. They saw two elephants, three monkeys and a big tiger. The monkeys were jumping from branch to branch. A baby elephant was spraying water on its mother. Ravi laughed loudly. His aunt bought him an ice cream. At noon, they sat under a tree and ate their lunch. Today, Ravi has a new notebook. He is drawing the animals in it. He is very happy.\n\nRead the passage. \"His aunt bought him an ice cream.\" Why do we use \"an\" before \"ice cream\"?",
+        "options": [
+          {
+            "id": "a",
+            "text": "\"Ice\" begins with a vowel sound."
+          },
+          {
+            "id": "b",
+            "text": "The ice cream was very big."
+          },
+          {
+            "id": "c",
+            "text": "There were many ice creams."
+          },
+          {
+            "id": "d",
+            "text": "We always use \"an\" before food."
+          }
+        ],
+        "answerId": "a",
+        "servedHints": [
+          "Say \"ice cream\" aloud and listen to its very first sound.",
+          "Compare \"a banana\" with \"an ice cream\" — what is different about the first sound?"
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "We use 'an' before a vowel sound, and \"ice\" begins with one. 'The ice cream was very big.' tempts because an sounds bigger, but size never decides a or an.",
+        "figure": null
+      }
+    },
+    "g4-eng-ch03-a-q09": {
+      "before": {
+        "prompt": "It was Bunty's birthday. In the morning, he saw a big box on the table. Inside was a red football! Bunty was very thankful. He ran to the playground with his friends. They played until sunset. On the way home, Bunty saw a little puppy sitting alone. It looked hungry and helpless. Bunty gave it some of his birthday cake. The puppy wagged its tail happily. \"This is the best birthday ever,\" said Bunty.\n\nRead the passage. Which word from the story is a COMPOUND word (two words joined)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "happily"
+          },
+          {
+            "id": "b",
+            "text": "football"
+          },
+          {
+            "id": "c",
+            "text": "helpless"
+          },
+          {
+            "id": "d",
+            "text": "thankful"
+          }
+        ],
+        "answerId": "b",
+        "servedHints": [
+          "A compound word is made of two whole words joined together.",
+          "Split each word from Bunty's story: -ful, -less and -ly are endings, not whole words."
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "Foot and ball join to make football, two whole words. 'helpless' tempts because it is long, but -less is an ending, not a whole word.",
+        "figure": {
+          "type": "table",
+          "headers": [
+            "Word",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "brave",
+              "?"
+            ],
+            [
+              "huge",
+              "very big"
+            ]
+          ]
+        }
+      },
+      "after": {
+        "prompt": "It was Bunty's birthday. In the morning, he saw a big box on the table. Inside was a red football! Bunty was very thankful. He ran to the playground with his friends. They played until sunset. On the way home, Bunty saw a little puppy sitting alone. It looked hungry and helpless. Bunty gave it some of his birthday cake. The puppy wagged its tail happily. \"This is the best birthday ever,\" said Bunty.\n\nRead the passage. Which word from the story is a COMPOUND word (two words joined)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "happily"
+          },
+          {
+            "id": "b",
+            "text": "football"
+          },
+          {
+            "id": "c",
+            "text": "helpless"
+          },
+          {
+            "id": "d",
+            "text": "thankful"
+          }
+        ],
+        "answerId": "b",
+        "servedHints": [
+          "A compound word is made of two whole words joined together.",
+          "Split each word from Bunty's story: -ful, -less and -ly are endings, not whole words."
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "Foot and ball join to make football, two whole words. 'helpless' tempts because it is long, but -less is an ending, not a whole word.",
+        "figure": null
+      }
+    },
+    "g4-eng-ch03-b-q11": {
+      "before": {
+        "prompt": "It was Bunty's birthday. In the morning, he saw a big box on the table. Inside was a red football! Bunty was very thankful. He ran to the playground with his friends. They played until sunset. On the way home, Bunty saw a little puppy sitting alone. It looked hungry and helpless. Bunty gave it some of his birthday cake. The puppy wagged its tail happily. \"This is the best birthday ever,\" said Bunty.\n\nRead the passage. \"The puppy wagged its tail happily.\" How did the puppy feel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Scared"
+          },
+          {
+            "id": "b",
+            "text": "Angry"
+          },
+          {
+            "id": "c",
+            "text": "Happy and thankful"
+          },
+          {
+            "id": "d",
+            "text": "Sleepy"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "A dog wags its tail when it feels good.",
+          "Bunty has just given the hungry puppy some cake — how would it feel?"
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "Dogs wag their tails when happy, and the puppy had just been given cake. 'Scared' tempts because it was helpless before, but wagging shows joy.",
+        "figure": {
+          "type": "table",
+          "headers": [
+            "Pair",
+            "Relation"
+          ],
+          "rows": [
+            [
+              "hot–cold",
+              "opposites"
+            ],
+            [
+              "big–large",
+              "same"
+            ]
+          ]
+        }
+      },
+      "after": {
+        "prompt": "It was Bunty's birthday. In the morning, he saw a big box on the table. Inside was a red football! Bunty was very thankful. He ran to the playground with his friends. They played until sunset. On the way home, Bunty saw a little puppy sitting alone. It looked hungry and helpless. Bunty gave it some of his birthday cake. The puppy wagged its tail happily. \"This is the best birthday ever,\" said Bunty.\n\nRead the passage. \"The puppy wagged its tail happily.\" How did the puppy feel?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Scared"
+          },
+          {
+            "id": "b",
+            "text": "Angry"
+          },
+          {
+            "id": "c",
+            "text": "Happy and thankful"
+          },
+          {
+            "id": "d",
+            "text": "Sleepy"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "A dog wags its tail when it feels good.",
+          "Bunty has just given the hungry puppy some cake — how would it feel?"
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "Dogs wag their tails when happy, and the puppy had just been given cake. 'Scared' tempts because it was helpless before, but wagging shows joy.",
+        "figure": null
+      }
+    },
+    "g4-sci-water-a-q15": {
+      "before": {
+        "prompt": "What is a safe way to kill germs in drinking water at home?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Add salt"
+          },
+          {
+            "id": "b",
+            "text": "Stir it fast"
+          },
+          {
+            "id": "c",
+            "text": "Boil it and let it cool"
+          },
+          {
+            "id": "d",
+            "text": "Add food colour"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Which home method uses heat to kill germs in drinking water?"
+        ],
+        "itemHints": [
+          "Think about the lesson key ideas.",
+          "Eliminate options that do not fit."
+        ],
+        "explanation": "Boiling water kills most germs. After it cools, it is safer to drink.",
+        "figure": {
+          "type": "table",
+          "headers": [
+            "Step",
+            "Name"
+          ],
+          "rows": [
+            [
+              "1",
+              "Evaporation"
+            ],
+            [
+              "2",
+              "Condensation"
+            ],
+            [
+              "3",
+              "Precipitation"
+            ]
+          ]
+        }
+      },
+      "after": {
+        "prompt": "What is a safe way to kill germs in drinking water at home?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Add salt"
+          },
+          {
+            "id": "b",
+            "text": "Stir it fast"
+          },
+          {
+            "id": "c",
+            "text": "Boil it and let it cool"
+          },
+          {
+            "id": "d",
+            "text": "Add food colour"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Which home method uses heat to kill germs in drinking water?"
+        ],
+        "itemHints": [
+          "Think about the lesson key ideas.",
+          "Eliminate options that do not fit."
+        ],
+        "explanation": "Boiling water kills most germs. After it cools, it is safer to drink.",
+        "figure": null
+      }
+    },
+    "g4-eng-ch01-a-q05": {
+      "before": {
+        "prompt": "Chintu the goat lived on Raju's farm. One morning, Raju's red slipper was missing. He looked under the bed. He looked behind the door. It was not there. Then his little sister Gauri laughed and pointed outside. Chintu was standing near the haystack. Something red was hanging from his mouth! Raju ran after him. Chintu ran around the well, past the hens and into the shed. At last, he dropped the slipper and bleated. The slipper was wet and chewed. Raju sighed, but he could not stop smiling. \"Next time, I will keep my slippers on the shelf,\" he said.\n\nRead the passage. \"He dropped the slipper and bleated.\" What does \"bleated\" mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ran very fast"
+          },
+          {
+            "id": "b",
+            "text": "Ate some grass"
+          },
+          {
+            "id": "c",
+            "text": "Made the sound a goat makes"
+          },
+          {
+            "id": "d",
+            "text": "Fell asleep"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Chintu is a goat, and he \"bleated\" after dropping the slipper.",
+          "Bark, moo and quack are animal sounds; \"bleated\" is the same kind of word."
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "Chintu is a goat, and a goat's sound is a bleat. 'Ran very fast' tempts because Chintu runs off with the slipper, but bleated names a sound.",
+        "figure": {
+          "type": "table",
+          "headers": [
+            "Strategy"
+          ],
+          "rows": [
+            [
+              "Look"
+            ],
+            [
+              "Link"
+            ],
+            [
+              "Decide"
+            ]
+          ],
+          "highlightCell": [
+            1,
+            0
+          ]
+        }
+      },
+      "after": {
+        "prompt": "Chintu the goat lived on Raju's farm. One morning, Raju's red slipper was missing. He looked under the bed. He looked behind the door. It was not there. Then his little sister Gauri laughed and pointed outside. Chintu was standing near the haystack. Something red was hanging from his mouth! Raju ran after him. Chintu ran around the well, past the hens and into the shed. At last, he dropped the slipper and bleated. The slipper was wet and chewed. Raju sighed, but he could not stop smiling. \"Next time, I will keep my slippers on the shelf,\" he said.\n\nRead the passage. \"He dropped the slipper and bleated.\" What does \"bleated\" mean?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ran very fast"
+          },
+          {
+            "id": "b",
+            "text": "Ate some grass"
+          },
+          {
+            "id": "c",
+            "text": "Made the sound a goat makes"
+          },
+          {
+            "id": "d",
+            "text": "Fell asleep"
+          }
+        ],
+        "answerId": "c",
+        "servedHints": [
+          "Chintu is a goat, and he \"bleated\" after dropping the slipper.",
+          "Bark, moo and quack are animal sounds; \"bleated\" is the same kind of word."
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "Chintu is a goat, and a goat's sound is a bleat. 'Ran very fast' tempts because Chintu runs off with the slipper, but bleated names a sound.",
+        "figure": null
+      }
+    },
+    "g4-eng-ch01-b-q06": {
+      "before": {
+        "prompt": "Asha's mother packed upma in her tiffin every Monday. Asha liked upma, but she was tired of it. Her friend Neel always brought aloo paratha. \"Let's swap today,\" said Neel. Asha agreed happily. At lunch, she took a big bite of the paratha. It was very spicy! Her eyes watered, and she quickly drank some water. Neel was enjoying the upma. \"This is so soft and tasty,\" he said. Asha laughed. \"Maybe my mother's upma is not so bad after all.\" From then on, they shared their tiffins every Monday.\n\nRead the passage. How did Asha feel when Neel said, \"Let's swap today\"?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Angry"
+          },
+          {
+            "id": "b",
+            "text": "Scared"
+          },
+          {
+            "id": "c",
+            "text": "Bored"
+          },
+          {
+            "id": "d",
+            "text": "Happy"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "Find the line right after \"Let's swap today\".",
+          "Look at the word that tells how Asha agreed."
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "The story says, \"Asha agreed happily.\" 'Scared' tempts because trying a friend's food can feel risky, but the word happily shows her feeling.",
+        "figure": {
+          "type": "table",
+          "headers": [
+            "Clue type"
+          ],
+          "rows": [
+            [
+              "Word in sentence"
+            ],
+            [
+              "Picture in mind"
+            ]
+          ]
+        }
+      },
+      "after": {
+        "prompt": "Asha's mother packed upma in her tiffin every Monday. Asha liked upma, but she was tired of it. Her friend Neel always brought aloo paratha. \"Let's swap today,\" said Neel. Asha agreed happily. At lunch, she took a big bite of the paratha. It was very spicy! Her eyes watered, and she quickly drank some water. Neel was enjoying the upma. \"This is so soft and tasty,\" he said. Asha laughed. \"Maybe my mother's upma is not so bad after all.\" From then on, they shared their tiffins every Monday.\n\nRead the passage. How did Asha feel when Neel said, \"Let's swap today\"?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Angry"
+          },
+          {
+            "id": "b",
+            "text": "Scared"
+          },
+          {
+            "id": "c",
+            "text": "Bored"
+          },
+          {
+            "id": "d",
+            "text": "Happy"
+          }
+        ],
+        "answerId": "d",
+        "servedHints": [
+          "Find the line right after \"Let's swap today\".",
+          "Look at the word that tells how Asha agreed."
+        ],
+        "itemHints": [
+          "Look for clues in the text.",
+          "Eliminate unsupported answers."
+        ],
+        "explanation": "The story says, \"Asha agreed happily.\" 'Scared' tempts because trying a friend's food can feel risky, but the word happily shows her feeling.",
+        "figure": null
+      }
+    }
+  }
+}
