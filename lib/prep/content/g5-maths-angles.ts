@@ -83,7 +83,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "A closed triangle has no gap and exactly 3 straight sides. Only Shape A has both. Shape C is tempting if you check only that the shape is closed. The circle has no gap, but it has no straight sides at all.",
-    hints: ["Look at each shape in turn and test it against both bold words, one word at a time, before you decide."],
+    hints: ["A closed shape has no gap — the pencil ends where it began."],
     figure: {"type": "svg", "markup": "<svg viewBox=\"0 0 480 240\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Arial, Helvetica, sans-serif\" role=\"img\" aria-label=\"Four shapes A to D open or closed\">\n  <rect class=\"bg\" x=\"0\" y=\"0\" width=\"480\" height=\"240\" fill=\"#fff\"/>\n  <text class=\"title\" x=\"240\" y=\"22\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#333\">Open or closed?</text>\n  <rect class=\"part panel\" x=\"10\" y=\"34\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"24\" y=\"56\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">A</text>\n  <polygon class=\"part\" points=\"122,50 162,110 82,110\" fill=\"#c8e6c9\" stroke=\"#333\" stroke-width=\"2\"/>\n  <rect class=\"part panel\" x=\"245\" y=\"34\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"259\" y=\"56\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">B</text>\n  <path class=\"part\" d=\"M 410 70 A 35 35 0 1 0 410 108\" fill=\"none\" stroke=\"#333\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <rect class=\"part panel\" x=\"10\" y=\"134\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"24\" y=\"156\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">C</text>\n  <circle class=\"part\" cx=\"122\" cy=\"180\" r=\"32\" fill=\"#bbdefb\" stroke=\"#333\" stroke-width=\"2\"/>\n  <rect class=\"part panel\" x=\"245\" y=\"134\" width=\"225\" height=\"90\" rx=\"8\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1\"/>\n  <text class=\"label option-label\" x=\"259\" y=\"156\" font-size=\"16\" text-anchor=\"start\" font-weight=\"bold\" fill=\"#1565c0\">D</text>\n  <path class=\"part\" d=\"M 280 180 Q 310 150 340 180 T 400 180\" fill=\"none\" stroke=\"#333\" stroke-width=\"3\"/>\n</svg>", "alt": "Four panels. A is a closed triangle. B is an open C-shaped curve. C is a closed circle. D is an open wavy line."}
   },
   {
@@ -418,7 +418,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The letter M" }
     ],
     answerId: "d",
-    explanation: "An open shape has ends that do not meet. The letter M starts at one point and finishes at another, so it is open; each of the other shapes joins up with no gap. A triangle is tempting if you mistake its sharp corners for loose ends. At each corner two sides meet, so nothing is left open.",
+    explanation: "An open shape has ends that do not meet. The letter M starts at one point and finishes at another, so it is open; each of the other shapes joins up with no gap. A triangle is tempting if you think the shape with the fewest sides, just 3, must be the least closed.",
     hints: ["An open shape does not end where it starts. Trace each one: which leaves a gap?"]
   },
   {

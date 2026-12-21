@@ -381,7 +381,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Profit of \u20b9600" }
     ],
     answerId: "c",
-    explanation: "The fan sold for less than it cost: ₹640 − ₹600 = ₹40, so the result is a loss of ₹40. Profit of ₹40 is tempting if you find the ₹40 gap but never check which price is bigger.",
+    explanation: "SP is less than CP, so there is a loss of ₹640 − ₹600 = ₹40. Profit of ₹40 is tempting if you swap selling price and cost price; because CP > SP here the result is Loss of ₹40.",
     hints: ["Compare the selling price ₹600 with the cost price ₹640. Which is bigger, and by how much?"]
   },
   {

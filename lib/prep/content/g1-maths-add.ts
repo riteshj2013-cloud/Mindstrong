@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "7" }
     ],
     answerId: "a",
-    explanation: "Start at 7 and count on 2. You reach 9, so 7 + 2 = 9. 8 is tempting if you stop after one jump on the number line.",
+    explanation: "7 + 2 = 9: start at 7 and count on 2. 8 is tempting if you double-count one of the groups.",
     hints: ["Count on 2 from 7.", "Start at 7 and say two more numbers."]
   },
   {
@@ -250,7 +250,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "5" }
     ],
     answerId: "c",
-    explanation: "Start with the bigger number, 5, and count on 2. You reach 7, so 2 + 5 = 7. 6 is tempting if you count on only 1 of the 2.",
+    explanation: "2 + 5 = 7: start at 5 and count on 2. 6 is tempting if you start the count from the wrong end of the row.",
     hints: ["Start at 5, the bigger number, and add 2.", "Say 5, then count on 2 more."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "7" }
     ],
     answerId: "a",
-    explanation: "Start at the bigger number, 7, and count on 2 more. You reach 9, so 2 + 7 = 9. 7 is tempting if you write the bigger number and forget to add the 2.",
+    explanation: "2 + 7 = 9: start at 7 and count on 2. 8 is tempting if you add when the question asks you to take away.",
     hints: ["Start at 7, the bigger number.", "Say 7, then count on 2 more."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "6" }
     ],
     answerId: "a",
-    explanation: "Start at the bigger number, 5, and count on 3. You reach 8, so 3 + 5 = 8. 7 is tempting if you miss one of the 3 jumps.",
+    explanation: "3 + 5 = 8: start at 5 and count on 3. 7 is tempting if you take away when the question asks you to add.",
     hints: ["Start at 5, the bigger number, and add 3.", "Say 5, then count on 3 more."]
   },
   {

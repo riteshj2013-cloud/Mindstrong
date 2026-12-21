@@ -8,7 +8,7 @@ export const G5_MATHS_HINTS: Record<string, HintOverlay> = {
   "g5-maths-angles-a-q03": ["Think of a straight angle as right angles placed side by side. Count how many fit, then use the degrees in one right angle."],
   "g5-maths-angles-a-q04": ["The orange meeting point of the two arms is the vertex."],
   "g5-maths-angles-a-q05": ["Count the straight sides on each shape; a triangle has 3."],
-  "g5-maths-angles-a-q06": ["Look at each shape in turn and test it against both bold words, one word at a time, before you decide."],
+  "g5-maths-angles-a-q06": ["A closed shape has no gap — the pencil ends where it began."],
   "g5-maths-angles-a-q07": ["Compare the labelled measure with 90°: less is acute."],
   "g5-maths-angles-a-q08": ["From 12 to 3 — what fraction of the clock face is that?"],
   "g5-maths-angles-a-q09": ["A straight angle is a flat half-turn — 180°."],

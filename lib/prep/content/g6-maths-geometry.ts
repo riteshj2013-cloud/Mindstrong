@@ -15,7 +15,7 @@ const SET_A: PrepQuestion[] = [
     ],
     answerId: "a",
     explanation: "A ray starts at one point and goes on without end in one direction. A torch beam starts at the torch and keeps going into the sky. So it is a good model of a ray. The edge of a ruler is tempting because we draw rays with a ruler. But the edge stops at both ends, so it is a line segment.",
-    hints: ["A ray has a fixed starting point and runs on with no end. Picture each object from its starting point onward."]
+    hints: ["A ray has a starting point but no finishing point. Which of these has only one end?"]
   },
   {
     id: "g6-maths-geo-a-q02",
@@ -209,8 +209,8 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "polygon" }
     ],
     answerId: "d",
-    explanation: "A closed figure whose sides are straight line segments, such as a triangle or a hexagon, is called a polygon. Line is tempting because the question says \"line segments\". But a line has no ends, while these sides are segments that join up into a closed shape.",
-    hints: ["Every side of this figure is a straight segment. Cross out the word for a bending path, since a bend cannot be such a side."]
+    explanation: "A closed figure whose sides are straight line segments, such as a triangle or a hexagon, is called a polygon. Line is tempting if you name what the sides are made of instead of the closed shape they make.",
+    hints: ["A closed figure with straight line segments as sides, like a triangle or hexagon, has a general name. What is it?"]
   },
   {
     id: "g6-maths-geo-a-q17",
