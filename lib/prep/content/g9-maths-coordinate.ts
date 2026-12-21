@@ -79,7 +79,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "(2, −3)" }
     ],
     answerId: "c",
-    explanation: "Quadrant III needs both coordinates negative, so (−2, −3) fits. (−2, 3) is tempting if you check only that x is negative.",
+    explanation: "Both coordinates negative → quadrant III. (2, 3) is tempting if you flip the sign of only one coordinate when placing the point.",
     hints: ["Only in quadrant I are both coordinates positive. This question asks about another quadrant, so drop the point with no minus sign."]
   },
   {
