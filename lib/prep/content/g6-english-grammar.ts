@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a" }
     ],
     answerId: "a",
-    explanation: "Librarian names a person — a noun.",
+    explanation: "Librarian names a person, so it is a noun. 'new' tempts because it sits beside the noun shelf, but it describes the shelf, so it is an adjective.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "was" }
     ],
     answerId: "d",
-    explanation: "Present am becomes was in backshift after a past reporting verb.",
+    explanation: "After a past reporting verb, present am steps back to was. 'were' tempts because it is also a past form of be, but she is singular and takes was.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "team" }
     ],
     answerId: "d",
-    explanation: "\"Team\" names a group as one unit. 'player' tempts because it is linked to teams, but it names just one person.",
+    explanation: "\"Team\" names a group as one unit. 'player' tempts because every team is made of players, but player names just one person.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "coast" }
     ],
     answerId: "c",
-    explanation: "Protect is the action word — the verb.",
+    explanation: "Protect is the action the mangroves do, so it is the verb. 'coast' tempts because the action is done to it, but coast names a place, so it is a noun.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "an" }
     ],
     answerId: "d",
-    explanation: "Honest begins with a vowel sound → an.",
+    explanation: "Honest is said with an o sound at the start, so it takes 'an'. 'a' tempts because the word is spelt with h, but that h is silent.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -523,7 +523,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Please return the books in ten days." }
     ],
     answerId: "d",
-    explanation: "\"Please return…\" gives a polite command, so it is imperative. 'Are the books new?' tempts because it is about the same books, but it asks a question.",
+    explanation: "\"Please return…\" gives a polite command, so it is imperative. 'Are the books new?' tempts because it speaks to someone directly, but it asks a question instead of telling them to act.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {

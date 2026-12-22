@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "can to swim" }
     ],
     answerId: "c",
-    explanation: "Modals like can are followed by the base verb, with no -ing, past form or \"to\". 'can to swim' tempts because 'to swim' sounds natural elsewhere, but can never takes to.",
+    explanation: "Modals like can are followed by the base verb, with no -ing, past form or \"to\". 'can to swim' tempts because 'to swim' is a common form, but can never takes to.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "were" }
     ],
     answerId: "c",
-    explanation: "\"Is said to have...\" is a passive reporting structure. The subject \"match\" is singular, so \"is\" is correct, and \"has said\" would change the meaning.",
+    explanation: "\"Is said to have\" is a passive reporting structure, and the subject \"match\" is singular, so \"is\" fits. 'has' tempts because \"has said\" is common, but it would mean the match said something.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "is" }
     ],
     answerId: "b",
-    explanation: "\"Since then\" connects past to present, so use the present perfect. \"Sport\" is singular and takes \"has.\"",
+    explanation: "\"Since then\" links past to present, so use the present perfect, and singular \"sport\" takes has. 'have' tempts because it is also present perfect, but it goes with plural subjects.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "would been" }
     ],
     answerId: "a",
-    explanation: "The sentence predicts the future, and \"lose\" is a base verb that needs a modal before it. \"Will never lose\" fits.",
+    explanation: "The sentence predicts the future, and the base verb \"lose\" needs a modal: \"will never lose\". 'would been' tempts because would is a modal too, but been cannot follow it here.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -415,11 +415,11 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "Arnav said that she did and he only cuts the bottles." },
       { id: "b", text: "Arnav said that she had done it and that he had only cut the bottles." },
-      { id: "c", text: "Arnav told that she had done it and he only cut the bottles." },
+      { id: "c", text: "Arnav said that she had done it and that I had only cut the bottles." },
       { id: "d", text: "Arnav said that she does it and I only cut the bottles." }
     ],
     answerId: "b",
-    explanation: "Both past verbs step back to past perfect and \"I\" becomes \"he\". 'Arnav told that she had done it and he only cut the bottles.' tempts because the tense is nearly right, but told needs an object.",
+    explanation: "Both past verbs step back to past perfect, and \"I\" becomes \"he\". 'Arnav said that she had done it and that I had only cut the bottles.' tempts because the tenses are right, but I must become he.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -601,7 +601,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "in" }
     ],
     answerId: "a",
-    explanation: "\"Over\" shows movement from one side to the other above something, which matches landing in the garden beyond.",
+    explanation: "\"Over\" shows movement across the top from one side to the other, matching the landing in the garden beyond. 'on' tempts because the cat touched the wall, but on shows staying there.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

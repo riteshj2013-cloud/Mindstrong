@@ -49,10 +49,10 @@ const SET_A: PrepQuestion[] = [
       { id: "a", text: "\"Auditions\u2026 will be held on 18 November 2026 in the Activity Hall from 3:00 p.m. to 5:00 p.m.\"" },
       { id: "b", text: "\"Interested students must submit their names to their House Captains by 12 November.\"" },
       { id: "c", text: "\"Props, if any, should be simple and safe.\"" },
-      { id: "d", text: "None of A\u2013C \u2014 each gives a usable rule or fact for participants" }
+      { id: "d", text: "None of these three — each gives a usable rule or fact for participants" }
     ],
     answerId: "d",
-    explanation: "The time and place, the deadline and the safety rule are all actionable; none is pure decoration. '\"Props, if any, should be simple and safe.\"' tempts because it sounds optional, but it is a rule participants must follow.",
+    explanation: "The time and place, the deadline and the safety rule all tell participants what to do. '\"Props, if any, should be simple and safe.\"' tempts because it sounds optional, but it is a rule participants must follow.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -114,10 +114,10 @@ const SET_A: PrepQuestion[] = [
       { id: "a", text: "At the top, before the date" },
       { id: "b", text: "In the subject line" },
       { id: "c", text: "Nowhere" },
-      { id: "d", text: "Only after the signature" }
+      { id: "d", text: "Just below the receiver's address" }
     ],
     answerId: "a",
-    explanation: "In a formal letter the sender's address comes first, followed by the date. 'Only after the signature' tempts because the name comes at the end, but the address goes at the top.",
+    explanation: "In this letter the sender's address comes first, followed by the date. 'Just below the receiver's address' tempts because both are address blocks, but the receiver's comes after the date.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -127,10 +127,10 @@ const SET_A: PrepQuestion[] = [
       { id: "a", text: "The letter is informal" },
       { id: "b", text: "The reader is addressed as Sir/Madam, not by name" },
       { id: "c", text: "The writer knows the editor personally by first name in the salutation" },
-      { id: "d", text: "Faithfully is only for emails" }
+      { id: "d", text: "All letters to newspapers must use it" }
     ],
     answerId: "b",
-    explanation: "Unnamed salutations like Sir/Madam take \"Yours faithfully\". 'Faithfully is only for emails' tempts because emails use closings too, but faithfully belongs to formal letters.",
+    explanation: "Unnamed salutations like Sir/Madam take \"Yours faithfully\". 'All letters to newspapers must use it' tempts because this letter goes to an editor, but the greeting, not the newspaper, decides.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -230,11 +230,11 @@ const SET_A: PrepQuestion[] = [
     options: [
       { id: "a", text: "A private diary entry" },
       { id: "b", text: "A notice" },
-      { id: "c", text: "A personal text to one friend only" },
+      { id: "c", text: "An email to each class teacher" },
       { id: "d", text: "A poem with no dates" }
     ],
     answerId: "b",
-    explanation: "Notices are the standard public format for school events and deadlines. 'A personal text to one friend only' tempts because it is quick, but it reaches only one person.",
+    explanation: "Notices are the standard public format for school events and deadlines. 'An email to each class teacher' tempts because it reaches the classes, but it cannot be pinned on a board.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -242,12 +242,12 @@ const SET_A: PrepQuestion[] = [
     prompt: "Which format is best for a short opinion piece in the school magazine?",
     options: [
       { id: "a", text: "Math formula sheet" },
-      { id: "b", text: "Formal letter to an editor of a city paper only" },
+      { id: "b", text: "Formal letter to a city newspaper's editor" },
       { id: "c", text: "Article" },
       { id: "d", text: "Bank cheque" }
     ],
     answerId: "c",
-    explanation: "Magazine pieces use article format: heading, byline, engaging body and close. 'Formal letter to an editor of a city paper only' tempts because it shares opinions, but it is not a magazine piece.",
+    explanation: "Magazine opinion pieces use article format with a heading and byline. 'Formal letter to a city newspaper's editor' tempts because it also shares an opinion, but it goes to a newspaper, not the school magazine.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -256,11 +256,11 @@ const SET_A: PrepQuestion[] = [
     options: [
       { id: "a", text: "The canteen staff" },
       { id: "b", text: "A pen friend abroad" },
-      { id: "c", text: "Aarav's classmates only" },
+      { id: "c", text: "The traffic authorities" },
       { id: "d", text: "The Editor of The City Herald" }
     ],
     answerId: "d",
-    explanation: "The receiver's address and salutation target the newspaper editor. 'Aarav's classmates only' tempts because the crossing affects them, but the letter is addressed to the editor.",
+    explanation: "The receiver's address and salutation are for the Editor of The City Herald. 'The traffic authorities' tempts because the letter wants them to act, but it asks the editor to urge them.",
     hints: ["A formal letter has the receiver's address block below the sender's address and date.", "Read the three lines after \"10 November 2026\" in the formal letter."]
   },
   {
@@ -294,12 +294,12 @@ const SET_A: PrepQuestion[] = [
     prompt: "In a school notice, the word NOTICE usually appears \u2014",
     options: [
       { id: "a", text: "nowhere" },
-      { id: "b", text: "only in the last sentence" },
+      { id: "b", text: "just above the writer's name" },
       { id: "c", text: "as a clear centred heading near the top" },
       { id: "d", text: "inside the signature only" }
     ],
     answerId: "c",
-    explanation: "Standard layout places NOTICE prominently near the top, under the issuing body's name. 'only in the last sentence' tempts because the signature is at the end, but the heading comes first.",
+    explanation: "NOTICE usually appears as a clear centred heading near the top. 'just above the writer's name' tempts because the name sits at the end, but NOTICE opens the page.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -324,11 +324,11 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "The Activity Hall" },
       { id: "b", text: "The cricket pitch" },
-      { id: "c", text: "Room 12 only" },
+      { id: "c", text: "The school auditorium" },
       { id: "d", text: "The city stadium" }
     ],
     answerId: "a",
-    explanation: "The notice gives the Activity Hall as the venue. 'Room 12 only' tempts because Room 12 is the venue in another announcement, but not this notice.",
+    explanation: "The notice gives the Activity Hall as the venue. 'The school auditorium' tempts because it sounds like a stage for a play, but the notice names the Activity Hall.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "The whole school on a notice board" }
     ],
     answerId: "a",
-    explanation: "The To-field and salutation address Ms. Iyer at the library.",
+    explanation: "The To-field and the greeting \"Dear Ms. Iyer\" address the librarian. 'The whole school on a notice board' tempts because the request is formal, but the greeting names one person.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -419,7 +419,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Concern over unsafe crossing near Green Park School" }
     ],
     answerId: "d",
-    explanation: "The subject line states concern over the unsafe crossing near Green Park School. 'Street play auditions' tempts because the unit's notice covers them, but this letter is about traffic safety.",
+    explanation: "The subject line states concern over the unsafe crossing near Green Park School. 'Street play auditions' tempts because the letter mentions students and a school, but its subject line names the crossing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -455,10 +455,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "Closing → Body → Subject → Sender's address" },
       { id: "b", text: "Body only, with no addresses" },
       { id: "c", text: "Sender's address → Date → Receiver's address → Subject → Salutation → Body → Closing → Signature" },
-      { id: "d", text: "Salutation → Sender's address → Date at the end only" }
+      { id: "d", text: "Sender's address → Receiver's address → Date → Subject → Salutation → Body → Closing → Signature" }
     ],
     answerId: "c",
-    explanation: "Standard order runs from sender's address and date, through receiver, subject and body, to closing and signature. 'Salutation → Sender's address → Date at the end only' tempts because it has the parts, but the order is wrong.",
+    explanation: "The sender's address and date come first, then the receiver's address. 'Sender's address → Receiver's address → Date → Subject → Salutation → Body → Closing → Signature' tempts because every part is there, but the date is misplaced.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Behind the canteen" }
     ],
     answerId: "d",
-    explanation: "The opening says the ground behind the canteen rang with cricket scores. 'On the roof' tempts because some schools have rooftop play areas, but the article names the canteen.",
+    explanation: "The opening says the ground behind the canteen rang with cricket scores. 'On the roof' tempts because the article talks of buildings rising, but the cricket pitch was the scrap of ground behind the canteen.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "argue a newspaper editorial" }
     ],
     answerId: "a",
-    explanation: "The email asks for an extension, explains why and proposes a return date. 'announce auditions to the whole school' tempts because the unit's notice does that, but this email has one reader.",
+    explanation: "The email asks for an extension, explains why and proposes a return date. 'announce auditions to the whole school' tempts because the email is formal and about school, but it has one reader, Ms. Iyer.",
     hints: ["Is the email mainly entertaining, announcing, editorialising, or requesting?"]
   },
   {

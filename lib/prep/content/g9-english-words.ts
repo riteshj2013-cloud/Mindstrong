@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "noisy" }
     ],
     answerId: "c",
-    explanation: "Diligent means careful and hardworking. 'lazy' tempts because it is about effort, but it is the opposite.",
+    explanation: "Diligent means careful and hardworking, like a student who revises daily. 'lazy' tempts because it is an effort word, but lazy people avoid work.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "pessimistic" }
     ],
     answerId: "d",
-    explanation: "Pessimistic is the opposite of optimistic. 'hopeful' tempts because it is linked to optimism, but it means nearly the same.",
+    explanation: "Pessimistic is the opposite of optimistic. 'hopeful' tempts if you read it as a contrast, but hopeful people expect good things, just as optimists do.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -228,13 +228,13 @@ const SET_A: PrepQuestion[] = [
     id: "g9-eng-ch03-a-q18",
     prompt: "Phrasal: “look into” means…",
     options: [
-      { id: "a", text: "stare at a mirror only" },
+      { id: "a", text: "glance at" },
       { id: "b", text: "investigate" },
       { id: "c", text: "ignore" },
       { id: "d", text: "memorise" }
     ],
     answerId: "b",
-    explanation: "\"Look into\" means investigate. 'stare at a mirror only' tempts if read literally, but nothing is looked into physically.",
+    explanation: "\"Look into\" means investigate, as when a principal looks into a complaint. 'glance at' tempts because look suggests seeing, but the phrasal verb means checking carefully.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -273,7 +273,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "clever" }
     ],
     answerId: "a",
-    explanation: "Courageous means brave. 'timid' tempts because it is about courage too, but it means the opposite.",
+    explanation: "Courageous means brave, like someone who speaks up for a friend. 'timid' tempts because it is a feeling about danger, but a timid person is shy and easily scared.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "lazy" }
     ],
     answerId: "c",
-    explanation: "Vivid means clear and detailed. 'blurry' tempts because it describes clarity too, but it means the opposite.",
+    explanation: "Vivid means clear and detailed, like a bright dream you remember. 'blurry' tempts because vivid is about how clearly we see, but a blurry image is hard to make out.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -595,13 +595,13 @@ const SET_B: PrepQuestion[] = [
     id: "g9-eng-ch03-b-q22",
     prompt: "Phrasal: “turn down” can mean…",
     options: [
-      { id: "a", text: "increase volume only" },
+      { id: "a", text: "turn something upside down" },
       { id: "b", text: "reject an offer" },
       { id: "c", text: "stand up" },
       { id: "d", text: "wake up" }
     ],
     answerId: "b",
-    explanation: "\"Turn down\" means reject an offer here. 'increase volume only' tempts because turn down relates to volume, but it lowers volume, not raises it.",
+    explanation: "\"Turn down\" can mean refuse, as with an offer. 'turn something upside down' tempts because turn suggests flipping, but down here means saying no.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

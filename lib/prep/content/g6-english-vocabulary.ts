@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "quick" }
     ],
     answerId: "a",
-    explanation: "Ancient means very old. 'modern' tempts because it is also about time, but it means the opposite: new.",
+    explanation: "Ancient means very old, like a temple built a thousand years ago. 'modern' tempts because both words describe age, but modern means new.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -52,7 +52,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "plentiful" }
     ],
     answerId: "d",
-    explanation: "Scarce means not enough, so plentiful is the opposite. 'rare' tempts because it is linked to scarce, but it means nearly the same, not the opposite.",
+    explanation: "Scarce means there is not enough, and plentiful means more than enough. 'rare' tempts because it sounds like a good pair for scarce, but rare things are hard to find, just like scarce ones.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -78,7 +78,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "passenger" }
     ],
     answerId: "b",
-    explanation: "A vendor sells goods.",
+    explanation: "A vendor is a person who sells goods. 'coach' tempts because it also names a person with a job, but a coach trains players and sells nothing.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "cancel" }
     ],
     answerId: "a",
-    explanation: "Commence means begin. 'end' tempts because it is linked to events too, but it is the opposite.",
+    explanation: "Commence means begin, as when a match commences at ten. 'end' tempts because every event has a start and an end, but commence marks the start.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -182,7 +182,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "spread" }
     ],
     answerId: "b",
-    explanation: "Contract means shrink, the opposite of expand. 'spread' tempts because it is about size, but it means nearly the same as expand.",
+    explanation: "Contract means shrink, the opposite of expand. 'spread' tempts because spreading changes size, but it makes something bigger, as expanding does.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -221,7 +221,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Invisible" }
     ],
     answerId: "a",
-    explanation: "Durable means lasting a long time. 'Easily broken' tempts because it is about how things wear, but it means the opposite.",
+    explanation: "Durable means lasting a long time, like a strong school bag. 'Easily broken' tempts because durability is about wear, but easily broken things do not last.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -254,13 +254,13 @@ const SET_A: PrepQuestion[] = [
     id: "g6-eng-vocab-a-q20",
     prompt: "The idiom “break the ice” means —",
     options: [
-      { id: "a", text: "smash frozen water only" },
+      { id: "a", text: "make someone feel cold" },
       { id: "b", text: "end a game" },
       { id: "c", text: "buy vegetables" },
       { id: "d", text: "start a friendly conversation" }
     ],
     answerId: "d",
-    explanation: "\"Break the ice\" means to start a friendly conversation. 'smash frozen water only' tempts if you read it literally, but it is an idiom.",
+    explanation: "\"Break the ice\" means to start a friendly conversation. 'make someone feel cold' tempts because ice is cold, but the idiom is about easing shyness between people.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -299,7 +299,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "rough" }
     ],
     answerId: "c",
-    explanation: "Fragrant means sweet-smelling. 'smelly in a bad way' tempts because it is about smell, but fragrant smells are pleasant.",
+    explanation: "Fragrant means sweet-smelling, like jasmine. 'smelly in a bad way' tempts because fragrant is a smell word, but fragrant smells are pleasant.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "quiet" }
     ],
     answerId: "a",
-    explanation: "Rapid means quick. 'slow' tempts because it is about speed too, but it is the opposite.",
+    explanation: "Rapid means quick, like a rapid train. 'slow' tempts a reader who grabs any speed word, but slow means taking a long time.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -393,7 +393,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "scatter" }
     ],
     answerId: "b",
-    explanation: "Shield means protect from harm. 'endanger' tempts because it is about harm too, but it means putting someone at risk.",
+    explanation: "Shield means protect from harm, as an umbrella shields you from rain. 'endanger' tempts because harm is in both ideas, but to endanger is to put someone at risk.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -432,7 +432,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "lose" }
     ],
     answerId: "a",
-    explanation: "Purchase means buy. 'sell' tempts because it is part of the same deal, but it is the opposite side.",
+    explanation: "Purchase means buy, as Amma does at the vegetable stall. 'sell' tempts because buying and selling happen in one deal, but selling is the stall owner's side.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "made of plastic" }
     ],
     answerId: "c",
-    explanation: "Fertile soil is good for growing plants. 'barren' tempts because it is about soil too, but barren soil grows nothing.",
+    explanation: "Fertile soil is good for growing plants. 'barren' tempts because people use both words for land, but barren soil grows nothing.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -484,7 +484,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "grow" }
     ],
     answerId: "a",
-    explanation: "Vanish means disappear. 'appear' tempts because it shares the same root as disappear, but it means the opposite.",
+    explanation: "Vanish means disappear, as when a coin vanishes in a magic trick. 'appear' tempts because it is hidden inside disappear, but appear means to come into view.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "made of stone only" }
     ],
     answerId: "a",
-    explanation: "Flexible means able to bend without breaking. 'unable to bend' tempts because it is about bending, but it means rigid, the opposite.",
+    explanation: "Flexible means able to bend without breaking, like a rubber ruler. 'unable to bend' tempts because it repeats the word bend, but it describes something stiff.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -549,7 +549,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "passing" }
     ],
     answerId: "b",
-    explanation: "Permanent is the opposite of temporary. 'brief' tempts because it is about time too, but it means nearly the same as temporary.",
+    explanation: "Permanent is the opposite of temporary. 'brief' tempts because it is a time word, but brief means short-lived, which matches temporary instead.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -562,7 +562,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "clear" }
     ],
     answerId: "c",
-    explanation: "Difficult means hard. 'easy' tempts because it is linked to difficulty, but it is the opposite.",
+    explanation: "Difficult means hard, like a tough sum. 'easy' tempts because it answers how hard a task is, but an easy task needs little effort.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "loud" }
     ],
     answerId: "c",
-    explanation: "Weary means tired. 'fresh' tempts because it is about energy too, but it means the opposite.",
+    explanation: "Weary means tired, as after a long walk. 'fresh' tempts because it describes how much energy someone has, but a fresh person is full of energy.",
     hints: ["Read carefully.", "Eliminate impossible options first."]
   },
   {

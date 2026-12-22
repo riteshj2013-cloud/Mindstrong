@@ -104,7 +104,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "would" }
     ],
     answerId: "c",
-    explanation: "'Need not have' + past participle says something was done but was unnecessary. 'must not have' would wrongly suggest a deduction or a ban.",
+    explanation: "'Need not have' with a past participle says something was done but was unnecessary. 'must' tempts because \"must not have\" sounds firm, but it signals a deduction or a ban.",
     hints: ["The gifts were brought, but they were not required.", "Choose the modal that, with \"not have\", shows an action was unnecessary."]
   },
   {

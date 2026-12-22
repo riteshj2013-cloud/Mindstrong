@@ -164,12 +164,12 @@ const SET_A: PrepQuestion[] = [
     prompt: "Read:\n\n\"The mountain path narrowed until Arjun had to turn sideways. Wind tugged at his jacket. Below, the valley looked like a crumpled green map. He checked his water bottle — half full — and thought of his sister’s dare: reach the ridge before noon. A goat watched him with calm eyes, as if it owned the cliff. Arjun laughed, surprising himself, and took the next step.\"\n\nArjun laughs “surprising himself,” which shows…",
     options: [
       { id: "a", text: "he is usually solemn under pressure" },
-      { id: "b", text: "he always laughs on cliffs" },
+      { id: "b", text: "he thinks the goat is silly" },
       { id: "c", text: "he fears goats" },
       { id: "d", text: "he finished the climb" }
     ],
     answerId: "a",
-    explanation: "Surprise at his own laugh implies laughing is unusual for him under pressure. 'he always laughs on cliffs' tempts because he laughs here, but surprise shows it is not a habit.",
+    explanation: "Surprise at his own laugh implies laughing is unusual for him under pressure. 'he thinks the goat is silly' tempts because he laughs as the goat watches, but the phrase is about Arjun himself.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -387,13 +387,13 @@ const SET_B: PrepQuestion[] = [
     id: "g9-eng-ch01-b-q06",
     prompt: "Read:\n\n\"Riya paused at the old library door. Dust motes swam in a shaft of late light. She had promised herself she would return the borrowed journal, yet her fingers tightened on its worn cover. Inside were her grandmother’s recipes — and a letter never sent. “Some stories,” the librarian had once said, “wait for the right reader.” Riya breathed in the smell of paper and decided the right reader might be her.\"\n\nWhich inference is best supported?",
     options: [
-      { id: "a", text: "Riya has never met her grandmother" },
+      { id: "a", text: "Riya plans to send the letter herself" },
       { id: "b", text: "The letter may matter emotionally to Riya’s family story" },
       { id: "c", text: "The librarian stole the journal" },
       { id: "d", text: "The library is closing forever" }
     ],
     answerId: "b",
-    explanation: "An unsent letter kept with recipes implies emotional weight for the family. 'Riya has never met her grandmother' tempts because the letter is old, but nothing says they never met.",
+    explanation: "An unsent letter kept with recipes suggests it matters to the family story. 'Riya plans to send the letter herself' tempts because she may be the right reader, but reading is not sending.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "mapmaker" }
     ],
     answerId: "c",
-    explanation: "The calm, \"owning\" goat adds a wry moment, not a villain arc. 'antagonist villain' tempts because it is in Arjun's way, but it does nothing against him.",
+    explanation: "The goat appears in one line, watching \"as if it owned the cliff\", and makes Arjun laugh. 'antagonist villain' tempts because it seems to guard the cliff, but it only watches calmly.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -505,12 +505,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "Read:\n\n\"In the school courtyard, Mira watered a stubborn marigold. Classmates rushed past toward the football field, their cheers rising like bright balloons. Mira’s science fair board leaned against the wall, edges curling. She had measured plant growth for six weeks. Today the judges would come. The marigold, she noticed, had opened one new petal overnight — a small, quiet vote of confidence.\"\n\nCalling cheers “bright balloons” appeals mainly to…",
     options: [
       { id: "a", text: "taste" },
-      { id: "b", text: "touch of rubber only" },
+      { id: "b", text: "touch" },
       { id: "c", text: "sound transformed into a visual image" },
       { id: "d", text: "smell" }
     ],
     answerId: "c",
-    explanation: "We hear cheers, but the writer shows them as bright balloons we can see. 'touch of rubber only' tempts because balloons are rubber, but the image is about sight.",
+    explanation: "We hear cheers, but the writer shows them as bright balloons we can see. 'touch' tempts because balloons are soft and rubbery, but nothing in the image is felt.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -621,13 +621,13 @@ const SET_B: PrepQuestion[] = [
     id: "g9-eng-ch01-b-q24",
     prompt: "Read:\n\n\"In the school courtyard, Mira watered a stubborn marigold. Classmates rushed past toward the football field, their cheers rising like bright balloons. Mira’s science fair board leaned against the wall, edges curling. She had measured plant growth for six weeks. Today the judges would come. The marigold, she noticed, had opened one new petal overnight — a small, quiet vote of confidence.\"\n\nThe passage invites the reader to value…",
     options: [
-      { id: "a", text: "only winning trophies" },
+      { id: "a", text: "competition and winning" },
       { id: "b", text: "ignoring plants" },
       { id: "c", text: "rushing always" },
       { id: "d", text: "patience and careful observation" }
     ],
     answerId: "d",
-    explanation: "Six weeks of data and noticing one petal celebrate patience. 'only winning trophies' tempts because judging is ahead, but the passage values the work.",
+    explanation: "Six weeks of measuring and noticing one new petal celebrate patience. 'competition and winning' tempts because the judges are coming, but the writer lingers on the plant, not the prize.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

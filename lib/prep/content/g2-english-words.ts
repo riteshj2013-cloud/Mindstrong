@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "finish" }
     ],
     answerId: "a",
-    explanation: "Start means nearly the same as begin. 'Finish' is tempting because it is also about doing a task, but it means the opposite: to end.",
+    explanation: "Start and begin both name the first step of something. 'finish' tempts because it comes up with starting a task, but finish is the last step.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -224,7 +224,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "heavy" }
     ],
     answerId: "a",
-    explanation: "Quick means nearly the same as fast. 'Slow' is tempting because it is also a speed word, but it means the opposite.",
+    explanation: "Quick and fast both mean moving with speed. 'slow' tempts because people often say fast or slow together, but a slow snail is not quick.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "open" }
     ],
     answerId: "a",
-    explanation: "Finish means nearly the same as end. 'Begin' is tempting because it is also about a task, but it means the opposite.",
+    explanation: "To finish something is to end it. 'begin' tempts because finish and begin are often heard together, but you begin at the start and finish at the end.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {

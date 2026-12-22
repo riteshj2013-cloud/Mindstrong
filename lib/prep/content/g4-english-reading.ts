@@ -87,11 +87,11 @@ const SET_A: PrepQuestion[] = [
     options: [
       { id: "a", text: "Very angry" },
       { id: "b", text: "Scared" },
-      { id: "c", text: "Only sad" },
+      { id: "c", text: "Very happy, not upset at all" },
       { id: "d", text: "A little upset, but also amused" }
     ],
     answerId: "d",
-    explanation: "A sigh shows Raju was a bit upset, and his smile shows Chintu amused him. 'Only sad' tempts because of the sigh, but he could not stop smiling.",
+    explanation: "A sigh shows Raju was a bit upset, and his smile shows Chintu amused him. 'Very happy, not upset at all' tempts because he keeps smiling, but he sighed first.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -139,11 +139,11 @@ const SET_A: PrepQuestion[] = [
     options: [
       { id: "a", text: "Sometimes we like our own things more after trying something new." },
       { id: "b", text: "We should never share food." },
-      { id: "c", text: "Spicy food is always bad." },
+      { id: "c", text: "Swapping tiffins is a bad idea." },
       { id: "d", text: "Upma is better than paratha for everyone." }
     ],
     answerId: "a",
-    explanation: "Asha finds her mother's upma \"not so bad after all.\" 'Spicy food is always bad.' tempts after her spicy bite, but the lesson is about her own food.",
+    explanation: "Asha finds her mother's upma \"not so bad after all\" after trying something new. 'Swapping tiffins is a bad idea.' tempts after her spicy bite, but they keep swapping.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -436,12 +436,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "Asha's mother packed upma in her tiffin every Monday. Asha liked upma, but she was tired of it. Her friend Neel always brought aloo paratha. \"Let's swap today,\" said Neel. Asha agreed happily. At lunch, she took a big bite of the paratha. It was very spicy! Her eyes watered, and she quickly drank some water. Neel was enjoying the upma. \"This is so soft and tasty,\" he said. Asha laughed. \"Maybe my mother's upma is not so bad after all.\" From then on, they shared their tiffins every Monday.\n\nRead the passage. What happened at the END of the story?",
     options: [
       { id: "a", text: "Asha and Neel stopped being friends." },
-      { id: "b", text: "They never swapped again." },
+      { id: "b", text: "Asha stopped sharing and ate her upma alone." },
       { id: "c", text: "They ate lunch in the canteen." },
       { id: "d", text: "They shared their tiffins every Monday." }
     ],
     answerId: "d",
-    explanation: "The last line says, \"From then on, they shared their tiffins every Monday.\" 'They never swapped again.' tempts after the spicy shock, but the ending shows more sharing.",
+    explanation: "The last line says they shared tiffins every Monday from then on. 'Asha stopped sharing and ate her upma alone.' tempts because she likes upma again, but sharing continued.",
     hints: ["The end of a story is in its last sentence.", "Look for \"From then on…\" in the passage."]
   },
   {

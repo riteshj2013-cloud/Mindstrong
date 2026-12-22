@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "is going to" }
     ],
     answerId: "d",
-    explanation: "We use \"going to\" when clues show something is about to happen; the dark clouds are the clue. 'rains' tempts because it is about rain, but it shows a habit, not a prediction.",
+    explanation: "We use \"going to\" when what we see now shows what will come, and the dark clouds show it. 'rains' tempts because it fits the topic, but it suits habits, like rain each monsoon.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -627,7 +627,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Light travels faster than sound." }
     ],
     answerId: "a",
-    explanation: "An adjective describes a noun. In \"this light bag\", \"light\" describes the bag, so it is an adjective. In \"light the lamp\" it is a verb (an action), and in \"The light in the room\" and \"Light travels\" it is a noun (a thing).",
+    explanation: "In \"this light bag\", light describes the bag, so it is an adjective. 'Please light the lamp before evening.' tempts because light comes before a noun there too, but it is an action word, a verb.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];

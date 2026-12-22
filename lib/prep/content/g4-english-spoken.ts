@@ -13,7 +13,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"I will.\"" }
     ],
     answerId: "a",
-    explanation: "\"May I\" and \"please\" make a request polite. 'Yes. Please return it by next Friday.' tempts with its please, but it is an instruction, not a request.",
+    explanation: "Asking with \"May I\" and adding \"please\" is a polite request. 'Yes. Please return it by next Friday.' tempts with its please, but it is an instruction, not a request.",
     hints: ["Look for May I or Could I with please.", "A polite request asks, not orders."],
   },
 {
@@ -117,7 +117,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "School is closed tomorrow." }
     ],
     answerId: "a",
-    explanation: "The caller wants Amma told that Mrs. Khan called about the PTA meeting. 'School is closed tomorrow.' tempts because it is about school, but it is about a meeting.",
+    explanation: "Riya should pass on that Mrs. Khan called about the PTA meeting. 'School is closed tomorrow.' tempts because a PTA is a school group, but nothing is said about closing.",
     hints: ["Copy the caller's exact reason for calling.", "Ignore details that were never said."],
   },
 {
@@ -165,11 +165,11 @@ const SET_A: PrepQuestion[] = [
     options: [
       { id: "a", text: "Sorry! Are you all right?" },
       { id: "b", text: "Watch where you walk!" },
-      { id: "c", text: "Haha, that was funny." },
+      { id: "c", text: "Oops! I'm in a hurry." },
       { id: "d", text: "Nothing — walk away." }
     ],
     answerId: "a",
-    explanation: "Saying sorry and checking on your classmate is kind. 'Haha, that was funny.' tempts because the bump was an accident, but laughing ignores whether they are hurt.",
+    explanation: "Saying sorry and checking on your classmate is kind. 'Watch where you walk!' tempts because a bump can feel like their fault, but you bumped into them by mistake.",
     hints: ["Accidents need a quick sorry.", "Ask if the other person is okay."],
   },
 {
@@ -308,11 +308,11 @@ const SET_A: PrepQuestion[] = [
     options: [
       { id: "a", text: "Carry them yourself." },
       { id: "b", text: "Only if you pay me." },
-      { id: "c", text: "Ask someone else. I'm busy forever." },
+      { id: "c", text: "Fine, but you carry the heavy ones." },
       { id: "d", text: "Of course! Let's take half each." }
     ],
     answerId: "d",
-    explanation: "Offering help cheerfully is a kind reply. 'Ask someone else. I'm busy forever.' tempts because people can be busy, but it refuses unkindly.",
+    explanation: "Offering cheerfully to share the load is kind. 'Fine, but you carry the heavy ones.' tempts because it says yes, but it leaves your friend the hardest part.",
     hints: ["Friends help each other when they can.", "Cross out selfish refusals."],
   }
 ];
@@ -377,10 +377,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "It's all right — accidents happen. Let's clean it together." },
       { id: "b", text: "You always ruin everything!" },
       { id: "c", text: "I will never talk to you again." },
-      { id: "d", text: "Mum will punish you forever." }
+      { id: "d", text: "Oh no! Now I have to copy it all again." }
     ],
     answerId: "a",
-    explanation: "Staying calm and cleaning up together is kind. 'Mum will punish you forever.' tempts because the notebook is spoiled, but it scares your cousin.",
+    explanation: "Staying calm and cleaning up together is kind. 'Oh no! Now I have to copy it all again.' tempts because the notebook is spoiled, but it thinks only of yourself.",
     hints: ["Accidents need calm, not blame.", "Offer to clean together."],
   },
 {
@@ -532,11 +532,11 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "You ran bravely. Want to practise together tomorrow?" },
       { id: "b", text: "You always lose. Ha!" },
-      { id: "c", text: "Racing is for winners only." },
+      { id: "c", text: "Never mind. I won my race today!" },
       { id: "d", text: "Don't talk to me when you lose." }
     ],
     answerId: "a",
-    explanation: "Encouraging effort and offering practice is kind. 'Racing is for winners only.' tempts because races have winners, but it hurts your sad friend.",
+    explanation: "Praising effort and offering practice is kind. 'Never mind. I won my race today!' tempts because it sounds cheerful, but it talks about you, not your sad friend.",
     hints: ["Praise effort, not only winning.", "Offer to practise together."],
   },
 {
@@ -545,11 +545,11 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "That's a stupid plan." },
       { id: "b", text: "I see your point. Could we also try this idea?" },
-      { id: "c", text: "My idea only. Sit down." },
+      { id: "c", text: "Fine, do it your way." },
       { id: "d", text: "I'm leaving the group forever." }
     ],
     answerId: "b",
-    explanation: "Acknowledge their idea, then gently add yours. 'My idea only. Sit down.' tempts because you disagree, but it shuts the group out.",
+    explanation: "Show you heard their idea, then gently add yours. 'Fine, do it your way.' tempts because it avoids a fight, but it hides your idea and sounds sulky.",
     hints: ["Start by noticing their point.", "Offer your idea with Could we…"],
   },
 {
@@ -569,13 +569,13 @@ const SET_B: PrepQuestion[] = [
     id: "g4-eng-ch04-b-q20",
     prompt: "**Friend:** \"Would you like to join our kho-kho team?\"\nYou are free and interested. Best reply?",
     options: [
-      { id: "a", text: "Maybe. Stop asking." },
+      { id: "a", text: "Okay, if I have time." },
       { id: "b", text: "Only if I'm captain." },
       { id: "c", text: "Teams are boring." },
       { id: "d", text: "Yes, please! I'd love to join." }
     ],
     answerId: "d",
-    explanation: "An eager yes with \"please\" sounds warm. 'Maybe. Stop asking.' tempts because it does not refuse, but you are interested, and it is rude.",
+    explanation: "An eager yes with \"please\" sounds warm. 'Okay, if I have time.' tempts because it says yes, but you are free and keen, so it sounds unsure.",
     hints: ["Say yes clearly when you want to join.", "Don't set rude conditions."],
   },
 {
@@ -611,10 +611,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "Why is everyone looking?" },
       { id: "b", text: "This class is so dumb." },
       { id: "c", text: "Sorry, everyone — I muted myself now." },
-      { id: "d", text: "Blame the app forever." }
+      { id: "d", text: "The app did it, not me!" }
     ],
     answerId: "c",
-    explanation: "A quick sorry and muting shows you care. 'Blame the app forever.' tempts because it was an accident, but it skips the apology.",
+    explanation: "A quick sorry and muting shows you care. 'The app did it, not me!' tempts because it was a mistake, but blaming the app skips the apology.",
     hints: ["Apologise briefly for the noise.", "Mute right away."],
   },
 {
@@ -622,12 +622,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "Which reply is MOST appropriate?\n\nElderly neighbour: \"Could you please water my tulsi plant while I'm away?\"\nYou: ___",
     options: [
       { id: "a", text: "Plants are your problem." },
-      { id: "b", text: "Only if you buy me chips." },
+      { id: "b", text: "I'll try, if I remember." },
       { id: "c", text: "I'm too important for plants." },
       { id: "d", text: "Yes, Aunty. I'd be happy to help." }
     ],
     answerId: "d",
-    explanation: "Helping an elderly neighbour kindly is good manners. 'Only if you buy me chips.' tempts because it says yes, but asking for a reward is rude.",
+    explanation: "A warm, sure yes is good manners with an elder. 'I'll try, if I remember.' tempts because it agrees, but it promises nothing and the tulsi may dry.",
     hints: ["Elders' small asks deserve a warm yes when you can.", "Tulsi care is a kind favour."],
   }
 ];

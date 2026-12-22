@@ -91,7 +91,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Meera Iyer" }
     ],
     answerId: "c",
-    explanation: "The salutation is \"Dear Anvi,\" so Anvi is the reader.",
+    explanation: "The salutation \"Dear Anvi,\" names the reader. 'Mrs. Rao' tempts because a letter about a class trip could go to a teacher, but Dev asks about Anvi's own picnic.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -150,13 +150,13 @@ const SET_A: PrepQuestion[] = [
     id: "g5-eng-ch05-a-q12",
     prompt: "**MESSAGE**\n6 October, 5:40 p.m.\nDear Amma,\nMs. D'Souza called. Tomorrow's PTM has been shifted from 9:00 a.m. to 11:30 a.m. She asked you to bring my Maths notebook. I have gone to football practice and will be home by 7:00 p.m.\nKabir\n\nRead the message. What changed about the PTM?",
     options: [
-      { id: "a", text: "It was cancelled forever" },
+      { id: "a", text: "The day moved from tomorrow to next week" },
       { id: "b", text: "It moved to another city" },
       { id: "c", text: "Only Class 8 may attend" },
       { id: "d", text: "The time moved from 9:00 a.m. to 11:30 a.m." }
     ],
     answerId: "d",
-    explanation: "The message says the PTM shifted from 9:00 a.m. to 11:30 a.m. 'It was cancelled forever' tempts because plans changed, but it still takes place.",
+    explanation: "The message says the PTM shifted from 9:00 a.m. to 11:30 a.m. 'The day moved from tomorrow to next week' tempts because a plan changed, but it is still tomorrow's PTM.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "An old storybook for exchange" }
     ],
     answerId: "a",
-    explanation: "Ms. D'Souza asked Amma to bring Kabir's Maths notebook.",
+    explanation: "Ms. D'Souza asked Amma to bring Kabir's Maths notebook. 'An old storybook for exchange' tempts because it is also a book to carry, but the message asks for a notebook.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "Joined a building clean-up drive" }
     ],
     answerId: "d",
-    explanation: "She writes that the building held a clean-up drive in the afternoon.",
+    explanation: "She writes that the building held a clean-up drive in the afternoon. 'Wrote a notice for Library Week' tempts because Zara mentions writing, but her English paragraph is tomorrow's task.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -242,12 +242,12 @@ const SET_A: PrepQuestion[] = [
     prompt: "Which set of parts belongs in a school notice?",
     options: [
       { id: "a", text: "Only emojis and no date" },
-      { id: "b", text: "Dear Diary and Good night only" },
+      { id: "b", text: "Greeting, message and \"Yours lovingly\"" },
       { id: "c", text: "Heading, date, body with facts, name and designation" },
       { id: "d", text: "A rhyme with no purpose" }
     ],
     answerId: "c",
-    explanation: "Notices need a heading, date, factual body, and the writer's name and role. 'Dear Diary and Good night only' tempts because diaries are dated, but that is diary style.",
+    explanation: "Notices need a heading, date, factual body, and the writer's name and role. 'Greeting, message and \"Yours lovingly\"' tempts because it is a familiar layout, but it belongs to a personal letter.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -328,7 +328,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "In the city museum" }
     ],
     answerId: "a",
-    explanation: "The notice says events will be held in the school library.",
+    explanation: "The notice says Library Week will be held in the school library. 'In the city museum' tempts because museums also hold books and displays, but the notice names the school library.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Nursery only" }
     ],
     answerId: "b",
-    explanation: "It informs students of Classes 4 and 5.",
+    explanation: "The notice informs students of Classes 4 and 5. 'Teachers alone' tempts because a librarian, Meera Iyer, signs it, but she writes to students.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "Transfer certificate collection" }
     ],
     answerId: "c",
-    explanation: "Story hours, a bookmark-making corner and a book-exchange table are listed.",
+    explanation: "Story hours, a bookmark-making corner and a book-exchange table are listed. 'PTM at 11:30 a.m.' tempts because it sounds like a school event, but the notice lists only library activities.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -362,12 +362,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "**NOTICE**\nSunrise Public School\nDate: 3 October\n**Library Week Celebration**\nThis is to inform all students of Classes 4 and 5 that Library Week will be held from 10 to 14 October in the school library. There will be story hours, a bookmark-making corner and a book-exchange table.\nInterested students must give their names to the class monitor by 7 October. Please bring one old storybook in good condition if you wish to exchange.\n— Meera Iyer\nLibrarian\n\nRead the notice. Why is the date at the top important?",
     options: [
       { id: "a", text: "It replaces the writer's name" },
-      { id: "b", text: "It is only decoration" },
+      { id: "b", text: "It shows the last date to give names" },
       { id: "c", text: "It tells the price of books" },
       { id: "d", text: "It shows when the notice was issued" }
     ],
     answerId: "d",
-    explanation: "The issue date shows how recent the notice is. 'It is only decoration' tempts because dates sit neatly at the top, but they give real information.",
+    explanation: "The date at the top shows when the notice was issued. 'It shows the last date to give names' tempts because the notice has a deadline, 7 October, but that date sits in the body.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -380,7 +380,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "8 October" }
     ],
     answerId: "a",
-    explanation: "The date under the address is 5 October.",
+    explanation: "The date line under Dev's address is 5 October. '3 October' tempts because the trip happened earlier, last Saturday, but the date line shows when Dev wrote.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "14 October, midnight" }
     ],
     answerId: "b",
-    explanation: "Messages often show date and time at the top \u2014 6 October, 5:40 p.m.",
+    explanation: "The top shows 6 October, 5:40 p.m. '8 October, morning' tempts because the PTM is on a later day, tomorrow, but the top line shows when Kabir wrote.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "To Fancy Dress rehearsal" }
     ],
     answerId: "c",
-    explanation: "He writes he has gone to football practice and will be home by 7:00 p.m.",
+    explanation: "He has gone to football practice and will be home by 7:00 p.m. 'To Fancy Dress rehearsal' tempts because rehearsal sounds like practice, but Kabir names football practice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -518,12 +518,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "A complete message should usually include \u2014",
     options: [
       { id: "a", text: "only a doodle" },
-      { id: "b", text: "Yours faithfully and a school stamp always" },
+      { id: "b", text: "a subject line and \"Yours faithfully\"" },
       { id: "c", text: "a full autobiography" },
       { id: "d", text: "date/time, greeting, key facts, writer's name" }
     ],
     answerId: "d",
-    explanation: "Date and time, greeting, key facts and the writer's name tell when, what and who. 'Yours faithfully and a school stamp always' tempts because it sounds official, but messages are informal.",
+    explanation: "Date and time, a greeting, key facts and the writer's name tell when, what and who. 'a subject line and \"Yours faithfully\"' tempts because they look official, but they belong to formal letters.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -611,10 +611,10 @@ const SET_B: PrepQuestion[] = [
       { id: "a", text: "Nothing \u2014 it is perfect formal style" },
       { id: "b", text: "It should be a diary entry instead of any letter" },
       { id: "c", text: "The tone is too rude and bossy for a formal letter" },
-      { id: "d", text: "Formal letters may never mention taps" }
+      { id: "d", text: "The tap repair is too small to write about" }
     ],
     answerId: "c",
-    explanation: "Formal letters stay polite; commands with extra exclamation marks sound rude. 'Formal letters may never mention taps' tempts if repairs seem too small, but the problem is the tone.",
+    explanation: "Formal letters stay polite, and \"Fix the tap now!!!\" sounds rude and bossy. 'The tap repair is too small to write about' tempts if repairs seem minor, but a broken tap is worth reporting.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "small" }
     ],
     answerId: "d",
-    explanation: "Small is the opposite of big. 'Tall' is tempting because it is also about size, but tall is about height, and it is not the opposite of big.",
+    explanation: "Small is the opposite of big. 'tall' tempts because tall things often look big, but tall tells about height.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   }
 ];
@@ -237,7 +237,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "two" }
     ],
     answerId: "b",
-    explanation: "Egg starts with a vowel sound, so we say 'an egg'. 'A' is tempting because we use it with most words, but before a vowel sound we use 'an'. 'Two' and 'many' need eggs, not egg.",
+    explanation: "Egg starts with a vowel sound, so we say 'an egg'. 'a' tempts because we say 'a bag', but egg begins with e. 'two' and 'many' need eggs.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -276,7 +276,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "be" }
     ],
     answerId: "a",
-    explanation: "With I we always use am: 'I am hungry.' 'Is' is tempting because we say 'He is hungry', but with I it must be am.",
+    explanation: "With I we always use am: 'I am hungry.' 'is' tempts because we say 'She is hungry', but I never takes is.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -341,7 +341,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "many" }
     ],
     answerId: "b",
-    explanation: "Orange starts with a vowel sound, so we say 'an orange'. 'A' is tempting because we use it with many words, but before a vowel sound we use 'an'. 'Two' and 'many' need oranges, not orange.",
+    explanation: "Orange starts with a vowel sound, o, so we say 'an orange'. 'a' tempts because we say 'a mango', but a vowel sound needs an. 'two' and 'many' need oranges.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {
@@ -367,7 +367,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "It is time to eat." }
     ],
     answerId: "d",
-    explanation: "'It is time to eat.' is a telling sentence that ends with a full stop. 'What time is it' is tempting because it is a full sentence, but it asks, so it needs a question mark.",
+    explanation: "'It is time to eat.' tells something, so it ends with a full stop. 'What time is it' tempts, but it asks, so it needs a question mark.",
     hints: ["Think about the lesson key ideas.", "Eliminate options that do not fit."]
   },
   {

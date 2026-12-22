@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "a joke about mangoes" }
     ],
     answerId: "a",
-    explanation: "\"Would you like…?\" offers extra help without forcing it. 'a rude order' tempts because it is about calling someone, but it is a question giving her a choice.",
+    explanation: "\"Would you like…?\" offers extra help without forcing it. 'a rude order' tempts because the guard offers to call someone, but his question leaves her free to say no.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -203,12 +203,12 @@ const SET_A: PrepQuestion[] = [
     prompt: "**ANNOUNCEMENT — Morning Assembly**\nGood morning, students. This is your Head Girl, Ananya speaking.\nTomorrow is our Sports Day practice. Classes 4 and 5 will assemble on the ground at 8:15 a.m. Please wear your white sports kit and carry a water bottle. Do not bring bags to the ground.\nAfter practice, return quietly to your classrooms. Thank you, and have a wonderful day.\n\nRead the announcement. When should Classes 4 and 5 assemble?",
     options: [
       { id: "a", text: "At midnight in the library" },
-      { id: "b", text: "After lunch in the canteen only" },
+      { id: "b", text: "At 8:15 a.m. in the classrooms" },
       { id: "c", text: "On Sunday at home" },
       { id: "d", text: "At 8:15 a.m. on the ground" }
     ],
     answerId: "d",
-    explanation: "The announcement says assemble on the ground at 8:15 a.m. 'After lunch in the canteen only' tempts as a gathering time, but the time is in the morning.",
+    explanation: "The announcement says to assemble on the ground at 8:15 a.m. 'At 8:15 a.m. in the classrooms' tempts because the time is right and classrooms are mentioned, but students go there only after practice.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -260,7 +260,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "\"She's busy right now. May I take a message?\"" }
     ],
     answerId: "d",
-    explanation: "Explain briefly and offer to take a message. '\"Why are you calling?\"' tempts because you want to help with the reason, but it sounds rude and offers nothing.",
+    explanation: "Saying she is busy and offering to take a message is polite and helpful. '\"Why are you calling?\"' tempts because it asks for the reason, but it sounds rude and offers nothing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -361,13 +361,13 @@ const SET_B: PrepQuestion[] = [
     id: "g5-eng-ch04-b-q04",
     prompt: "**Meera:** Good morning! Are you new here?\n**Arjun:** Yes. I joined today. My name is Arjun.\n**Meera:** Welcome to Class 5B, Arjun. I'm Meera. Would you like to sit with me?\n**Arjun:** That's kind of you. Thank you!\n**Meera:** May I show you where we keep our bags and lunch boxes?\n**Arjun:** Yes, please. I don't want to get lost.\n**Meera:** Of course. After assembly, I'll take you to the library too.\n**Arjun:** That would be wonderful. Could you also tell me the teacher's name?\n**Meera:** Ms. Kapoor. She's kind, and she likes it when we raise our hands before we speak.\n**Arjun:** Thanks again, Meera. I feel much better now.\n\nRead the dialogue. Which classroom habit does Meera pass on?",
     options: [
-      { id: "a", text: "Never speak in class" },
+      { id: "a", text: "Ask questions after the class ends" },
       { id: "b", text: "Shout answers from the back" },
       { id: "c", text: "Hide bags under the desk forever" },
       { id: "d", text: "Raise hands before speaking" }
     ],
     answerId: "d",
-    explanation: "Ms. Kapoor likes students to raise hands before speaking. 'Never speak in class' tempts because the rule is about speaking, but students may speak after raising hands.",
+    explanation: "Meera says Ms. Kapoor likes students to raise their hands before they speak. 'Ask questions after the class ends' tempts because it sounds polite, but Meera never mentions it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -375,12 +375,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "**Riya:** Hello, is that Kabir?\n**Kabir:** Speaking. Hi, Riya!\n**Riya:** Hi! Sorry to call during dinner. Do you have a minute?\n**Kabir:** Sure. What's up?\n**Riya:** I missed Maths today because I had a fever. Could you please tell me what homework Ms. Fernandes gave?\n**Kabir:** Of course. We must finish Exercise 4.2, questions 1 to 8, and bring our geometry boxes tomorrow.\n**Riya:** Got it. Should I copy the notes from anyone?\n**Kabir:** You can borrow mine tomorrow morning. Shall I also share a photo of the board work on WhatsApp?\n**Riya:** That would help a lot. Thank you so much!\n**Kabir:** No problem. Feel better soon. Bye!\n**Riya:** Bye, Kabir. Have a good evening!\n\nRead the dialogue. Why is Riya calling Kabir?",
     options: [
       { id: "a", text: "To learn the Maths homework she missed" },
-      { id: "b", text: "To invite him to a movie only" },
+      { id: "b", text: "To ask Kabir to share his notes on WhatsApp" },
       { id: "c", text: "To sell geometry boxes" },
       { id: "d", text: "To cancel Sports Day" }
     ],
     answerId: "a",
-    explanation: "She missed Maths due to fever and asks what homework was given. 'To invite him to a movie only' tempts because friends call to chat, but she calls about homework.",
+    explanation: "Riya missed Maths and asks what homework was given. 'To ask Kabir to share his notes on WhatsApp' tempts because a WhatsApp photo is mentioned, but Kabir offers it himself later.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -428,11 +428,11 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "The blue door next to the Principal's room" },
       { id: "b", text: "On the terrace near the water tank" },
-      { id: "c", text: "Inside the sports store only" },
+      { id: "c", text: "The blue door next to the staff room" },
       { id: "d", text: "Across the public road outside" }
     ],
     answerId: "a",
-    explanation: "The guard says the office is the blue door next to the Principal's room. 'Inside the sports store only' tempts because the school has many rooms, but the guard names the blue door.",
+    explanation: "The guard says the office is the blue door next to the Principal's room. 'The blue door next to the staff room' tempts because the colour matches, but the room beside it is wrong.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

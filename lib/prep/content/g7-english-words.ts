@@ -169,7 +169,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "edible" }
     ],
     answerId: "a",
-    explanation: "Opaque materials do not let light through. 'transparent' tempts because it is about light too, but it means the opposite.",
+    explanation: "Opaque materials, like wood, do not let light through. 'transparent' tempts because it describes how light passes, but transparent glass lets light through.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -208,7 +208,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "exact" }
     ],
     answerId: "d",
-    explanation: "Precise means exact and accurate. 'vague' tempts because it is about accuracy too, but it means the opposite.",
+    explanation: "Precise means exact and accurate, like a measurement to the millimetre. 'vague' tempts because it judges how clear a detail is, but vague details are fuzzy.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -234,7 +234,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "hungry" }
     ],
     answerId: "b",
-    explanation: "Reluctant people hesitate and are unwilling. 'eager' tempts because it describes attitude too, but it means keen, the opposite.",
+    explanation: "Reluctant people hesitate and are unwilling. 'eager' tempts because it describes how someone feels about a task, but eager people are keen to start.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -286,7 +286,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "loud" }
     ],
     answerId: "b",
-    explanation: "Fragile means easily broken, and delicate is close. 'sturdy' tempts because it is about strength too, but it means the opposite.",
+    explanation: "Fragile means easily broken, and delicate is close, like a thin glass bangle. 'sturdy' tempts because strength is what fragile is about, but sturdy things are hard to break.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -312,7 +312,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "kind and generous" }
     ],
     answerId: "d",
-    explanation: "Benevolent describes goodwill and kindness. 'cruel' tempts because it describes character too, but it means the opposite.",
+    explanation: "Benevolent describes goodwill and kindness, like someone who helps strangers. 'cruel' tempts because it describes character, but a cruel person causes pain.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   }
 ];
@@ -354,7 +354,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "noisy" }
     ],
     answerId: "c",
-    explanation: "Diligent people work carefully and steadily. 'careless' tempts because it describes work habits too, but it means the opposite.",
+    explanation: "Diligent people work carefully and steadily. 'careless' tempts since it judges how someone works, but careless work is rushed and sloppy.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -415,11 +415,11 @@ const SET_B: PrepQuestion[] = [
     options: [
       { id: "a", text: "heavy" },
       { id: "b", text: "solid" },
-      { id: "c", text: "dark only" },
+      { id: "c", text: "translucent" },
       { id: "d", text: "transparent" }
     ],
     answerId: "d",
-    explanation: "Transparent materials let light through, the opposite of opaque. 'dark only' tempts because opaque things block light, but dark is not the opposite.",
+    explanation: "Transparent materials let all light through, so transparent is the antonym of opaque. 'translucent' tempts because it lets some light through, but it sits between the two.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -445,7 +445,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "brief" }
     ],
     answerId: "b",
-    explanation: "Vast means very large. 'narrow' tempts because it is about size, but it means thin, nearly opposite.",
+    explanation: "Vast means very large, like the sea. 'narrow' tempts because it measures size, but narrow means thin from side to side.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -458,7 +458,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "edible" }
     ],
     answerId: "c",
-    explanation: "Ambiguous statements can be read in more than one way. 'perfectly clear' tempts because it is about meaning, but it is the opposite.",
+    explanation: "Ambiguous statements can be read in more than one way. 'perfectly clear' tempts because ambiguity is about meaning, but a perfectly clear sentence has only one reading.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -471,7 +471,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "descend" }
     ],
     answerId: "d",
-    explanation: "Ascend means go up; descend means go down. 'climb' tempts because it is linked to ascend, but it means nearly the same.",
+    explanation: "Ascend means go up; descend means go down. 'climb' tempts because it sits close to ascend, but climbing also means going up.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -479,12 +479,12 @@ const SET_B: PrepQuestion[] = [
     prompt: "Root \u201ctherm\u201d relates to\u2026",
     options: [
       { id: "a", text: "heat" },
-      { id: "b", text: "light only" },
+      { id: "b", text: "measure" },
       { id: "c", text: "water only" },
       { id: "d", text: "sound only" }
     ],
     answerId: "a",
-    explanation: "A thermometer measures heat, so therm relates to heat. 'light only' tempts because heat and light often go together, but the root names heat.",
+    explanation: "Therm means heat, as in thermos and thermometer. 'measure' tempts because a thermometer measures, but that job comes from -meter, not therm.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -510,7 +510,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "loud" }
     ],
     answerId: "c",
-    explanation: "Brief means short in time or length. 'endless' tempts because it is about length too, but it is the opposite.",
+    explanation: "Brief means short in time or length, like a brief chat. 'endless' tempts because length is the topic, but an endless line never stops.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -536,7 +536,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "poem" }
     ],
     answerId: "a",
-    explanation: "Fiction is invented, so non-fiction is the opposite. 'novel' tempts because it is about books, but a novel is a kind of fiction.",
+    explanation: "Fiction is invented, so non-fiction, about real facts, is its opposite. 'novel' tempts because novels fill the fiction shelf, but a novel is a kind of fiction.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -614,7 +614,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "forgotten" }
     ],
     answerId: "c",
-    explanation: "Essential means necessary, something you cannot do without. 'optional' tempts because it is about need too, but it means the opposite.",
+    explanation: "Essential means necessary, something you cannot do without. 'optional' tempts because it answers whether something is needed, but optional things can be skipped.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {

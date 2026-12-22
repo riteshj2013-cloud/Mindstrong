@@ -39,7 +39,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "We always use \"an\" before food." }
     ],
     answerId: "a",
-    explanation: "We use 'an' before a vowel sound, and \"ice\" begins with one. 'The ice cream was very big.' tempts because an sounds bigger, but size never decides a or an.",
+    explanation: "We use 'an' before a vowel sound, and \"ice\" begins with one. 'We always use \"an\" before food.' tempts because ice cream is food, but we say a banana.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -253,7 +253,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "be" }
     ],
     answerId: "a",
-    explanation: "With \"I,\" we always use \"am.\" Use is with he, she or it, and are with we, you or they.",
+    explanation: "With \"I,\" we always use \"am.\" 'is' tempts because it is the most common form of be, but is goes with he, she or it.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -266,7 +266,7 @@ const SET_A: PrepQuestion[] = [
       { id: "d", text: "were" }
     ],
     answerId: "d",
-    explanation: "\"Yesterday\" means the past, so use was or were. \"Children\" means many, so use \"were.\"",
+    explanation: "\"Yesterday\" means the past, and \"children\" means many, so we use \"were.\" 'was' tempts because it is past too, but it goes with one person or thing.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -508,7 +508,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "she" }
     ],
     answerId: "b",
-    explanation: "Kavya wants the book given to herself. After \"to\", use me, him, her, us or them. We say \"give it to me\".",
+    explanation: "Kavya wants the book given to herself, so the object form fits, as in \"give it to me\". 'I' tempts because Kavya means herself, but it is the subject form.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."],
     figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" role=\"img\" aria-label=\"A girl named Kavya speaks to her teacher, who is holding a book, and her sentence has a missing word.\"><title>A girl asks her teacher</title><desc>A girl named Kavya speaks to her teacher, who is holding a red book; the girl's speech bubble has a missing word.</desc><rect x=\"0\" y=\"0\" width=\"400\" height=\"260\" rx=\"0\" fill=\"#fffaf0\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"0\" y=\"215\" width=\"400\" height=\"45\" rx=\"0\" fill=\"#e9ecef\" stroke=\"none\" stroke-width=\"2\"/><line x1=\"102.1\" y1=\"170.9\" x2=\"100.5\" y2=\"215\" stroke=\"#4d4d4d\" stroke-width=\"7.3\" stroke-linecap=\"round\"/><line x1=\"117.8\" y1=\"170.9\" x2=\"119.4\" y2=\"215\" stroke=\"#4d4d4d\" stroke-width=\"7.3\" stroke-linecap=\"round\"/><line x1=\"94.2\" y1=\"140.4\" x2=\"85.8\" y2=\"171.9\" stroke=\"#c68642\" stroke-width=\"6.3\" stroke-linecap=\"round\"/><line x1=\"125.7\" y1=\"140.4\" x2=\"159.3\" y2=\"142.5\" stroke=\"#c68642\" stroke-width=\"6.3\" stroke-linecap=\"round\"/><polygon points=\"95.8,135.2 124.1,135.2 133.6,183.5 86.3,183.5\" fill=\"#ffb703\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"95.8\" y=\"120.0\" width=\"6.3\" height=\"20.1\" rx=\"3.1\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"117.8\" y=\"120.0\" width=\"6.3\" height=\"20.1\" rx=\"3.1\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"110\" cy=\"122.6\" r=\"12.6\" fill=\"#c68642\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M97.4,121.3 a12.6,12.6 0 0 1 25.2,0 z\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"106.4\" cy=\"123.4\" r=\"1.5\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"113.5\" cy=\"123.4\" r=\"1.5\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M106.4,127.5 q3.5,3.0 7.0,0\" fill=\"none\" stroke=\"#2d2d2d\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"81.0\" y=\"221\" width=\"58.0\" height=\"22\" rx=\"4\" fill=\"#ffffff\" stroke=\"#888\" stroke-width=\"1\"/><text x=\"110\" y=\"237\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\" fill=\"#2d2d2d\">Kavya</text><line x1=\"278.7\" y1=\"152.0\" x2=\"276.5\" y2=\"215\" stroke=\"#4d4d4d\" stroke-width=\"10.5\" stroke-linecap=\"round\"/><line x1=\"301.2\" y1=\"152.0\" x2=\"303.5\" y2=\"215\" stroke=\"#4d4d4d\" stroke-width=\"10.5\" stroke-linecap=\"round\"/><line x1=\"267.5\" y1=\"108.5\" x2=\"255.5\" y2=\"153.5\" stroke=\"#c68642\" stroke-width=\"9.0\" stroke-linecap=\"round\"/><line x1=\"312.5\" y1=\"108.5\" x2=\"342.5\" y2=\"141.5\" stroke=\"#c68642\" stroke-width=\"9.0\" stroke-linecap=\"round\"/><polygon points=\"269.7,101.0 310.2,101.0 323.7,170.0 256.2,170.0\" fill=\"#6a4c93\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"290\" cy=\"83.0\" r=\"18.0\" fill=\"#c68642\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M272.0,81.2 a18.0,18.0 0 0 1 36.0,0 z\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"290\" cy=\"64.1\" r=\"8.1\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"284.9\" cy=\"84.2\" r=\"1.5\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"295.0\" cy=\"84.2\" r=\"1.5\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M284.9,90.0 q5.0,4.3 10.0,0\" fill=\"none\" stroke=\"#2d2d2d\" stroke-width=\"1.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"318\" y=\"140\" width=\"34\" height=\"26\" rx=\"3\" fill=\"#e63946\" stroke=\"#9b2226\" stroke-width=\"1.5\"/><line x1=\"335\" y1=\"140\" x2=\"335\" y2=\"166\" stroke=\"#fff\" stroke-width=\"2\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"10\" width=\"260\" height=\"46\" rx=\"12\" fill=\"#ffffff\" stroke=\"#555\" stroke-width=\"2\"/><polygon points=\"90,55 110,55 100,95\" fill=\"#ffffff\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M90,56 L100,95 L110,56\" fill=\"none\" stroke=\"#555\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"140.0\" y=\"32\" font-family=\"sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"normal\" fill=\"#2d2d2d\">\"Please give the book to ___.\"</text></svg>", "alt": "A girl named Kavya speaks to her teacher, who is holding a book, and her sentence has a missing word."}
   },
@@ -589,7 +589,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "am" }
     ],
     answerId: "c",
-    explanation: "With \"they,\" use \"have.\" \"They has\" is a mistake.",
+    explanation: "With \"they,\" use \"have.\" 'has' tempts because it is the form for one person, but they means more than one.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."]
   },
   {
@@ -629,7 +629,7 @@ const SET_B: PrepQuestion[] = [
       { id: "d", text: "under" }
     ],
     answerId: "d",
-    explanation: "The cat is on the floor, below the bed and between its legs. \"Under\" means below something.",
+    explanation: "The cat is on the floor, below the bed and between its legs, so it is under. 'behind' tempts because the bed hides the cat, but it is below.",
     hints: ["Look for clues in the text.", "Eliminate unsupported answers."],
     figure: {"type": "svg", "markup": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 260\" width=\"400\" height=\"260\" role=\"img\" aria-label=\"A bedroom with a bed on four legs and an orange cat hiding near it.\"><title>A cat and a bed</title><desc>A bedroom with a bed on four legs and an orange cat hiding somewhere near the bed.</desc><rect x=\"0\" y=\"0\" width=\"400\" height=\"260\" rx=\"0\" fill=\"#fffaf0\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"0\" y=\"215\" width=\"400\" height=\"45\" rx=\"0\" fill=\"#e0e1dd\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"70\" y=\"120\" width=\"260\" height=\"40\" rx=\"8\" fill=\"#a2d2ff\" stroke=\"#457b9d\" stroke-width=\"2\"/><rect x=\"60\" y=\"155\" width=\"280\" height=\"14\" rx=\"3\" fill=\"#8d6e63\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"64\" y=\"90\" width=\"16\" height=\"130\" rx=\"3\" fill=\"#6d4c41\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"320\" y=\"110\" width=\"16\" height=\"110\" rx=\"3\" fill=\"#6d4c41\" stroke=\"none\" stroke-width=\"2\"/><rect x=\"80\" y=\"108\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#ffffff\" stroke=\"#bbb\" stroke-width=\"1\"/><ellipse cx=\"190\" cy=\"200\" rx=\"26.4\" ry=\"16.8\" fill=\"#f4a261\" stroke=\"#6d4c41\" stroke-width=\"1.5\"/><circle cx=\"216.4\" cy=\"185.6\" r=\"12.0\" fill=\"#f4a261\" stroke=\"#6d4c41\" stroke-width=\"1.5\"/><polygon points=\"208.0,178.4 211.6,166.4 217.6,176.0\" fill=\"#f4a261\" stroke=\"#6d4c41\" stroke-width=\"1\"/><polygon points=\"217.6,176.0 223.6,166.4 226.0,179.6\" fill=\"#f4a261\" stroke=\"#6d4c41\" stroke-width=\"1\"/><circle cx=\"212.8\" cy=\"184.4\" r=\"1.6\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><circle cx=\"221.2\" cy=\"184.4\" r=\"1.6\" fill=\"#222\" stroke=\"none\" stroke-width=\"2\"/><path d=\"M163.6,200 q-14,-4 -12,-20\" fill=\"none\" stroke=\"#6d4c41\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg>", "alt": "A bedroom with a bed on four legs and an orange cat hiding near it."}
   },
